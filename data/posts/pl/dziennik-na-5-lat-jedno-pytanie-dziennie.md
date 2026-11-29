@@ -11,7 +11,7 @@ Większość dzienników kończy się w okolicach 20 stycznia. Pusta strona onie
 
 **Dziennik na 5 lat** działa inaczej. Każdego dnia czeka tylko jedno pytanie, a na odpowiedź wystarczy jedno zdanie. Prawdziwa przyjemność przychodzi jednak dopiero za rok.
 
-![Strona 1 stycznia z pytaniem „Jak chciałabyś opisać nadchodzący rok?” i odpowiedziami z trzech kolejnych lat, obok okładka „Dziennika na 5 lat”](/blog/dziennik-na-5-lat-miniatura.webp)
+![Strona 1 stycznia z pytaniem „Jak chciałabyś opisać nadchodzący rok?” i odręcznymi odpowiedziami z trzech kolejnych lat](/blog/dziennik-na-5-lat-1-stycznia.webp)
 
 ## Jak to działa?
 
@@ -23,7 +23,9 @@ Każda strona to jeden dzień roku. Na górze jest data i pytanie dnia, a pod sp
 
 Pisanie zajmuje minutę. Najwięcej radości daje czytanie, kiedy okazuje się, że rok temu martwiło cię coś, o czym już nie pamiętasz, a marzenie sprzed dwóch lat właśnie się spełnia.
 
-![Dwie wypełnione strony dziennika: 9 stycznia z pytaniem o śniadanie i 24 marca z pytaniem, czego chcesz się nauczyć w tym roku](/blog/dziennik-na-5-lat-pytania.webp)
+Tak może wyglądać strona po trzech latach. Pytanie jest zwyczajne, ale odpowiedzi już opowiadają historię:
+
+![Strona 9 stycznia z pytaniem „Co dziś jadłaś na śniadanie?” i odpowiedziami z trzech lat: od owsianki na nowy rok do jajecznicy](/blog/dziennik-na-5-lat-sniadanie.webp)
 
 ## Jakie są pytania?
 
@@ -41,6 +43,8 @@ Inne zatrzymują na chwilę dłużej:
 - Jakie zwyczaje z domu rodzinnego zachowałaś do dzisiaj?
 - Co przynosi ci dziś spokój?
 
+![Strona 24 marca z pytaniem „Czego chcesz się nauczyć w tym roku?” i odpowiedziami z trzech lat](/blog/dziennik-na-5-lat-nauka.webp)
+
 Pytania pasują do pory roku. W styczniu pojawiają się plany na nowy rok, w grudniu rodzinne tradycje świąteczne i podsumowanie, a na koniec każdego miesiąca krótkie pytanie, jak minął.
 
 ## Od kiedy zacząć?
@@ -53,9 +57,11 @@ Jeśli dostajesz dziennik pod choinkę, 1 stycznia to naturalny start. Pierwsze 
 
 Na początku książki jest strona **„Moje pięć lat”**: na starcie każdego roku zapisujesz, ile masz lat, gdzie mieszkasz, czym się zajmujesz, co cię cieszy, czego się uczysz i jaki masz cel. Po pięciu latach pięć takich kart obok siebie robi duże wrażenie.
 
+![Strona „Moje pięć lat” z dwiema wypełnionymi kartami, na rok 2027 i 2028](/blog/dziennik-na-5-lat-moje-piec-lat.webp)
+
 Na końcu czeka pięć stron **„Mój rok”**: najlepsze chwile, co było trudne, ludzie, którzy byli blisko, lekcja tego roku i plany na kolejny.
 
-![Strony „Moje pięć lat” i „Mój rok” z dziennika](/blog/dziennik-na-5-lat-strony.webp)
+![Strona „Mój rok” z wypełnionymi polami „najlepsze chwile” i „co było trudne”](/blog/dziennik-na-5-lat-moj-rok.webp)
 
 ## Kilka sposobów, żeby wytrwać
 

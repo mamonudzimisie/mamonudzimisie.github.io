@@ -3,9 +3,10 @@
 
 - dziennik-na-5-lat-miniatura.webp: hasło, strona 1 stycznia wypełniona
   „odręcznie” przez trzy lata i okładka,
-- dziennik-na-5-lat-pytania.webp: dwie wypełnione strony, pytanie lekkie
-  (śniadanie) i pytanie na dłużej (czego chcesz się nauczyć),
-- dziennik-na-5-lat-strony.webp: „Moje pięć lat” i „Mój rok”, czyste.
+  (obrazek na liście wpisów i do udostępniania),
+- zbliżenia do treści wpisu, każde z górnej części jednej wypełnionej strony
+  (kolumna wpisu ma ~670 px, cała strona byłaby tam nieczytelna — Kate 29.11):
+  -1-stycznia, -sniadanie, -nauka (strony dni), -moje-piec-lat, -moj-rok.
 
 Strony są renderowane z PDF-u książki (pdftoppm), a pismo odręczne nakłada
 się w miejscach linii odczytanych z PDF-u (współrzędne w punktach).
@@ -28,7 +29,7 @@ PDF = WS / 'books/Planery/Kluska_Dziennik_5_Lat/Kluska_Dziennik_5_Lat.pdf'
 FONTS = WS / 'src/kdp/fonts'
 
 W, H = 1600, 900
-DPI = 200
+DPI = 300
 S = DPI / 72  # piksele na punkt
 
 BG = '#E9E5F1'   # lawenda z okładki
@@ -136,20 +137,74 @@ def hero():
     return img
 
 
-def questions():
-    img = Image.new('RGBA', (W, H), BG)
-    place(img, page_card(14, 720, PAGES[14]), W / 2 - 300, 410, angle=1.5)
-    place(img, page_card(89, 720, PAGES[89]), W / 2 + 300, 410, angle=-1.5)
-    caption(img, 860, 'Ta sama strona co roku · pytania lekkie i te na dłużej')
+# Pola stron „Moje pięć lat” (str. 5) i „Mój rok” (str. 372): (x, linia bazowa) w pt,
+# odczytane z pdftotext -bbox i z linii w renderze.
+CARD_STEP = 101.06
+MOJE = [
+    ('27', {'wiek': '34', 'gdzie': 'Gdańsk', 'czym': 'księgowa w biurze rachunkowym',
+            'cieszy': 'poranne bieganie z psem', 'ucze': 'piec chleb na zakwasie',
+            'cel': 'przebiec 10 km'}),
+    ('28', {'wiek': '35', 'gdzie': 'Sopot', 'czym': 'własne biuro rachunkowe!',
+            'cieszy': 'balkon z pomidorami', 'ucze': 'hiszpańskiego',
+            'cel': 'Walencja w maju'}),
+]
+MOJE_POLA = {'wiek': (183, 124), 'gdzie': (321, 124), 'czym': (183, 138), 'cieszy': (183, 151.5),
+             'ucze': (183, 165.5), 'cel': (183, 179.5)}
+MOJ_ROK = {
+    'rok': (118, 57, '27'),
+    'linie': [(105.5, 'Wakacje w Chorwacji z siostrą.'),
+              (122.5, 'Przebiegłam pierwsze 10 km!'),
+              (139.5, 'Chleb na zakwasie, który w końcu wyrósł.'),
+              (238.5, 'Choroba taty w lutym. Na szczęście już dobrze.'),
+              (255.5, 'Za dużo nadgodzin jesienią.')],
+}
+
+
+def write(img, x, base, text, size):
+    pen = f('Kalam-Bold.ttf', round(size * S))
+    ImageDraw.Draw(img).text((x * S, (base - 1.6) * S), text, font=pen, fill=PEN, anchor='ls')
+
+
+def moje_piec_lat():
+    img = render(5)
+    for i, (year, pola) in enumerate(MOJE):
+        dy = i * CARD_STEP
+        write(img, 83, 112 + dy, year, 11)
+        for key, text in pola.items():
+            x, base = MOJE_POLA[key]
+            write(img, x, base + dy, text, 10.5)
     return img
 
 
-def year_pages():
-    img = Image.new('RGBA', (W, H), BG)
-    place(img, page_card(5, 720), W / 2 - 300, 410)
-    place(img, page_card(372, 720), W / 2 + 300, 410)
-    caption(img, 860, '„Moje pięć lat” na start · „Mój rok” na podsumowanie każdego roku')
+def moj_rok():
+    img = render(372)
+    x, base, year = MOJ_ROK['rok']
+    write(img, x, base, year, 12)
+    for base, text in MOJ_ROK['linie']:
+        write(img, 40, base, text, 12.5)
     return img
+
+
+def closeup(img, box, width=1300):
+    """Wycinek strony (x0, y0, x1, y1 w pt) na lawendowym tle, z cieniem."""
+    x0, y0, x1, y1 = box
+    crop = img.crop((round(x0 * S), round(y0 * S), round(x1 * S), round(y1 * S)))
+    crop = crop.resize((width, round(crop.height * width / crop.width)), Image.LANCZOS)
+    pad = 44
+    canvas = Image.new('RGBA', (crop.width + 2 * pad, crop.height + 2 * pad), BG)
+    sh = Image.new('RGBA', canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle([pad + 4, pad + 10, pad + crop.width - 4, pad + crop.height + 4],
+                                 fill=(43, 37, 64, 60))
+    canvas = Image.alpha_composite(canvas, sh.filter(ImageFilter.GaussianBlur(14)))
+    canvas.alpha_composite(crop, (pad, pad))
+    return canvas
+
+
+def day_closeup(page):
+    img = handwrite(render(page), PAGES[page])
+    left, right = line_extent(img)
+    # data, pytanie i trzy wypełnione bloki
+    return closeup(img, (left - 14, 30, right + 14, FIRST_LINE + 2 * BLOCK_STEP + 4 * LINE_STEP + 10))
 
 
 def save(img, name):
@@ -160,5 +215,8 @@ def save(img, name):
 
 if __name__ == '__main__':
     save(hero(), 'dziennik-na-5-lat-miniatura.webp')
-    save(questions(), 'dziennik-na-5-lat-pytania.webp')
-    save(year_pages(), 'dziennik-na-5-lat-strony.webp')
+    save(day_closeup(6), 'dziennik-na-5-lat-1-stycznia.webp')
+    save(day_closeup(14), 'dziennik-na-5-lat-sniadanie.webp')
+    save(day_closeup(89), 'dziennik-na-5-lat-nauka.webp')
+    save(closeup(moje_piec_lat(), (50, 30, 404, 296)), 'dziennik-na-5-lat-moje-piec-lat.webp')
+    save(closeup(moj_rok(), (22, 30, 384, 300)), 'dziennik-na-5-lat-moj-rok.webp')
