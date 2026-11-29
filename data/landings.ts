@@ -681,6 +681,7 @@ export const landings: Landing[] = [
     ],
     linksHeading: 'Przeczytaj też',
     links: [
+      { href: '/pl/blog/dziennik-na-5-lat-jedno-pytanie-dziennie', label: 'Dziennik na 5 lat – jak działa i od kiedy zacząć' },
       { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent: co dla kogo w rodzinie' },
     ],
   },

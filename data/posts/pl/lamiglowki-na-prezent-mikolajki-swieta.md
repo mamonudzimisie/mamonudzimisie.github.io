@@ -44,6 +44,12 @@ Najbardziej ucieszy prezent o tym, co ktoś kocha. Dla wędkarza mamy **Wielki p
 
 {{ksiazki wielki-polow zdobywca-szczytow}}
 
+## Nie tylko łamigłówki: dla kogoś, kto lubi zapisywać
+
+Jeśli ktoś woli pisać niż rozwiązywać, mamy dwa dzienniki w twardej oprawie. **Dziennik na 5 lat** to jedno pytanie dziennie i pięć miejsc na odpowiedzi na każdej stronie, więc za rok wraca się do tego samego pytania i czyta, co było wcześniej ([więcej we wpisie](/pl/blog/dziennik-na-5-lat-jedno-pytanie-dziennie)). **Nasze 100 marzeń** to prezent dla pary: sto wspólnych marzeń do zaplanowania i spełnienia.
+
+{{ksiazki dziennik-na-5-lat nasze-100-marzen}}
+
 ## Ściągawka: co dla kogo?
 
 - **Dziecko 5–6 lat** → Znajdź słówko! 5–6 lat
@@ -55,5 +61,7 @@ Najbardziej ucieszy prezent o tym, co ktoś kocha. Dla wędkarza mamy **Wielki p
 - **Do paczki** → Sudoku mini
 - **Wędkarz** → Wielki połów
 - **Miłośnik gór** → Zdobywca Szczytów
+- **Mama, przyjaciółka, ktoś, kto lubi pisać** → Dziennik na 5 lat
+- **Para** → Nasze 100 marzeń
 
 Każdą książkę możesz obejrzeć od środka na jej stronie, żeby łatwiej trafić z poziomem.
