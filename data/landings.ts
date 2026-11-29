@@ -645,6 +645,45 @@ export const landings: Landing[] = [
       { href: '/en/free-printables', label: 'Free printable puzzles' },
     ],
   },
+  {
+    lang: 'pl',
+    slug: 'planery',
+    seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat, bucket list dla par',
+    seoDescription:
+      'Dzienniki do wypełniania w twardej oprawie: Dziennik na 5 lat z pytaniem na każdy dzień i Nasze 100 marzeń, bucket list dla dwojga. Pomysł na prezent.',
+    eyebrow: 'Planery i dzienniki',
+    h1: 'Planery i dzienniki do wypełniania',
+    intro: [
+      'Te książki nie mają zagadek ani rozwiązań na końcu. Wypełnia się je samemu albo we dwoje, a z czasem stają się zapisem tego, co się wydarzyło: odpowiedzi z pięciu kolejnych lat albo marzeń, które udało się spełnić we dwoje.',
+      'Oba dzienniki są bez dat, więc zaczyna się je w dowolnym dniu, i oba mają twardą oprawę, która wytrzyma lata noszenia i zapisywania. Dlatego dobrze sprawdzają się jako prezent.',
+    ],
+    booksHeading: 'Nasze dzienniki',
+    bookSlugs: ['dziennik-na-5-lat', 'nasze-100-marzen'],
+    sections: [
+      {
+        heading: 'Który wybrać?',
+        bullets: [
+          'Dziennik na 5 lat: na każdy dzień roku jedno pytanie i pięć miejsc na odpowiedzi, rok pod rokiem. Wystarczy minuta dziennie. Prezent dla mamy, przyjaciółki, siostry albo dla siebie.',
+          'Nasze 100 marzeń: bucket list dla dwojga. Sto stron na wspólne marzenia, każde z planem, wspomnieniem i ramką na zdjęcie, a na start sto gotowych pomysłów. Prezent na ślub, rocznicę albo Walentynki.',
+        ],
+      },
+    ],
+    faqHeading: 'Najczęstsze pytania',
+    faq: [
+      {
+        q: 'Czy dzienniki mają daty?',
+        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz sama, więc zaczynasz kiedy chcesz. Nasze 100 marzeń nie ma żadnych dat.',
+      },
+      {
+        q: 'Gdzie kupić te książki?',
+        a: 'Oba dzienniki są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
+      },
+    ],
+    linksHeading: 'Przeczytaj też',
+    links: [
+      { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent: co dla kogo w rodzinie' },
+    ],
+  },
 ];
 
 export function getLanding(lang: SiteLang, slug: string): Landing {

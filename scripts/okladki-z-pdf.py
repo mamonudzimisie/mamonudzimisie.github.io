@@ -43,6 +43,10 @@ COVERS = {
     'wielki-polow': ('Wykreslanki_Tematyczne/Wedkarz', MINI),
     'sudoku-grossdruck-103': ('Sudoku/103-DuzyDruk-Prezent/de', 'twarda'),
     'large-print-sudoku-103': ('Sudoku/103-DuzyDruk-Prezent/en', 'twarda'),
+    # Planery bez okladka.yaml: panel przodu (format + 0,197" × 0,236"),
+    # grzbiet wynika z szerokości PDF-a.
+    'nasze-100-marzen': ('Planery/Nasze_100_Marzen', ('twarda', 6.197, 9.236)),
+    'dziennik-na-5-lat': ('Planery/Kluska_Dziennik_5_Lat', ('twarda', 6.197, 9.236)),
 }
 
 
@@ -53,16 +57,23 @@ def render(pdf: Path) -> Image.Image:
         return Image.open(f'{tmp}/p.png').convert('RGB')
 
 
-def hard_box(folder: Path, im: Image.Image) -> tuple[int, int, int, int]:
-    import yaml  # tylko dla twardej oprawy
-    t = yaml.safe_load((folder / 'okladka.yaml').read_text())['twarda']
+def hard_box(folder: Path, im: Image.Image, panel: tuple[float, float] | None = None) -> tuple[int, int, int, int]:
+    if panel:
+        wrap, w, h = 0.591, im.width / DPI, im.height / DPI
+        t = {'calosc': [w, h], 'przod': list(panel), 'zawiniecie': wrap, 'zawias': 0.394,
+             'grzbiet': w - 2 * wrap - 2 * panel[0]}
+    else:
+        import yaml  # tylko dla twardej oprawy
+        t = yaml.safe_load((folder / 'okladka.yaml').read_text())['twarda']
     px = im.width / t['calosc'][0]
     front_x0 = t['zawiniecie'] + t['przod'][0] + t['grzbiet']
     x0 = front_x0 + t['zawias']
     x1 = front_x0 + t['przod'][0]
     # Ramka okładki na stronie ma proporcje 3:4, a przód bez zawiasu jest
     # wyższy - przycinamy po równo z góry i z dołu (jak okładki 103 z 21.11).
-    h = (x1 - x0) * 4 / 3
+    # Planery 6 × 9" są dużo smuklejsze: cały przód, a strona książki dostaje
+    # ramkę w jego proporcjach (Book.coverAspect).
+    h = t['przod'][1] if panel else (x1 - x0) * 4 / 3
     y0 = t['zawiniecie'] + (t['przod'][1] - h) / 2
     return (round(x0 * px), round(y0 * px), round(x1 * px), round((y0 + h) * px))
 
@@ -74,6 +85,8 @@ def main(slugs: list[str]) -> None:
         im = render(folder / 'okladka.pdf')
         if trim == 'twarda':
             box = hard_box(folder, im)
+        elif isinstance(trim, tuple) and trim[0] == 'twarda':
+            box = hard_box(folder, im, trim[1:])
         else:
             px = im.height / (trim[1] + 2 * BLEED)
             right = im.width - round(BLEED * px)

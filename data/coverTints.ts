@@ -1,6 +1,7 @@
 // Wygenerowane przez scripts/cover-tints.py — nie edytuj ręcznie.
 // Jasne tło pod okładką na stronie książki, w odcieniu jej głównego koloru.
 export const COVER_TINTS: Record<string, string> = {
+  '/covers/dziennik-na-5-lat.webp': '#EAE7F0',
   '/covers/hiszpanski-w-wykreslankach-a1-a2.webp': '#F5EFE2',
   '/covers/kakuro-puzzle-book-for-beginners.webp': '#F2EEE6',
   '/covers/killer-sudoku-400-en.webp': '#E8EAF0',
@@ -12,6 +13,7 @@ export const COVER_TINTS: Record<string, string> = {
   '/covers/meine-ersten-wortsuchratsel-stufe-1.webp': '#F5EEE2',
   '/covers/meine-ersten-wortsuchratsel-stufe-2.webp': '#F5EDE2',
   '/covers/moje-pierwsze-sudoku.webp': '#F5EFE2',
+  '/covers/nasze-100-marzen.webp': '#F4ECE3',
   '/covers/nonogramy-zakodowane-obrazki-1.webp': '#ECF3E5',
   '/covers/spanish-word-search-beginner.webp': '#ECE6F2',
   '/covers/spanish-word-search-intermediate.webp': '#E2EEF5',

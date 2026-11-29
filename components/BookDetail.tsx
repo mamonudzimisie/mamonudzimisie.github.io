@@ -108,7 +108,10 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
           className="flex items-center justify-center self-start rounded-xl px-[12%] py-[10%]"
           style={{ backgroundColor: COVER_TINTS[book.coverImage] ?? '#F6F2EC' }}
         >
-        <div className="relative mx-auto aspect-[3/4] w-full max-w-[23.25rem]">
+        <div
+          className={`relative mx-auto w-full max-w-[23.25rem] ${book.coverAspect ? '' : 'aspect-[3/4]'}`}
+          style={book.coverAspect ? { aspectRatio: book.coverAspect } : undefined}
+        >
           <div className="book-cover-frame absolute inset-0 overflow-hidden rounded-[1px_6px_6px_1px]">
             <Image
               src={book.coverImage}

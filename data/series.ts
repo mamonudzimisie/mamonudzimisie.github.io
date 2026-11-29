@@ -13,7 +13,8 @@ export type BookSeries =
   | 'sudoku-duzy-druk'
   | 'lamiglowki-logiczne'
   | 'nonogramy'
-  | 'spanish-word-search';
+  | 'spanish-word-search'
+  | 'planery';
 
 type SeriesText = { name: string; description: string };
 
@@ -88,6 +89,14 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
       pl: { name: 'Wykreślanki tematyczne', description: 'Wykreślanki dla dorosłych wokół jednego tematu — na początek polskie góry i odznaki turystyczne.' },
       de: { name: 'Themen-Suchrätsel', description: 'Suchrätsel für Erwachsene rund um ein Thema — zum Beispiel Weihnachten im Großdruck.' },
       en: { name: 'Themed word searches', description: 'Word searches for adults built around one theme — Christmas in large print (German) and the Polish mountains (Polish).' },
+    },
+  },
+  {
+    id: 'planery',
+    text: {
+      pl: { name: 'Planery i dzienniki', description: 'Dzienniki do wypełniania w twardej oprawie: na pięć lat wspomnień i na sto wspólnych marzeń.' },
+      de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher im Hardcover: fünf Jahre Erinnerungen und hundert gemeinsame Träume.' },
+      en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals in hardcover: five years of memories and a hundred shared dreams.' },
     },
   },
 ];

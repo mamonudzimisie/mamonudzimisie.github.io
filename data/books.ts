@@ -8,6 +8,7 @@ export type BookCategory =
   | 'laczenie-kropek'
   | 'nauka-jezykow'
   | 'obrazki-logiczne'
+  | 'planery'
   | 'inne';
 
 export type BookAudience = 'dzieci' | 'dorosli' | 'duzy-druk';
@@ -36,6 +37,9 @@ export type Book = {
   description: string;
   features: string[]; // np. ["100 wykreślanek", "Duża czcionka", ...]
   coverImage: string; // /public/covers/<slug>.webp — nazwa pliku równa slugowi
+  // Proporcje okładki na stronie książki, gdy nie jest bliska 3:4 (planery 6 × 9"
+  // w twardej oprawie) — bez tego ramka 3:4 ucina tytuł. Np. '850/1353'.
+  coverAspect?: string;
   amazonUrl: string;
   featured: boolean;
   comingSoon?: boolean;
@@ -73,6 +77,7 @@ export const CATEGORY_LABELS: Record<BookCategory, string> = {
   'laczenie-kropek': 'Łączenie kropek',
   'nauka-jezykow': 'Nauka języków',
   'obrazki-logiczne': 'Obrazki logiczne',
+  planery: 'Planery i dzienniki',
   inne: 'Inne',
 };
 
@@ -1217,6 +1222,74 @@ export const books: Book[] = [
       title: 'Spanish Word Search – Verbs: Conjugation Practice in 78 Puzzles',
       description:
         'Practice Spanish verb conjugation with 78 word search puzzles: 1,256 forms in the present, preterite, imperfect, future, conditional and commands. Grammar tables and solutions included.',
+    },
+  },
+  {
+    slug: 'dziennik-na-5-lat',
+    title: 'Dziennik na 5 lat',
+    subtitle: 'Jedno pytanie dziennie',
+    detailSubtitle: 'Jedno pytanie dziennie · 366 pytań na pięć lat wspomnień',
+    ageRange: 'Dorośli',
+    category: 'planery',
+    series: 'planery',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Każdego dnia odpowiadasz na jedno pytanie. Za rok wracasz na tę samą stronę, odpowiadasz na to samo pytanie i czytasz, co pisałaś rok wcześniej. Po pięciu latach każda strona opowiada Twoją historię. Niektóre pytania są lekkie i codzienne: co jadłaś na śniadanie, co cię rozśmieszyło. Inne skłaniają do zatrzymania się: czego chcesz się nauczyć, czy ten rok był dla ciebie dobry. Dziennik sprawdza się jako prezent dla mamy, przyjaciółki albo siostry. Możesz go też podarować sobie.',
+    features: [
+      '366 pytań, po jednym na każdy dzień roku (także 29 lutego)',
+      'Pięć miejsc na odpowiedzi na każdej stronie, rok pod rokiem',
+      'Bez dat: zaczynasz w styczniu, w urodziny albo dziś',
+      'Strona „Moje pięć lat” na start i podsumowanie każdego roku',
+      'Twarda oprawa',
+    ],
+    coverImage: '/covers/dziennik-na-5-lat.webp',
+    coverAspect: '850/1353',
+    amazonUrl: 'https://www.amazon.pl/dp/B0HT531KF8',
+    featured: false,
+    formatInches: '6 × 9 cala',
+    hardcover: true,
+    pageCount: 376,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/dziennik-na-5-lat/${n}.webp`),
+    seo: {
+      title: 'Dziennik na 5 lat – jedno pytanie dziennie, 366 pytań',
+      description:
+        'Dziennik pięcioletni z pytaniem na każdy dzień: 366 pytań i pięć miejsc na odpowiedzi na każdej stronie. Bez dat, w twardej oprawie. Prezent dla mamy, przyjaciółki albo dla siebie.',
+      keywords: ['dziennik na 5 lat', 'dziennik pięcioletni', 'jedno pytanie dziennie', 'dziennik z pytaniami', 'prezent dla mamy'],
+    },
+  },
+  {
+    slug: 'nasze-100-marzen',
+    title: 'Nasze 100 marzeń',
+    subtitle: 'Bucket list dla dwojga',
+    detailSubtitle: 'Bucket list dla dwojga · Zaplanujcie, przeżyjcie, zapamiętajcie',
+    ageRange: 'Dorośli',
+    category: 'planery',
+    series: 'planery',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Każda para ma swoje „kiedyś”: kiedyś pojedziemy do Wenecji, kiedyś przespimy noc pod gwiazdami, kiedyś nauczymy się tańczyć. Ten dziennik zamienia „kiedyś” w plan. Zapisujecie sto wspólnych marzeń, a potem spełniacie je jedno po drugim. Każde marzenie ma własną stronę: najpierw plan (dlaczego, czego potrzebujecie, do kiedy), potem hasło „Do dzieła!”, a po wszystkim data, miejsce, najlepszy moment i ramka na wspólne zdjęcie albo bilet. Prezent na ślub, rocznicę, Walentynki albo święta.',
+    features: [
+      '100 stron na wspólne marzenia, każde z planem i wspomnieniem',
+      'Wspólna lista 1–100 do odhaczania',
+      '100 gotowych pomysłów na start, od pikniku po zorzę polarną',
+      'Ramka na zdjęcie albo bilet przy każdym marzeniu',
+      'Twarda oprawa',
+    ],
+    coverImage: '/covers/nasze-100-marzen.webp',
+    coverAspect: '850/1353',
+    amazonUrl: 'https://www.amazon.pl/dp/B0HT5513M2',
+    featured: false,
+    formatInches: '6 × 9 cala',
+    hardcover: true,
+    pageCount: 110,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/nasze-100-marzen/${n}.webp`),
+    seo: {
+      title: 'Nasze 100 marzeń – bucket list dla par, prezent na rocznicę',
+      description:
+        'Dziennik marzeń dla dwojga: 100 stron na wspólne plany i wspomnienia, lista do odhaczania i 100 pomysłów na start. Twarda oprawa. Prezent na ślub, rocznicę albo Walentynki.',
+      keywords: ['bucket list dla par', 'dziennik dla par', 'prezent na rocznicę', 'prezent na ślub', '100 marzeń'],
     },
   },
 ];

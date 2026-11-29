@@ -122,6 +122,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       'laczenie-kropek': 'Punkte verbinden',
       'nauka-jezykow': 'Sprachen lernen',
       'obrazki-logiczne': 'Nonogramme',
+      planery: 'Planer & Tagebücher',
       inne: 'Sonstige',
     },
     langNames: {
@@ -182,6 +183,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       'laczenie-kropek': 'Dot to dot',
       'nauka-jezykow': 'Language learning',
       'obrazki-logiczne': 'Nonograms',
+      planery: 'Planners & journals',
       inne: 'Other',
     },
     langNames: {

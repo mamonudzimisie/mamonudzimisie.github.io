@@ -51,6 +51,12 @@ const DOORS: Record<SiteLang, Door[]> = {
       description: 'Zakodowane obrazki — 100 łatwych obrazków logicznych na dobry początek',
       href: '/pl/books/nonogramy-zakodowane-obrazki-1',
     },
+    {
+      series: ['planery'],
+      label: 'Planery i dzienniki',
+      description: 'Do wypełniania, w twardej oprawie — Dziennik na 5 lat i Nasze 100 marzeń',
+      href: '/pl/planery',
+    },
   ],
   de: [
     {

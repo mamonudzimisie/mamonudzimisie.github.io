@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Podgląd stron planerów → public/samples/<slug>/1..8.webp.
+
+Nasze 100 marzeń: tytuł, wstęp, rozkładówka pomysłów, lista 1–100, dwie
+strony marzeń. Dziennik na 5 lat: tytuł, wstęp, „Moje pięć lat”, 1 i 2
+stycznia, 28–29 listopada, podsumowanie roku. Okładki: scripts/okladki-z-pdf.py.
+Wymaga pdftoppm.
+    python3 scripts/make_planery.py
+"""
+import subprocess
+import tempfile
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+BOOKS = ROOT.parent / 'word-search/books/Planery'
+SAMPLES = {
+    'nasze-100-marzen': (BOOKS / 'Nasze_100_Marzen/Nasze_100_Marzen.pdf', (1, 5, 6, 7, 8, 9, 10, 11)),
+    'dziennik-na-5-lat': (BOOKS / 'Kluska_Dziennik_5_Lat/Kluska_Dziennik_5_Lat.pdf', (1, 4, 5, 6, 7, 338, 339, 372)),
+}
+
+
+def main() -> None:
+    for slug, (pdf, pages) in SAMPLES.items():
+        out = ROOT / 'public/samples' / slug
+        out.mkdir(parents=True, exist_ok=True)
+        for i, page in enumerate(pages, start=1):
+            with tempfile.TemporaryDirectory() as tmp:
+                subprocess.run(['pdftoppm', '-r', '220', '-png', '-f', str(page), '-l', str(page),
+                                '-singlefile', str(pdf), f'{tmp}/p'], check=True)
+                Image.open(f'{tmp}/p.png').convert('RGB').save(out / f'{i}.webp', quality=80)
+        print(slug, len(pages), 'stron')
+
+
+if __name__ == '__main__':
+    main()
