@@ -52,6 +52,13 @@ const DOORS: Record<SiteLang, Door[]> = {
       href: '/pl/books/nonogramy-zakodowane-obrazki-1',
     },
     {
+      // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
+      series: ['lamiglowki-slowne'],
+      label: 'Łamigłówki słowne',
+      description: 'Pięć liter — 204 zagadki: zgadnij słowo z cudzych prób',
+      href: '/pl/books/piec-liter',
+    },
+    {
       series: ['planery'],
       label: 'Planery i dzienniki',
       description: 'Do wypełniania, w twardej oprawie — Dziennik na 5 lat i Nasze 100 marzeń',

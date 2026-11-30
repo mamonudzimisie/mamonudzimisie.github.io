@@ -41,6 +41,7 @@ COVERS = {
     'hiszpanski-w-wykreslankach-a1-a2': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki', MINI),
     'nonogramy-zakodowane-obrazki-1': ('Nonogramy/1-Latwe/pl', MINI),
     'wielki-polow': ('Wykreslanki_Tematyczne/Wedkarz', MINI),
+    'piec-liter': ('Pojedyncze/Piec_Liter', MINI),
     'sudoku-grossdruck-103': ('Sudoku/103-DuzyDruk-Prezent/de', 'twarda'),
     'large-print-sudoku-103': ('Sudoku/103-DuzyDruk-Prezent/en', 'twarda'),
     # Planery bez okladka.yaml: panel przodu (format + 0,197" × 0,236"),

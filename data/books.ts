@@ -1292,6 +1292,39 @@ export const books: Book[] = [
       keywords: ['bucket list dla par', 'dziennik dla par', 'prezent na rocznicę', 'prezent na ślub', '100 marzeń'],
     },
   },
+  {
+    slug: 'piec-liter',
+    title: 'Pięć liter',
+    subtitle: '204 łamigłówki słowne',
+    detailSubtitle: '204 łamigłówki słowne · Zgadnij słowo z cudzych prób',
+    ageRange: 'Dorośli',
+    category: 'inne',
+    series: 'lamiglowki-slowne',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Jedno słowo, pięć liter. Ktoś już próbował je zgadnąć, teraz Twoja kolej. Przy każdej zagadce są wpisane cudze próby razem ze znakami: litera na czarnym polu stoi na swoim miejscu, na szarym jest w słowie, ale gdzie indziej, a na białym nie ma jej wcale. Z tych wskazówek trzeba wydedukować ukryte słowo i wpisać je w pusty rząd. Wszystkie słowa są polskie, razem z Ą, Ę, Ł, Ó i Ż, a gdy utkniesz, podpowiedź pod zagadką powie, czy szukasz zwierzęcia, rzeczy z domu, czy czegoś z przyrody. Poręczny format zmieści się w torebce i plecaku.',
+    features: [
+      '204 zagadki: 68 łatwych, 68 średnich i 68 trudnych',
+      'Pięć wpisanych prób w zagadkach łatwych i średnich, cztery w trudnych',
+      'Polskie słowa z polskimi znakami',
+      'Podpowiedź do góry nogami pod każdą zagadką',
+      'Alfabet do skreślania liter, zasady i przykład na początek, rozwiązania na końcu',
+    ],
+    coverImage: '/covers/piec-liter.webp',
+    amazonUrl: 'https://www.amazon.pl/dp/8398452439',
+    featured: false,
+    formatInches: '5,71 × 8,07 cala',
+    pageCount: 108,
+    isbn: '978-83-984524-3-4',
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/piec-liter/${n}.webp`),
+    seo: {
+      title: 'Pięć liter – 204 łamigłówki słowne, zgadnij pięcioliterowe słowo',
+      description:
+        'Zgadywanka słowna na papierze: 204 zagadki z pięcioliterowymi polskimi słowami w trzech poziomach, z podpowiedziami i rozwiązaniami. Prezent dla miłośników krzyżówek i gier słownych.',
+      keywords: ['łamigłówki słowne', 'zgadywanka słowna', 'pięć liter', 'gry słowne dla dorosłych', 'zagadki językowe'],
+    },
+  },
 ];
 
 export function getBookBySlug(slug: string): Book | undefined {
