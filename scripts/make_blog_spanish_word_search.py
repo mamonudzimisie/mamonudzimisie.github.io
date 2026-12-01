@@ -18,9 +18,9 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from make_og import GRID, INK, NAVY, ORANGE, PAPER, body, cover, display, paste_with_shadow
+from make_og import cover, paste_with_shadow
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public/blog'
@@ -31,39 +31,49 @@ VOL = {1: SWS / 'Vol1_Beginner/Vol1_Beginner.pdf',
 
 W, H = 1600, 900
 
+# Gładkie jasne tło i Montserrat jak na okładkach serii (Kate 1.12: kratka i Baloo/Nunito były brzydkie).
+MONT = ROOT.parent / 'word-search/src/kdp/fonts'
+INK = '#2B2F3A'
+SOFT = '#6B7080'
+TOP, BOTTOM = (250, 248, 245), (238, 235, 230)
+LEVEL_COLORS = ['#7E5BA6', '#2F6E9E', '#C27A0E']      # fiolet, błękit, musztarda — jak okładki
+
+
+def mont(size, weight='Bold'):
+    return ImageFont.truetype(str(MONT / f'Montserrat-{weight}.ttf'), size)
+
 
 def paper(w, h):
-    grid = Image.new('RGBA', (w, h), (0, 0, 0, 0))
-    gd = ImageDraw.Draw(grid)
-    for x in range(0, w, 28):
-        gd.line([(x, 0), (x, h)], fill=GRID)
-    for y in range(0, h, 28):
-        gd.line([(0, y), (w, y)], fill=GRID)
-    return Image.alpha_composite(Image.new('RGBA', (w, h), PAPER), grid)
+    """Delikatny pionowy gradient, bez wzoru."""
+    img = Image.new('RGBA', (w, h))
+    d = ImageDraw.Draw(img)
+    for y in range(h):
+        t = y / max(h - 1, 1)
+        d.line([(0, y), (w, y)], fill=tuple(round(a + (b - a) * t) for a, b in zip(TOP, BOTTOM)) + (255,))
+    return img
 
 
 def series_image():
     img = paper(W, H)
     d = ImageDraw.Draw(img)
-    d.text((W / 2, 112), 'Spanish Word Search', font=display(78), fill=NAVY, anchor='ms')
-    d.text((W / 2, 168), 'Learn Spanish the Fun Way · three books, one step at a time',
-           font=body(34, 'Bold'), fill='#3B7A57', anchor='ms')
-    levels = [('spanish-word-search-beginner', 'Beginner', 'A1–A2 · 1,431 everyday words'),
-              ('spanish-word-search-intermediate', 'Intermediate', 'A2–B1 · 1,461 more words'),
-              ('spanish-word-search-verbs', 'Verbs', 'A2–B1 · 1,256 verb forms')]
-    cover_h = 500
-    xs = [W / 2 - 480, W / 2, W / 2 + 480]
-    cy = 210 + cover_h / 2 + 20
+    d.text((W / 2, 118), 'Spanish Word Search', font=mont(76, 'ExtraBold'), fill=INK, anchor='ms')
+    d.text((W / 2, 172), 'THREE BOOKS  ·  ONE STEP AT A TIME', font=mont(26, 'SemiBold'), fill=SOFT, anchor='ms')
+    levels = [('spanish-word-search-beginner', 'BEGINNER · A1–A2', '1,431 everyday words'),
+              ('spanish-word-search-intermediate', 'INTERMEDIATE · A2–B1', '1,461 more words'),
+              ('spanish-word-search-verbs', 'VERBS · A2–B1', '1,256 verb forms')]
+    cover_h = 520
+    xs = [W / 2 - 470, W / 2, W / 2 + 470]
+    cy = 228 + cover_h / 2
     for (slug, _, _), x in zip(levels, xs):
         paste_with_shadow(img, cover(slug, cover_h), (x, cy))
     d = ImageDraw.Draw(img)
-    ay = cy + cover_h / 2 + 52
-    d.line([(xs[0] - 150, ay), (xs[2] + 170, ay)], fill=ORANGE, width=6)
-    d.polygon([(xs[2] + 196, ay), (xs[2] + 166, ay - 16), (xs[2] + 166, ay + 16)], fill=ORANGE)
-    for (_, level, note), x in zip(levels, xs):
-        d.ellipse([x - 13, ay - 13, x + 13, ay + 13], fill=ORANGE)
-        d.text((x, ay + 58), level, font=display(44), fill=NAVY, anchor='ms')
-        d.text((x, ay + 98), note, font=body(28), fill=INK, anchor='ms')
+    py = cy + cover_h / 2 + 58
+    for (_, level, note), x, col in zip(levels, xs, LEVEL_COLORS):
+        f = mont(24, 'Bold')
+        tw = d.textlength(level, font=f)
+        d.rounded_rectangle([x - tw / 2 - 22, py - 22, x + tw / 2 + 22, py + 22], radius=22, fill=col)
+        d.text((x, py), level, font=f, fill='white', anchor='mm')
+        d.text((x, py + 62), note, font=mont(28, 'Medium'), fill=INK, anchor='ms')
     return img
 
 
@@ -102,7 +112,7 @@ def framed(crops, caption, gap=50):
         canvas.alpha_composite(c, (x, pad))
         x += c.width + gap
     d = ImageDraw.Draw(canvas)
-    d.text((canvas.width / 2, pad + ch + 84), caption, font=body(34, 'Bold'), fill=NAVY, anchor='ms')
+    d.text((canvas.width / 2, pad + ch + 82), caption, font=mont(30, 'SemiBold'), fill=INK, anchor='ms')
     return canvas
 
 
@@ -121,16 +131,16 @@ def main():
                 'One topic per page · 15 × 15 grid · words with English meanings'),
          'spanish-word-search-page.webp', max_w=1200)
     # zbliżenie listy (tom 1, #1 Family)
-    save(framed([region(render(1, 4, 220), 0.685, 0.92, margin=10)],
+    save(framed([region(render(1, 4, 220), 0.672, 0.92, margin=0, threshold=250)],
                 'Every noun comes with its article: la madre · mother'),
          'spanish-word-search-word-list.webp')
     # Falsos amigos (tom 2, #71)
-    save(framed([region(render(2, 74, 220), 0.685, 0.92, margin=10)],
+    save(framed([region(render(2, 74, 220), 0.672, 0.92, margin=0, threshold=250)],
                 'Volume 2: false friends – embarazada is not “embarrassed”'),
          'spanish-word-search-false-friends.webp')
     # tom 3: strona gramatyki (góra) + lista form pod zagadką
     grammar = region(render(3, 5, 200), 0.03, 0.50, margin=30)
-    forms = region(render(3, 6, 200), 0.685, 0.92, margin=10)
+    forms = region(render(3, 6, 200), 0.672, 0.92, margin=0, threshold=250)
     save(framed([grammar, forms], 'Volume 3: a short grammar page, then the forms to find'),
          'spanish-word-search-verbs.webp')
     # rozwiązania tomu 1: tytuł i pierwszy rząd miniatur
