@@ -48,6 +48,8 @@ COVERS = {
     # grzbiet wynika z szerokości PDF-a.
     'nasze-100-marzen': ('Planery/Nasze_100_Marzen', ('twarda', 6.197, 9.236)),
     'dziennik-na-5-lat': ('Planery/Kluska_Dziennik_5_Lat', ('twarda', 6.197, 9.236)),
+    'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236)),
+    'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
 }
 
 

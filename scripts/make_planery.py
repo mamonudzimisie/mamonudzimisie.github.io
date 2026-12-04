@@ -18,6 +18,8 @@ BOOKS = ROOT.parent / 'word-search/books/Planery'
 SAMPLES = {
     'nasze-100-marzen': (BOOKS / 'Nasze_100_Marzen/Nasze_100_Marzen.pdf', (1, 5, 6, 7, 8, 9, 10, 11)),
     'dziennik-na-5-lat': (BOOKS / 'Kluska_Dziennik_5_Lat/Kluska_Dziennik_5_Lat.pdf', (1, 4, 5, 6, 7, 338, 339, 372)),
+    'na-marginesie': (BOOKS / 'Na_Marginesie/Na_Marginesie.pdf', (1, 4, 6, 7, 8, 10, 40, 41)),
+    'kaligrafia': (BOOKS.parent / 'Pojedyncze/Kaligrafia/Kaligrafia.pdf', (1, 3, 6, 9, 25, 40, 58, 78)),
 }
 
 

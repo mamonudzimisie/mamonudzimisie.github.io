@@ -103,9 +103,9 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
   {
     id: 'planery',
     text: {
-      pl: { name: 'Planery i dzienniki', description: 'Dzienniki do wypełniania w twardej oprawie: na pięć lat wspomnień i na sto wspólnych marzeń.' },
-      de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher im Hardcover: fünf Jahre Erinnerungen und hundert gemeinsame Träume.' },
-      en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals in hardcover: five years of memories and a hundred shared dreams.' },
+      pl: { name: 'Planery i dzienniki', description: 'Do wypełniania własną ręką: na pięć lat wspomnień, na sto wspólnych marzeń, na przeczytane książki, a także zeszyt do ładnego pisma.' },
+      de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher: fünf Jahre Erinnerungen, hundert gemeinsame Träume, ein Lesetagebuch und ein Kalligrafie-Übungsheft.' },
+      en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals: five years of memories, a hundred shared dreams, a reading journal and a calligraphy workbook.' },
     },
   },
 ];

@@ -648,23 +648,25 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'planery',
-    seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat, bucket list dla par',
+    seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat, dziennik czytelniczy, kaligrafia',
     seoDescription:
-      'Dzienniki do wypełniania w twardej oprawie: Dziennik na 5 lat z pytaniem na każdy dzień i Nasze 100 marzeń, bucket list dla dwojga. Pomysł na prezent.',
+      'Dzienniki do wypełniania: Dziennik na 5 lat z pytaniem na każdy dzień, Nasze 100 marzeń dla dwojga, dziennik czytelniczy Na marginesie i zeszyt Kaligrafia. Pomysł na prezent.',
     eyebrow: 'Planery i dzienniki',
     h1: 'Planery i dzienniki do wypełniania',
     intro: [
-      'Te książki nie mają zagadek ani rozwiązań na końcu. Wypełnia się je samemu albo we dwoje, a z czasem stają się zapisem tego, co się wydarzyło: odpowiedzi z pięciu kolejnych lat albo marzeń, które udało się spełnić we dwoje.',
-      'Oba dzienniki są bez dat, więc zaczyna się je w dowolnym dniu, i oba mają twardą oprawę, która wytrzyma lata noszenia i zapisywania. Dlatego dobrze sprawdzają się jako prezent.',
+      'Te książki nie mają zagadek ani rozwiązań na końcu. Wypełnia się je samemu albo we dwoje, a z czasem stają się zapisem tego, co się wydarzyło: odpowiedzi z pięciu kolejnych lat, marzeń spełnionych we dwoje albo przeczytanych książek.',
+      'Dzienniki są bez dat, więc zaczyna się je w dowolnym dniu, i mają twardą oprawę, która wytrzyma lata noszenia i zapisywania. Obok nich zeszyt Kaligrafia, w miękkiej oprawie, do ćwiczenia ładnego pisma. Wszystkie dobrze sprawdzają się jako prezent.',
     ],
     booksHeading: 'Nasze dzienniki',
-    bookSlugs: ['dziennik-na-5-lat', 'nasze-100-marzen'],
+    bookSlugs: ['dziennik-na-5-lat', 'nasze-100-marzen', 'na-marginesie', 'kaligrafia'],
     sections: [
       {
         heading: 'Który wybrać?',
         bullets: [
           'Dziennik na 5 lat: na każdy dzień roku jedno pytanie i pięć miejsc na odpowiedzi, rok pod rokiem. Wystarczy minuta dziennie. Prezent dla mamy, przyjaciółki, siostry albo dla siebie.',
           'Nasze 100 marzeń: bucket list dla dwojga. Sto stron na wspólne marzenia, każde z planem, wspomnieniem i ramką na zdjęcie, a na start sto gotowych pomysłów. Prezent na ślub, rocznicę albo Walentynki.',
+          'Na marginesie: dziennik czytelniczy na 52 książki. Recenzja na rozkładówce, półka, paszport czytelnika, bingo i Książkowe Oscary. Prezent dla mola książkowego.',
+          'Kaligrafia: zeszyt ćwiczeń ładnego pisma dla dorosłych, od szlaczków przez litery i połączenia do przysłów i cytatów z polskiej poezji. Najpierw po śladzie, potem samodzielnie.',
         ],
       },
     ],
@@ -672,11 +674,11 @@ export const landings: Landing[] = [
     faq: [
       {
         q: 'Czy dzienniki mają daty?',
-        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz sama, więc zaczynasz kiedy chcesz. Nasze 100 marzeń nie ma żadnych dat.',
+        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz sama, więc zaczynasz kiedy chcesz. Nasze 100 marzeń i Na marginesie nie mają żadnych dat: dziennik czytelniczy wypełnisz w pół roku albo w trzy lata.',
       },
       {
         q: 'Gdzie kupić te książki?',
-        a: 'Oba dzienniki są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
+        a: 'Wszystkie są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
       },
     ],
     linksHeading: 'Przeczytaj też',
