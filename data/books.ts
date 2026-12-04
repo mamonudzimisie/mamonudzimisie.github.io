@@ -1312,7 +1312,7 @@ export const books: Book[] = [
       'Bez dat, kremowy papier, twarda oprawa',
     ],
     coverImage: '/covers/na-marginesie.webp',
-    coverAspect: '850/1353',
+    coverAspect: '850/1283',
     amazonUrl: 'https://www.amazon.pl/dp/B0HTQPD55S',
     featured: false,
     formatInches: '6 × 9 cala',

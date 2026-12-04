@@ -48,7 +48,9 @@ COVERS = {
     # grzbiet wynika z szerokości PDF-a.
     'nasze-100-marzen': ('Planery/Nasze_100_Marzen', ('twarda', 6.197, 9.236)),
     'dziennik-na-5-lat': ('Planery/Kluska_Dziennik_5_Lat', ('twarda', 6.197, 9.236)),
-    'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236)),
+    # Na marginesie: rama przodu stoi 3 mm od zawiasu, a 11 mm od reszty krawędzi;
+    # wycięcie sięga 8 mm w zawias, żeby rama była na środku (4. liczba, cale).
+    'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236, 8 / 25.4)),
     'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
 }
 
@@ -60,7 +62,9 @@ def render(pdf: Path) -> Image.Image:
         return Image.open(f'{tmp}/p.png').convert('RGB')
 
 
-def hard_box(folder: Path, im: Image.Image, panel: tuple[float, float] | None = None) -> tuple[int, int, int, int]:
+def hard_box(folder: Path, im: Image.Image, panel: tuple[float, ...] | None = None) -> tuple[int, int, int, int]:
+    into_hinge = panel[2] if panel and len(panel) > 2 else 0.0
+    panel = panel[:2] if panel else None
     if panel:
         wrap, w, h = 0.591, im.width / DPI, im.height / DPI
         t = {'calosc': [w, h], 'przod': list(panel), 'zawiniecie': wrap, 'zawias': 0.394,
@@ -70,7 +74,7 @@ def hard_box(folder: Path, im: Image.Image, panel: tuple[float, float] | None = 
         t = yaml.safe_load((folder / 'okladka.yaml').read_text())['twarda']
     px = im.width / t['calosc'][0]
     front_x0 = t['zawiniecie'] + t['przod'][0] + t['grzbiet']
-    x0 = front_x0 + t['zawias']
+    x0 = front_x0 + t['zawias'] - into_hinge
     x1 = front_x0 + t['przod'][0]
     # Ramka okładki na stronie ma proporcje 3:4, a przód bez zawiasu jest
     # wyższy - przycinamy po równo z góry i z dołu (jak okładki 103 z 21.11).
