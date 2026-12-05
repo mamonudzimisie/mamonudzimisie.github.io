@@ -2,6 +2,7 @@
 title: Łamigłówki na prezent na Mikołajki i pod choinkę – coś dla każdego w rodzinie
 excerpt: Jaka książka z łamigłówkami dla dziecka, babci, fana sudoku, wędkarza i miłośnika gór? Krótki poradnik, jak trafić z poziomem.
 date: 2026-10-29
+image: /blog/lamiglowki-na-prezent-miniatura.webp
 ---
 
 > Szukasz prezentu, który nie skończy w szufladzie i nie potrzebuje ładowarki? Książka z łamigłówkami to kilka tygodni spokojnych wieczorów, trzeba tylko trafić z poziomem.
