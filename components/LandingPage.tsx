@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import BookCard from '@/components/BookCard';
+import InsideBook from '@/components/InsideBook';
 import { getBookBySlug, type Book } from '@/data/books';
 import type { Landing } from '@/data/landings';
 import { SITE_URL } from '@/lib/site';
@@ -83,6 +84,8 @@ export default function LandingPage({ landing }: { landing: Landing }) {
             </div>
           </div>
         ))}
+
+        {landing.inside && <InsideBook lang={landing.lang} inside={landing.inside} />}
 
         <div className="mt-16 max-w-3xl space-y-12">
           {landing.sections.map((section) => (

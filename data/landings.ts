@@ -1,4 +1,5 @@
 import type { SiteLang } from '@/lib/catalog-i18n';
+import type { InsideBookStrings } from '@/components/InsideBook';
 
 // Strony docelowe pod konkretne frazy („wykreślanki dla dzieci”, „sudoku dla
 // seniorów”…) i strony serii, na które prowadzą drzwi ze strony głównej —
@@ -24,6 +25,8 @@ export type Landing = {
   // Zamiast jednej siatki: książki w grupach (np. po seriach) — każda grupa ma
   // nagłówek, krótki opis i opcjonalny link do strony serii. Wtedy bookSlugs = [].
   bookGroups?: { heading: string; description?: string; href?: string; linkLabel?: string; bookSlugs: string[] }[];
+  // „Zajrzyj do środka” z otwartą książką, pod listą książek (seria dużym drukiem).
+  inside?: InsideBookStrings;
   sections: LandingSection[];
   faqHeading: string;
   faq: { q: string; a: string }[];
@@ -114,6 +117,13 @@ export const landings: Landing[] = [
     ],
     booksHeading: 'Trzy tomy, od rozgrzewki po bardzo trudne',
     bookSlugs: ['sudoku-duzym-drukiem-102', 'sudoku-duzym-drukiem-100', 'sudoku-duzym-drukiem-101'],
+    inside: {
+      eyebrow: 'Zajrzyj do środka',
+      title: 'Duży druk, który naprawdę widać',
+      text: 'Dwie zagadki na stronę, wyraźne kratki i cyfry, które nie męczą oczu. Tak wygląda środek naszych książek z sudoku dużym drukiem.',
+      link: 'Zobacz książkę',
+      slug: 'sudoku-duzym-drukiem-100',
+    },
     sections: [
       {
         heading: 'Który tom wybrać?',
@@ -173,6 +183,13 @@ export const landings: Landing[] = [
     ],
     booksHeading: 'Unsere Bücher im Großdruck',
     bookSlugs: ['sudoku-grossdruck-100', 'sudoku-grossdruck-103', 'weihnachts-wortsuchratsel'],
+    inside: {
+      eyebrow: 'Ein Blick hinein',
+      title: 'Großdruck, den man wirklich lesen kann',
+      text: 'Zwei Rätsel pro Seite, klare Kästchen und Ziffern, die die Augen schonen. So sehen unsere Sudoku-Bücher im Großdruck von innen aus.',
+      link: 'Zum Buch',
+      slug: 'sudoku-grossdruck-100',
+    },
     sections: [
       {
         heading: 'Welches Buch passt?',
@@ -231,6 +248,13 @@ export const landings: Landing[] = [
     ],
     booksHeading: 'Four books, from warm-up to very hard',
     bookSlugs: ['large-print-sudoku-102', 'large-print-sudoku-100', 'large-print-sudoku-101', 'large-print-sudoku-103'],
+    inside: {
+      eyebrow: 'Look inside',
+      title: 'Large print you can actually read',
+      text: 'Two puzzles per page, clear grids and digits that are easy on the eyes. This is what the inside of our large print sudoku books looks like.',
+      link: 'See the book',
+      slug: 'large-print-sudoku-100',
+    },
     sections: [
       {
         heading: 'Which book should I choose?',
