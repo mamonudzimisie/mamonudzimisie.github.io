@@ -2,7 +2,8 @@ import type { MetadataRoute } from 'next';
 import { books } from '@/data/books';
 import { landings } from '@/data/landings';
 import { getAllPosts, getPosts } from '@/data/posts';
-import { canonicalBookHref } from '@/lib/catalog-i18n';
+import { canonicalBookHref, seriesHref } from '@/lib/catalog-i18n';
+import { seriesStaticParams } from '@/components/SeriesPage';
 import { SITE_URL } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/de/datenschutz',
     '/en/privacy',
     ...landings.map((landing) => `/${landing.lang}/${landing.slug}`),
+    ...(['pl', 'de', 'en'] as const).flatMap((lang) => seriesStaticParams(lang).map(({ id }) => seriesHref(lang, id))),
     // Pusty blog to „thin content” — lista trafia do sitemapy dopiero z pierwszym wpisem.
     ...(['pl', 'de', 'en'] as const).filter((lang) => getPosts(lang).length > 0).map((lang) => `/${lang}/blog`),
   ].map((route) => ({ url: `${SITE_URL}${route}` }));

@@ -1,8 +1,28 @@
 import Link from 'next/link';
 import BookCard from '@/components/BookCard';
+import BookRow from '@/components/BookRow';
 import { BOOK_LANGS, type Book } from '@/data/books';
-import { CATALOG_STRINGS, type SiteLang } from '@/lib/catalog-i18n';
-import { SERIES } from '@/data/series';
+import { CATALOG_STRINGS, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
+import { SERIES, type BookSeries } from '@/data/series';
+
+// Serie łączone w katalogu w jedną sekcję (w danych zostają osobne, bo
+// osobne są ich strony i drzwi). Klucz to pierwsza seria grupy — w jej
+// miejscu stoi sekcja; pozostałe dostają w niej tylko kotwicę, żeby link
+// „Seria: …” ze strony książki (/books#<seria>) dalej trafiał.
+// href: strona z całą grupą (tu landing „Sudoku” z obiema seriami).
+type MergedSection = { series: BookSeries[]; name: string; description: string; href: string };
+const MERGED: Partial<Record<SiteLang, MergedSection[]>> = {
+  pl: [
+    {
+      // Jak drzwi „Sudoku” na stronie głównej; duży druk na początku.
+      series: ['sudoku-duzy-druk', 'lamiglowki-logiczne'],
+      name: 'Sudoku',
+      description:
+        'Duży druk dla seniorów (duże cyfry, dwie zagadki na stronę), klasyka w czterech poziomach, sudoku mini i Killer Sudoku.',
+      href: '/pl/sudoku',
+    },
+  ],
+};
 
 // Katalog bez filtrów: książki w języku strony, pogrupowane w serie
 // (data/series.ts) w tej samej kolejności co drzwi na stronie głównej.
@@ -25,21 +45,46 @@ export default function BookCatalog({
     <div>
       <div className="space-y-16 sm:space-y-20">
         {SERIES.map(({ id, text }) => {
-          const inSeries = ownBooks.filter((book) => book.series === id);
+          const merged = MERGED[siteLang]?.find((m) => m.series.includes(id));
+          // Dalsze serie grupy są już w sekcji pierwszej.
+          if (merged && merged.series[0] !== id) return null;
+          const ids = merged ? merged.series : [id];
+          const inSeries = ids.flatMap((s) => ownBooks.filter((book) => book.series === s));
           if (inSeries.length === 0) return null;
+          const name = merged ? merged.name : text[siteLang].name;
+          const description = merged ? merged.description : text[siteLang].description;
+          const href = merged ? merged.href : seriesHref(siteLang, id);
           return (
             <section key={id} id={id} className="scroll-mt-8 border-t border-ink/10 pt-8 sm:pt-10">
+              {ids.slice(1).map((other) => (
+                <span key={other} id={other} className="block scroll-mt-8" aria-hidden="true" />
+              ))}
               <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8">
-                <h2 className="font-display text-2xl font-700 text-navy sm:text-3xl">{text[siteLang].name}</h2>
-                <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/70">
-                  {t.seriesCount(inSeries.length)}
-                </p>
+                <h2 className="font-display text-2xl font-700 text-navy sm:text-3xl">
+                  <Link href={href} className="group inline-flex items-baseline gap-2 transition-colors hover:text-orange-ink">
+                    {name}
+                    <span aria-hidden="true" className="text-xl text-orange transition-transform group-hover:translate-x-1">→</span>
+                  </Link>
+                </h2>
+                <Link
+                  href={href}
+                  className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/70 transition-colors hover:text-orange-ink"
+                >
+                  {t.seriesAll} · {t.seriesCount(inSeries.length)}
+                </Link>
               </div>
-              <p className="mt-2 max-w-2xl text-ink/70">{text[siteLang].description}</p>
-              <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-12 sm:mt-10 sm:grid-cols-3 sm:gap-x-8 sm:gap-y-16 lg:grid-cols-4">
-                {inSeries.map((book) => (
-                  <BookCard key={book.slug} book={book} siteLang={siteLang} />
-                ))}
+              <p className="mt-2 max-w-2xl text-ink/70">{description}</p>
+              <div className="mt-8 sm:mt-10">
+                <BookRow prevLabel={t.rowPrev} nextLabel={t.rowNext}>
+                  {inSeries.map((book) => (
+                    <div
+                      key={book.slug}
+                      className="w-[calc(50%-0.625rem)] shrink-0 snap-start sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/4)]"
+                    >
+                      <BookCard book={book} siteLang={siteLang} />
+                    </div>
+                  ))}
+                </BookRow>
               </div>
             </section>
           );

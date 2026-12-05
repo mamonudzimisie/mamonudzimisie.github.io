@@ -21,6 +21,12 @@ export type CatalogStrings = {
   otherLangLinks: Record<BookLang, string>;
   seriesCount: (n: number) => string;
   seriesLabel: string;
+  // Wiersz serii w katalogu (przewijany w bok) i podstrona serii.
+  rowPrev: string;
+  rowNext: string;
+  seriesAll: string;
+  seriesBack: string;
+  seriesSeoTitle: (name: string) => string;
   card: {
     coverAlt: (title: string) => string;
     comingSoon: string;
@@ -73,6 +79,11 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     otherLangLinks: { pl: 'po polsku', de: 'po niemiecku', en: 'po angielsku' },
     seriesCount: (n) => `${n} ${n === 1 ? 'książka' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 'książki' : 'książek'}`,
     seriesLabel: 'Seria',
+    rowPrev: 'Poprzednie książki',
+    rowNext: 'Następne książki',
+    seriesAll: 'Cała seria',
+    seriesBack: 'Katalog książek',
+    seriesSeoTitle: (name) => `${name} — wszystkie książki z serii`,
     card: {
       coverAlt: (title) => `Okładka książki ${title}`,
       comingSoon: 'Wkrótce',
@@ -134,6 +145,11 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     otherLangLinks: { pl: 'auf Polnisch', de: 'auf Deutsch', en: 'auf Englisch' },
     seriesCount: (n) => `${n} ${n === 1 ? 'Buch' : 'Bücher'}`,
     seriesLabel: 'Reihe',
+    rowPrev: 'Vorherige Bücher',
+    rowNext: 'Weitere Bücher',
+    seriesAll: 'Ganze Reihe',
+    seriesBack: 'Bücherkatalog',
+    seriesSeoTitle: (name) => `${name} — alle Bücher der Reihe`,
     card: {
       coverAlt: (title) => `Buchcover ${title}`,
       comingSoon: 'Bald',
@@ -195,6 +211,11 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     otherLangLinks: { pl: 'in Polish', de: 'in German', en: 'in English' },
     seriesCount: (n) => `${n} ${n === 1 ? 'book' : 'books'}`,
     seriesLabel: 'Series',
+    rowPrev: 'Previous books',
+    rowNext: 'More books',
+    seriesAll: 'Whole series',
+    seriesBack: 'Book catalogue',
+    seriesSeoTitle: (name) => `${name} — all books in the series`,
     card: {
       coverAlt: (title) => `Book cover: ${title}`,
       comingSoon: 'Soon',
@@ -258,4 +279,11 @@ export function canonicalBookHref(book: Book): string {
 // inaczej ten sam opis konkurowałby sam ze sobą pod dwoma adresami.
 export function shouldIndexDetail(book: Book, siteLang: SiteLang): boolean {
   return canonicalSection(book) === siteLang;
+}
+
+// Podstrona serii: /pl/seria/<id>, /de/serie/<id>, /en/series/<id>.
+export const SERIES_SEGMENT: Record<SiteLang, string> = { pl: 'seria', de: 'serie', en: 'series' };
+
+export function seriesHref(lang: SiteLang, id: string): string {
+  return `/${lang}/${SERIES_SEGMENT[lang]}/${id}`;
 }
