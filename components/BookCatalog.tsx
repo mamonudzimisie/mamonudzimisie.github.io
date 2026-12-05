@@ -7,8 +7,8 @@ import { SERIES, type BookSeries } from '@/data/series';
 
 // Serie łączone w katalogu w jedną sekcję (w danych zostają osobne, bo
 // osobne są ich strony i drzwi). Klucz to pierwsza seria grupy — w jej
-// miejscu stoi sekcja; pozostałe dostają w niej tylko kotwicę, żeby link
-// „Seria: …” ze strony książki (/books#<seria>) dalej trafiał.
+// miejscu stoi sekcja; pozostałe dostają w niej tylko kotwicę, żeby
+// stare linki /books#<seria> dalej trafiały.
 // href: strona z całą grupą (tu landing „Sudoku” z obiema seriami).
 type MergedSection = { series: BookSeries[]; name: string; description: string; href: string };
 const MERGED: Partial<Record<SiteLang, MergedSection[]>> = {

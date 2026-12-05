@@ -1,7 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { LANG_LABELS, books, getBookBySlug, type Book } from '@/data/books';
-import { CATALOG_STRINGS, canonicalBookHref, type SiteLang } from '@/lib/catalog-i18n';
+import { CATALOG_STRINGS, canonicalBookHref, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
+import { seriesBooks } from '@/components/SeriesPage';
 import { SITE_URL } from '@/lib/site';
 import SamplePreview, { IconEye } from '@/components/SamplePreview';
 import BookCard from '@/components/BookCard';
@@ -140,7 +141,9 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
             </p>
           </div>
           <Link
-            href={`/${siteLang}/books#${book.series}`}
+            // Strona serii w języku strony; gdy seria nie ma tu książek (np. tom DE
+            // oglądany w sekcji PL), strona serii w języku książki.
+            href={seriesHref(seriesBooks(siteLang, book.series).length > 0 ? siteLang : book.lang, book.series)}
             className="mt-5 inline-block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-orange-ink transition-colors hover:text-navy"
           >
             {t.seriesLabel}: {seriesText(book.series, siteLang).name} →
