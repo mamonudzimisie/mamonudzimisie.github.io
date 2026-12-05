@@ -41,6 +41,7 @@ COVERS = {
     'hiszpanski-w-wykreslankach-a1-a2': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki', MINI),
     'nonogramy-zakodowane-obrazki-1': ('Nonogramy/1-Latwe/pl', MINI),
     'wielki-polow': ('Wykreslanki_Tematyczne/Wedkarz', MINI),
+    'babcia-wie-najlepiej': ('Wykreslanki_Tematyczne/Babcia', MINI),
     'piec-liter': ('Pojedyncze/Piec_Liter', MINI),
     'sudoku-grossdruck-103': ('Sudoku/103-DuzyDruk-Prezent/de', 'twarda'),
     'large-print-sudoku-103': ('Sudoku/103-DuzyDruk-Prezent/en', 'twarda'),

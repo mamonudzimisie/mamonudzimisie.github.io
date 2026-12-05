@@ -398,6 +398,39 @@ export const books: Book[] = [
     },
   },
   {
+    // Czeka na publikację w KDP. Gdy będzie link (amazon.pl): wpisać amazonUrl,
+    // usunąć comingSoon, dodać isbn.
+    slug: 'babcia-wie-najlepiej',
+    title: 'Babcia wie najlepiej',
+    subtitle: '50 wykreślanek dużym drukiem',
+    ageRange: 'Dorośli',
+    category: 'wykreslanki',
+    series: 'wykreslanki-tematyczne',
+    audience: 'duzy-druk',
+    lang: 'pl',
+    description:
+      'Pierogi, swetry na drutach, bajki na dobranoc — i cierpliwość dla całej rodziny. Ta książka jest dla tej, która zawsze wie najlepiej. 50 wykreślanek dużym drukiem o wszystkim, co kojarzy się z babcią: kuchnia i niedzielny obiad, przetwory w spiżarni, robótki, działka i kwiaty na parapecie, stary kredens i album ze zdjęciami, wnuki, święta, wspomnienia z młodości. Każda plansza to jeden temat i 12 słów do znalezienia, a między planszami czeka 41 ciekawostek „Czy wiesz, że…”. Ciepły prezent na Dzień Babci, imieniny, urodziny albo pod choinkę.',
+    features: [
+      '50 wykreślanek dużym drukiem, 600 słów do znalezienia',
+      '41 ciekawostek o kuchni, domu, ogrodzie i dawnych zwyczajach',
+      'Lista słów z kratkami do odhaczania pod każdą planszą',
+      'Strona z dedykacją, rozwiązania i dyplom Najlepszej Babci na Świecie',
+    ],
+    coverImage: '/covers/babcia-wie-najlepiej.webp',
+    amazonUrl: '',
+    featured: false,
+    comingSoon: true,
+    formatInches: '5,71 × 8,07 cala',
+    pageCount: 106,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/babcia-wie-najlepiej/${n}.webp`),
+    seo: {
+      title: 'Babcia wie najlepiej – 50 wykreślanek dużym drukiem, prezent dla babci',
+      description:
+        '50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, 600 słów, 41 ciekawostek i dyplom Najlepszej Babci na Świecie. Prezent na Dzień Babci.',
+      keywords: ['prezent dla babci', 'wykreślanki dla seniorów', 'wykreślanki duży druk', 'prezent na Dzień Babci', 'łamigłówki dla babci'],
+    },
+  },
+  {
     slug: 'weihnachts-wortsuchratsel',
     title: 'Weihnachts-Wortsuchrätsel',
     subtitle: '80 Rätsel im Großdruck, mit Lösungen',
