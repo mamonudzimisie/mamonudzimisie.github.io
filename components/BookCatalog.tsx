@@ -24,6 +24,14 @@ const MERGED: Partial<Record<SiteLang, MergedSection[]>> = {
   ],
 };
 
+// Serie przesunięte w katalogu na sam dół (Kate 2026-12-05: Znajdź słówko się
+// nie sprzedaje). Drzwi na stronie głównej zostają w kolejności z data/series.ts.
+const CATALOG_LAST: BookSeries[] = ['znajdz-slowko'];
+const CATALOG_SERIES = [
+  ...SERIES.filter(({ id }) => !CATALOG_LAST.includes(id)),
+  ...SERIES.filter(({ id }) => CATALOG_LAST.includes(id)),
+];
+
 // Katalog bez filtrów: książki w języku strony, pogrupowane w serie
 // (data/series.ts) w tej samej kolejności co drzwi na stronie głównej.
 // Książki w innych językach są w katalogach pozostałych wersji strony —
@@ -44,7 +52,7 @@ export default function BookCatalog({
   return (
     <div>
       <div className="space-y-16 sm:space-y-20">
-        {SERIES.map(({ id, text }) => {
+        {CATALOG_SERIES.map(({ id, text }) => {
           const merged = MERGED[siteLang]?.find((m) => m.series.includes(id));
           // Dalsze serie grupy są już w sekcji pierwszej.
           if (merged && merged.series[0] !== id) return null;
