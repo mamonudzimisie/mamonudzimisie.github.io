@@ -409,8 +409,6 @@ export const books: Book[] = [
     },
   },
   {
-    // Czeka na publikację w KDP. Gdy będzie link (amazon.pl): wpisać amazonUrl,
-    // usunąć comingSoon, dodać isbn.
     slug: 'cala-babcia',
     author: 'Katarzyna Zalewska',
     title: 'Cała babcia',
@@ -420,6 +418,7 @@ export const books: Book[] = [
     series: 'wykreslanki-tematyczne',
     audience: 'duzy-druk',
     lang: 'pl',
+    isbn: '978-83-984524-5-8',
     description:
       'Pierogi, swetry na drutach, bajki na dobranoc — i cierpliwość dla całej rodziny. Ta książka jest dla tej, która zawsze ma czas. 50 wykreślanek dużym drukiem o wszystkim, co kojarzy się z babcią: kuchnia i niedzielny obiad, przetwory w spiżarni, robótki, działka i kwiaty na parapecie, stary kredens i album ze zdjęciami, wnuki, święta, wspomnienia z młodości. Każda plansza to jeden temat i 12 słów do znalezienia, a między planszami czeka 41 ciekawostek „Czy wiesz, że…”. Ciepły prezent na Dzień Babci, imieniny, urodziny albo pod choinkę.',
     features: [
@@ -429,9 +428,8 @@ export const books: Book[] = [
       'Strona z dedykacją, rozwiązania i dyplom Najlepszej Babci na Świecie',
     ],
     coverImage: '/covers/cala-babcia.webp',
-    amazonUrl: '',
+    amazonUrl: 'https://www.amazon.pl/dp/8398452455',
     featured: false,
-    comingSoon: true,
     formatInches: '5,71 × 8,07 cala',
     pageCount: 106,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/cala-babcia/${n}.webp`),
