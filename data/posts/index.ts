@@ -19,6 +19,8 @@ export type Post = {
   // Obrazek na liście wpisów: `image` z nagłówka, inaczej pierwszy obrazek
   // z treści, inaczej okładka pierwszej książki ze znacznika {{ksiazki}}.
   image?: string;
+  // Miniatura 3:2 na listę wpisów ze scripts/make_blog_thumbs.py, jeśli jest.
+  thumb?: string;
   // Obrazek do udostępniania (og:image): jak `image`, ale zamiast pionowej
   // okładki poziomy obrazek książki 1200×630 z public/og/books.
   ogImage?: string;
@@ -88,6 +90,11 @@ function renderMarkdown(content: string, lang: PostLang): { html: string; puzzle
   return { html: marked.parse(withPuzzles) as string, puzzles };
 }
 
+function thumbFor(lang: PostLang, slug: string): { thumb?: string } {
+  const rel = `/blog/thumbs/${lang}-${slug}.webp`;
+  return fs.existsSync(path.join(process.cwd(), 'public', rel)) ? { thumb: rel } : {};
+}
+
 function findPostImage(data: Record<string, unknown>, content: string): string | undefined {
   if (typeof data.image === 'string') return data.image;
   const markdownImage = content.match(/!\[[^\]]*\]\(([^)\s]+)/);
@@ -128,6 +135,7 @@ export function getPosts(lang: PostLang): Post[] {
         excerpt: String(data.excerpt ?? ''),
         date: toDateString(data.date),
         image: findPostImage(data, content),
+        ...thumbFor(lang, file.replace(/\.md$/, '')),
         ogImage: findOgImage(data, content),
         ...renderMarkdown(content, lang),
       };

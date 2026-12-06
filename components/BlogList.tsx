@@ -33,7 +33,15 @@ export default function BlogList({ lang }: { lang: PostLang }) {
               <li key={post.slug}>
                 <article className="group relative flex h-full flex-col">
                   <div className="relative aspect-[3/2] overflow-hidden rounded-md bg-paper-soft">
-                    {post.image ? (
+                    {post.thumb ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={post.thumb}
+                        alt=""
+                        loading="lazy"
+                        className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                      />
+                    ) : post.image ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img
                         src={post.image}
