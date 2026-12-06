@@ -26,15 +26,12 @@ export default function BlogList({ lang }: { lang: PostLang }) {
         {posts.length === 0 ? (
           <p className="mt-6 text-ink/80">{t.empty}</p>
         ) : (
-          <ul className="mt-12 grid gap-x-10 gap-y-14 sm:grid-cols-2">
-            {posts.map((post, index) => (
-              // Najnowszy wpis szerzej: obrazek obok tekstu na całą szerokość.
-              <li key={post.slug} className={index === 0 ? 'sm:col-span-2' : ''}>
-                <article
-                  className={`group relative flex h-full flex-col ${
-                    index === 0 ? 'lg:grid lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-12' : ''
-                  }`}
-                >
+          // Równa siatka, po trzy w rzędzie (Kate, 2026-12-06: czytelniej niż
+          // wyróżniony szeroki pierwszy wpis).
+          <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {posts.map((post) => (
+              <li key={post.slug}>
+                <article className="group relative flex h-full flex-col">
                   <div className="relative aspect-[3/2] overflow-hidden rounded-md bg-paper-soft">
                     {post.image ? (
                       // eslint-disable-next-line @next/next/no-img-element
@@ -56,11 +53,7 @@ export default function BlogList({ lang }: { lang: PostLang }) {
                   <time dateTime={post.date} className="mt-5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/70">
                     {formatPostDate(post.date, lang)}
                   </time>
-                  <h2
-                    className={`mt-2 font-display font-700 leading-snug text-navy ${
-                      index === 0 ? 'text-2xl lg:text-4xl' : 'text-2xl'
-                    }`}
-                  >
+                  <h2 className="mt-2 font-display text-xl font-700 leading-snug text-navy sm:text-2xl">
                     {/* Link rozciągnięty na całą kartę (after:inset-0). */}
                     <Link
                       href={`/${lang}/blog/${post.slug}`}
@@ -69,7 +62,7 @@ export default function BlogList({ lang }: { lang: PostLang }) {
                       {post.title}
                     </Link>
                   </h2>
-                  <p className="mt-3 leading-relaxed text-ink/70">{post.excerpt}</p>
+                  <p className="mt-3 line-clamp-3 leading-relaxed text-ink/70">{post.excerpt}</p>
                   <span aria-hidden="true" className="mt-4 text-sm font-medium text-navy">
                     {t.more} →
                   </span>
