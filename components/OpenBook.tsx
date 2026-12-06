@@ -1,7 +1,9 @@
 // Makieta otwartej książki z dwóch stron przykładowych — zamiast zdjęcia
 // produktowego. Widok z góry: dwie kartki, cień w grzbiecie, krawędzie
 // kolejnych kartek pod spodem i ołówek obok.
-export default function OpenBook({ left, right }: { left: string; right: string }) {
+// `alt` opisuje strony dla wyszukiwarki grafik; czytniki ekranu i tak pomijają
+// całą makietę (aria-hidden), bo obok stoi zwykły link do książki.
+export default function OpenBook({ left, right, alt }: { left: string; right: string; alt?: string }) {
   return (
     <div className="tilt-smooth relative mx-auto w-full max-w-[38rem] rotate-[-2deg] px-2 pb-10 pt-2" aria-hidden="true">
       {/* cień całej książki na blacie */}
@@ -13,7 +15,7 @@ export default function OpenBook({ left, right }: { left: string; right: string 
         {[left, right].map((src, i) => (
           <div key={src} className="relative w-1/2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={src} alt="" loading="lazy" className="block h-auto w-full" />
+            <img src={src} alt={alt ? `${alt} (${i + 1}/2)` : ''} loading="lazy" className="block h-auto w-full" />
             {/* zaginanie kartki ku grzbietowi */}
             <span
               className={`pointer-events-none absolute inset-y-0 w-[22%] ${

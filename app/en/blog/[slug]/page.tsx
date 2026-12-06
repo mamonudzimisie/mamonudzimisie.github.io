@@ -4,6 +4,7 @@ import BlogPost from '@/components/BlogPost';
 import { getPost, getPostParams } from '@/data/posts';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const LANG = 'en' as const;
 
@@ -16,7 +17,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!post) return {};
   const url = `${SITE_URL}/${LANG}/blog/${post.slug}`;
   return {
-    title: post.title,
+    title: pageTitle(post.seoTitle ?? post.title),
     description: post.excerpt,
     alternates: { canonical: url },
     ...socialMetadata({

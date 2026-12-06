@@ -1,5 +1,6 @@
 ---
 title: Wykreślanki dla dzieci – 6 powodów, dla których warto dać je dziecku
+seoTitle: "Wykreślanki dla dzieci – 6 powodów, by dać je dziecku"
 excerpt: Wykreślanki to zabawa rozwijająca dziecko – stąd jej popularność w gabinetach logopedów czy przedszkolach. Sprawdź, dlaczego warto podarować dziecku właśnie wykreślankę!
 date: 2026-09-15
 image: /blog/wykreslanki-dla-dzieci-miniatura.webp

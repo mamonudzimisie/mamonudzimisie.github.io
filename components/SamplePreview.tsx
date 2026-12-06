@@ -112,7 +112,7 @@ export default function SamplePreview({
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={src}
-                      alt=""
+                      alt={`${bookTitle} — ${t.detail.samplePage(i + 1, pages.length)}`}
                       loading="lazy"
                       className="aspect-[17/22] h-[15rem] w-auto rounded-sm object-cover sm:h-[20rem]"
                     />

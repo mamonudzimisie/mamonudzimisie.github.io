@@ -5,6 +5,8 @@ import SeriesDoors from '@/components/SeriesDoors';
 import SeasonalStrip from '@/components/SeasonalStrip';
 import type { Book } from '@/data/books';
 import type { SiteLang } from '@/lib/catalog-i18n';
+import JsonLd from '@/components/JsonLd';
+import { organizationJsonLd, websiteJsonLd } from '@/lib/jsonld';
 
 // Wspólny układ strony głównej dla wszystkich języków. Zmiana wyglądu tutaj
 // trafia od razu do /pl, /de i /en — w STRINGS różnią się tylko teksty.
@@ -179,6 +181,7 @@ export default function HomePage({
 
   return (
     <>
+      <JsonLd data={[organizationJsonLd(), websiteJsonLd(lang)]} />
       <section className="relative overflow-hidden px-4 pb-12 pt-12 sm:px-6 sm:pb-16 sm:pt-20">
         <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <div className="text-center lg:text-left">

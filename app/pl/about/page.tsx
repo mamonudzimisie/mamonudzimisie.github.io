@@ -4,13 +4,14 @@ import { SOCIALS } from '@/components/SocialLinks';
 import { BOOK_LANGS, books } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'O nas';
 const DESCRIPTION =
   'Poznaj naszą historię i podejście do tworzenia książek z łamigłówkami dla dzieci i dorosłych.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/pl/about` },
   ...socialMetadata({ lang: 'pl', title: `${TITLE} | ZALKA BOOKS`, description: DESCRIPTION, url: `${SITE_URL}/pl/about` }),

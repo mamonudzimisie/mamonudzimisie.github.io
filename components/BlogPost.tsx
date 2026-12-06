@@ -2,6 +2,9 @@ import Link from 'next/link';
 import type { Post } from '@/data/posts';
 import { formatPostDate } from './BlogList';
 import MiniWordSearch from './MiniWordSearch';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbJsonLd, organizationRef } from '@/lib/jsonld';
+import { SITE_URL } from '@/lib/site';
 
 // Znacznik zostawiany przez {{wykreslanka …}} w data/posts/index.ts.
 const PUZZLE_MARKER = /<div data-puzzle="(\d+)"><\/div>/;
@@ -12,8 +15,26 @@ const PROSE =
 const BACK = { pl: '← Wszystkie wpisy', de: '← Alle Beiträge', en: '← All posts' };
 
 export default function BlogPost({ post }: { post: Post }) {
+  const url = `${SITE_URL}/${post.lang}/blog/${post.slug}`;
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: post.title,
+      description: post.excerpt,
+      datePublished: post.date,
+      inLanguage: post.lang,
+      url,
+      mainEntityOfPage: url,
+      ...(post.ogImage ?? post.image ? { image: `${SITE_URL}${post.ogImage ?? post.image}` } : {}),
+      author: organizationRef,
+      publisher: organizationRef,
+    },
+    breadcrumbJsonLd(post.lang, 'blog', post.title, url),
+  ];
   return (
     <article className="px-4 py-16 sm:px-6 sm:py-20">
+      <JsonLd data={jsonLd} />
       <div className="mx-auto max-w-2xl">
         <Link href={`/${post.lang}/blog`} className="text-sm font-semibold text-navy hover:text-orange-ink">
           {BACK[post.lang]}

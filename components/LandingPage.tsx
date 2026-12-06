@@ -5,12 +5,13 @@ import InsideBook from '@/components/InsideBook';
 import { getBookBySlug, type Book } from '@/data/books';
 import type { Landing } from '@/data/landings';
 import { SITE_URL } from '@/lib/site';
+import { pageTitle } from '@/lib/seo';
 
 export function landingMetadata(landing: Landing): Metadata {
   const url = `${SITE_URL}/${landing.lang}/${landing.slug}`;
   const ogImage = `/og/${landing.lang}.jpg`;
   return {
-    title: landing.seoTitle,
+    title: pageTitle(landing.seoTitle),
     description: landing.seoDescription,
     alternates: { canonical: url },
     openGraph: {

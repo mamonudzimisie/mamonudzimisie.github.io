@@ -1,5 +1,6 @@
 ---
 title: Dziennik na 5 lat – jedno pytanie dziennie i pięć lat wspomnień
+seoTitle: "Dziennik na 5 lat – jedno pytanie dziennie"
 excerpt: Jak działa dziennik pięcioletni, dlaczego wystarczy jedno zdanie dziennie i od kiedy zacząć. Pomysł na prezent pod choinkę, który rozpakowuje się przez pięć lat.
 date: 2026-11-29
 image: /blog/dziennik-na-5-lat-miniatura.webp

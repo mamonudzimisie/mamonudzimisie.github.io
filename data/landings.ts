@@ -303,7 +303,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'wykreslanki-tematyczne',
-    seoTitle: 'Wykreślanki tematyczne dla dorosłych – góry, wędkowanie, prezent dla pasjonata',
+    seoTitle: 'Wykreślanki tematyczne dla dorosłych – prezent dla pasjonata',
     seoDescription:
       'Wykreślanki dla dorosłych wokół jednej pasji: Zdobywca Szczytów z nazwami szczytów górskich odznak i Wielki połów dla wędkarza. Pomysł na prezent dla pasjonata.',
     eyebrow: 'Wykreślanki tematyczne',
@@ -344,7 +344,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'sudoku',
-    seoTitle: 'Książki z sudoku – duży druk, sudoku mini i Killer',
+    seoTitle: 'Książki z sudoku – duży druk, mini, Killer i warianty',
     seoDescription:
       'Wszystkie nasze książki z sudoku w jednym miejscu: Sudoku dużym drukiem dla seniorów, klasyczne sudoku w czterech poziomach, Sudoku mini do kieszeni i Killer Sudoku.',
     eyebrow: 'Sudoku',
@@ -366,8 +366,8 @@ export const landings: Landing[] = [
       {
         heading: 'Sudoku i warianty',
         description: 'Klasyczne sudoku w czterech poziomach, sudoku mini w poręcznym formacie i Killer Sudoku dla początkujących.',
-        href: '/pl/sudoku-i-warianty',
-        linkLabel: 'Czym różnią się warianty',
+        href: '/pl/blog/czym-jest-killer-sudoku',
+        linkLabel: 'Czym jest Killer Sudoku',
         bookSlugs: ['sudoku-300-zagadek-200', 'sudoku-mini-600', 'killer-sudoku-400'],
       },
     ],
@@ -377,6 +377,24 @@ export const landings: Landing[] = [
         bullets: [
           'Sudoku dużym drukiem: gdy liczy się wygoda czytania — dla seniorów, przy słabszym wzroku albo na prezent dla babci i dziadka.',
           'Sudoku i warianty: gdy chcesz więcej zagadek w jednej książce, sudoku do torebki albo coś nowego po klasyce, jak Killer Sudoku.',
+        ],
+      },
+      {
+        heading: 'Sudoku klasyczne a Killer Sudoku',
+        paragraphs: [
+          'Warianty sudoku zostawiają klasyczną zasadę i dokładają do niej jedną nową — sumy, nieregularne bloki, przekątne. Ta sama plansza 9×9, a zupełnie inny sposób myślenia.',
+        ],
+        bullets: [
+          'Sudoku klasyczne: wypełniasz planszę cyframi od 1 do 9 tak, by nie powtarzały się w wierszu, kolumnie ani bloku 3×3. Wystarczy logika, nie trzeba nic liczyć.',
+          'Killer Sudoku: zasady klasycznego sudoku plus klatki zaznaczone przerywaną linią. Cyfry w każdej klatce muszą dać sumę podaną w jej rogu. To połączenie logiki z prostym liczeniem w pamięci.',
+        ],
+      },
+      {
+        heading: 'Od czego zacząć w serii Sudoku i warianty?',
+        bullets: [
+          'Sudoku – 300 zagadek: jeśli chcesz klasyki na długo. Cztery poziomy, od łatwego po bardzo trudny, i wstęp z metodami od podstaw po pary, trójki i X-Wing.',
+          'Sudoku mini – 120 łatwych zagadek: jeśli chcesz mieć sudoku zawsze przy sobie. Poręczny format 145 × 205 mm, jedna duża plansza na stronę i krótki wstęp z dwiema prostymi metodami.',
+          'Killer Sudoku – 150 łatwych zagadek: jeśli znasz sudoku i chcesz spróbować czegoś nowego. Zagadki mają cyfry startowe, a poradnik na początku objaśnia zasady, trzy podstawowe techniki i regułę 45.',
         ],
       },
     ],
@@ -391,50 +409,6 @@ export const landings: Landing[] = [
         a: 'Tak, każda zagadka ma dokładnie jedno rozwiązanie, do którego dochodzi się samą logiką.',
       },
       {
-        q: 'Gdzie kupić te książki?',
-        a: 'Wszystkie są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
-      },
-    ],
-    linksHeading: 'Zobacz też',
-    links: [
-      { href: '/pl/books/moje-pierwsze-sudoku', label: 'Moje pierwsze sudoku – sudoku dla dzieci od 5 lat' },
-      { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent: co dla kogo w rodzinie' },
-    ],
-  },
-  {
-    lang: 'pl',
-    slug: 'sudoku-i-warianty',
-    seoTitle: 'Warianty sudoku – Killer Sudoku, sudoku mini i klasyka',
-    seoDescription:
-      'Czym różni się Killer Sudoku od klasycznego? Warianty sudoku w książkach: Killer dla początkujących, sudoku mini do kieszeni i 300 klasycznych zagadek.',
-    eyebrow: 'Sudoku i warianty',
-    h1: 'Sudoku i jego warianty',
-    intro: [
-      'Klasyczne sudoku ma jedną zasadę: w każdym wierszu, kolumnie i bloku 3×3 cyfry od 1 do 9 mają się pojawić dokładnie raz. Warianty sudoku zostawiają tę zasadę i dokładają do niej jedną nową — sumy, nieregularne bloki, przekątne. Ta sama plansza 9×9, a zupełnie inny sposób myślenia.',
-      'Tu zebraliśmy nasze książki z klasycznym sudoku i jego wariantami. Każda zagadka ma dokładnie jedno rozwiązanie, a rozwiązania są na końcu książki.',
-    ],
-    booksHeading: 'Nasze książki',
-    bookSlugs: ['sudoku-300-zagadek-200', 'sudoku-mini-600', 'killer-sudoku-400'],
-    sections: [
-      {
-        heading: 'Czym różnią się te łamigłówki?',
-        bullets: [
-          'Sudoku klasyczne: wypełniasz planszę cyframi od 1 do 9 tak, by nie powtarzały się w wierszu, kolumnie ani bloku 3×3. Wystarczy logika, nie trzeba nic liczyć.',
-          'Killer Sudoku: zasady klasycznego sudoku plus klatki zaznaczone przerywaną linią. Cyfry w każdej klatce muszą dać sumę podaną w jej rogu. To połączenie logiki z prostym liczeniem w pamięci.',
-        ],
-      },
-      {
-        heading: 'Od czego zacząć?',
-        bullets: [
-          'Sudoku – 300 zagadek: jeśli chcesz klasyki na długo. Cztery poziomy, od łatwego po bardzo trudny, i wstęp z metodami od podstaw po pary, trójki i X-Wing.',
-          'Sudoku mini – 120 łatwych zagadek: jeśli chcesz mieć sudoku zawsze przy sobie. Poręczny format 145 × 205 mm, jedna duża plansza na stronę i krótki wstęp z dwiema prostymi metodami.',
-          'Killer Sudoku – 150 łatwych zagadek: jeśli znasz sudoku i chcesz spróbować czegoś nowego. Zagadki mają cyfry startowe, a poradnik na początku objaśnia zasady, trzy podstawowe techniki i regułę 45.',
-        ],
-      },
-    ],
-    faqHeading: 'Najczęstsze pytania',
-    faq: [
-      {
         q: 'Czy do Killer Sudoku trzeba dobrze liczyć?',
         a: 'Nie. Wystarczy dodawanie małych liczb, a w książce są tabele, które pokazują, z jakich cyfr może składać się suma klatki dwu-, trzy- i czteropolowej.',
       },
@@ -443,26 +417,22 @@ export const landings: Landing[] = [
         a: 'Cyfry od 1 do 9 sumują się do 45, więc suma każdego wiersza, kolumny i bloku też wynosi 45. Gdy znasz sumy prawie wszystkich klatek w bloku, z tej reguły wyliczysz brakującą cyfrę. Poradnik w książce pokazuje to na przykładach.',
       },
       {
-        q: 'Czy zagadki da się rozwiązać bez zgadywania?',
-        a: 'Tak, każda zagadka ma dokładnie jedno rozwiązanie, do którego dochodzi się samą logiką.',
-      },
-      {
-        q: 'Szukam sudoku z większymi cyframi.',
-        a: 'Zajrzyj do serii Sudoku dużym drukiem: dwie zagadki na stronę i plansza szerokości około 11 cm.',
+        q: 'Gdzie kupić te książki?',
+        a: 'Wszystkie są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
       },
     ],
     linksHeading: 'Zobacz też',
     links: [
+      { href: '/pl/books/moje-pierwsze-sudoku', label: 'Moje pierwsze sudoku – sudoku dla dzieci od 5 lat' },
       { href: '/pl/blog/czym-jest-killer-sudoku', label: 'Czym jest Killer Sudoku? Zasady, reguła 45 i jak zacząć' },
       { href: '/pl/blog/sudoku-jigsaw-zasady', label: 'Sudoku Jigsaw – zasady i plansze do druku' },
-      { href: '/pl/sudoku-dla-seniorow', label: 'Sudoku dużym drukiem dla seniorów' },
-      { href: '/pl/sudoku', label: 'Wszystkie książki z sudoku' },
+      { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent: co dla kogo w rodzinie' },
     ],
   },
   {
     lang: 'pl',
     slug: 'wykreslanki-jezykowe',
-    seoTitle: 'Wykreślanki językowe – angielski, niemiecki i hiszpański w ćwiczeniach',
+    seoTitle: 'Wykreślanki językowe – angielski, niemiecki, hiszpański',
     seoDescription:
       'Wykreślanki do nauki języków: hiszpańskie słówka A1–A2 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemieckie słownictwo biznesowe C1–C2.',
     eyebrow: 'Nauka języków obcych',
@@ -507,7 +477,7 @@ export const landings: Landing[] = [
   {
     lang: 'de',
     slug: 'suchraetsel-fuer-kinder',
-    seoTitle: 'Suchrätsel für Kinder ab 5 Jahren – Meine ersten Wortsuchrätsel',
+    seoTitle: 'Suchrätsel für Kinder ab 5 – Meine ersten Wortsuchrätsel',
     seoDescription:
       'Wortsuchrätsel für Kinder von 5 bis 7 Jahren: zwei Stufen mit je 60 Rätseln und 12 Bildern zum Ausmalen. Große Buchstaben, vertraute Wörter – Lesenlernen mit Spaß.',
     eyebrow: 'Meine ersten Wortsuchrätsel',
@@ -615,7 +585,7 @@ export const landings: Landing[] = [
   {
     lang: 'en',
     slug: 'spanish-word-search',
-    seoTitle: 'Spanish Word Search Books – Learn Spanish Vocabulary and Verbs',
+    seoTitle: 'Spanish Word Search Books – Vocabulary and Verbs',
     seoDescription:
       'Three Spanish word search books for English speakers: beginner vocabulary (A1–A2), intermediate vocabulary (A2–B1) and verb conjugation. How they work and where to start.',
     eyebrow: 'Learn Spanish the Fun Way',
@@ -672,7 +642,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'planery',
-    seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat, dziennik czytelniczy, kaligrafia',
+    seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat',
     seoDescription:
       'Dzienniki do wypełniania: Dziennik na 5 lat z pytaniem na każdy dzień, Nasze 100 marzeń dla dwojga, dziennik czytelniczy Na marginesie i zeszyt Kaligrafia. Pomysł na prezent.',
     eyebrow: 'Planery i dzienniki',

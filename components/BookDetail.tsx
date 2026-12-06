@@ -8,6 +8,8 @@ import SamplePreview, { IconEye } from '@/components/SamplePreview';
 import BookCard from '@/components/BookCard';
 import { COVER_TINTS } from '@/data/coverTints';
 import { seriesText } from '@/data/series';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbJsonLd, organizationRef } from '@/lib/jsonld';
 
 // Linia zaufania pod przyciskiem zakupu (bez opinii — tylko fakty o zakupie).
 const TRUST: Record<SiteLang, string> = {
@@ -89,20 +91,14 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
     numberOfPages: book.pageCount,
     ...(book.isbn ? { isbn: book.isbn } : {}),
     image: `${SITE_URL}${book.coverImage}`,
-    publisher: {
-      '@type': 'Organization',
-      name: 'ZALKA BOOKS',
-      url: SITE_URL,
-    },
+    author: { '@type': 'Person', name: book.author },
+    publisher: organizationRef,
   };
+  const breadcrumb = breadcrumbJsonLd(siteLang, 'books', book.title, `${SITE_URL}/${siteLang}/books/${book.slug}`);
 
   return (
     <section className="px-4 py-12 sm:px-6 sm:py-16">
-      {/* eslint-disable-next-line react/no-danger */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={[jsonLd, breadcrumb]} />
       <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:gap-16">
         {/* Okładka na jasnym tle w odcieniu jej własnego koloru (data/coverTints.ts). */}
         <div

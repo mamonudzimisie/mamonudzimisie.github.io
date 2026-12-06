@@ -3,13 +3,14 @@ import BookCatalog from '@/components/BookCatalog';
 import { books } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'Bücher';
 const DESCRIPTION =
   'Alle unsere deutschen Rätselbücher an einem Ort: Suchrätsel für Kinder, Sudoku im Großdruck und Weihnachts-Wortsuchrätsel.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/de/books`,

@@ -12,6 +12,8 @@ export type Post = {
   slug: string;
   lang: PostLang;
   title: string;
+  // Krótszy tytuł do wyników Google (≤ 60 znaków), gdy nagłówek wpisu jest dłuższy.
+  seoTitle?: string;
   excerpt: string;
   date: string; // YYYY-MM-DD
   // Obrazek na liście wpisów: `image` z nagłówka, inaczej pierwszy obrazek
@@ -122,6 +124,7 @@ export function getPosts(lang: PostLang): Post[] {
         slug: file.replace(/\.md$/, ''),
         lang,
         title: String(data.title),
+        ...(data.seoTitle ? { seoTitle: String(data.seoTitle) } : {}),
         excerpt: String(data.excerpt ?? ''),
         date: toDateString(data.date),
         image: findPostImage(data, content),

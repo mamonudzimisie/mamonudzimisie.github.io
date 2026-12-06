@@ -28,7 +28,7 @@ export default function InsideBook({ lang, inside }: { lang: SiteLang; inside: I
         </Link>
       </div>
       {/* strony 4 i 5 to pierwsza rozkładówka z łamigłówkami */}
-      <OpenBook left={pages[3]} right={pages[4]} />
+      <OpenBook left={pages[3]} right={pages[4]} alt={`${book.title}: ${inside.eyebrow}`} />
     </div>
   );
 }

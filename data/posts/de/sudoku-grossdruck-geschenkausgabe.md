@@ -1,5 +1,6 @@
 ---
 title: Sudoku Großdruck als Geschenk – im festen Hardcover, mit Platz für Ihre Widmung
+seoTitle: "Sudoku Großdruck als Geschenk – Hardcover mit Widmung"
 excerpt: 150 Sudoku-Rätsel in großer Schrift, drei Schwierigkeitsstufen, fester Einband. Ein Geschenk für alle, die gern knobeln – Widmung eintragen, fertig.
 date: 2026-10-27
 ---

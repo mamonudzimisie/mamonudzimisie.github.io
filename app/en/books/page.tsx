@@ -3,13 +3,14 @@ import BookCatalog from '@/components/BookCatalog';
 import { books } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'Books';
 const DESCRIPTION =
   'All our English puzzle books in one place: large print sudoku, classic sudoku, Killer Sudoku and Kakuro.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/en/books`,

@@ -1,5 +1,6 @@
 ---
 title: Weihnachts-Wortsuchrätsel im Großdruck – 80 Rätsel für gemütliche Adventsabende
+seoTitle: "Weihnachts-Wortsuchrätsel im Großdruck – 80 Rätsel"
 excerpt: 80 weihnachtliche Wortsuchrätsel in großer, gut lesbarer Schrift, 20 Themen von Adventszeit bis Weihnachtspost, alle Lösungen hinten im Buch. Ein ruhiges Geschenk für Oma und Opa.
 date: 2026-10-29
 ---

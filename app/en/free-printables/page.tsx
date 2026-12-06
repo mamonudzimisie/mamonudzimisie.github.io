@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import { downloadSetsEn } from '@/data/downloads';
 import { SITE_URL } from '@/lib/site';
 import DownloadsGrid from '@/components/DownloadsGrid';
+import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'Free Printable Killer Sudoku and Large Print Sudoku';
 const DESCRIPTION =
   'Free printable puzzles: easy Killer Sudoku with a starter guide, and large print sudoku with big grids and big digits. PDFs with full solutions for home, senior centres and clubs.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/en/free-printables` },
   openGraph: {

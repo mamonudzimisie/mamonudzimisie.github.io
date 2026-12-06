@@ -1,5 +1,6 @@
 ---
 title: Prezent dla wędkarza, który ma już wszystko? Poznaj „Wielki połów”
+seoTitle: "Prezent dla wędkarza – wykreślanki „Wielki połów”"
 excerpt: 50 wykreślanek dla wędkarza o rybach, sprzęcie i łowiskach, z ciekawostkami i dyplomem Mistrza Wielkiego Połowu. Pomysł na prezent na Mikołajki i pod choinkę.
 date: 2026-11-24
 image: /blog/wielki-polow-miniatura.webp

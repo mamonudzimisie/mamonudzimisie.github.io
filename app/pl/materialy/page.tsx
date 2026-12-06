@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import { downloadSets } from '@/data/downloads';
 import { SITE_URL } from '@/lib/site';
 import DownloadsGrid from '@/components/DownloadsGrid';
+import { pageTitle } from '@/lib/seo';
 
-const TITLE = 'Sudoku Jigsaw, Killer Sudoku i wykreślanki do druku – materiały do pobrania';
+const TITLE = 'Sudoku i wykreślanki do druku – darmowe PDF z rozwiązaniami';
 const DESCRIPTION =
   'Darmowe łamigłówki do wydrukowania: Sudoku Jigsaw i Killer Sudoku dla dorosłych z poradnikiem oraz wykreślanki dla dzieci 5–7 lat (Boże Narodzenie, Halloween, jesień). PDF z rozwiązaniami – do domu, szkoły i klubu.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/pl/materialy` },
   openGraph: {

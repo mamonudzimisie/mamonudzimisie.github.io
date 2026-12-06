@@ -1,5 +1,6 @@
 ---
 title: Jak zdobyć Koronę Gór Polski w kapciach? Poznaj „Zdobywcę Szczytów”
+seoTitle: "Korona Gór w kapciach – wykreślanki o polskich górach"
 excerpt: Górskie wyzwania bez zakwasów, kolejek na szlaku i deszczu za kołnierzem. 75 wykreślanek dla miłośników gór.
 date: 2026-10-08
 ---

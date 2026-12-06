@@ -1,5 +1,6 @@
 ---
 title: Large Print Sudoku – big, clear puzzles at the right level for you
+seoTitle: "Large Print Sudoku – big, clear puzzles at your level"
 excerpt: Three large print Sudoku books, from first steps to a real challenge. How to pick your level, and what large print means in practice.
 date: 2026-10-19
 ---

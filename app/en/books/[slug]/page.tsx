@@ -5,6 +5,7 @@ import { books, getBookBySlug, getEditions } from '@/data/books';
 import { canonicalBookHref, shouldIndexDetail } from '@/lib/catalog-i18n';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const SECTION = 'en' as const;
 
@@ -32,7 +33,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     ? Object.fromEntries(editions.map((edition) => [edition.lang, `${SITE_URL}${canonicalBookHref(edition)}`]))
     : undefined;
   return {
-    title,
+    title: pageTitle(title),
     description,
     keywords: book.seo?.keywords,
     alternates: { canonical: `${SITE_URL}${canonicalBookHref(book)}`, languages },

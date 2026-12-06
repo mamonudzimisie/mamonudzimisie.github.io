@@ -1,5 +1,6 @@
 ---
 title: "Prezent na Dzień Babci i pod choinkę: wykreślanki „Babcia wie najlepiej”"
+seoTitle: "Prezent na Dzień Babci: wykreślanki „Babcia wie najlepiej”"
 excerpt: 50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, z ciekawostkami, stroną na laurkę od wnuków i dyplomem Najlepszej Babci na Świecie. Zajrzyj do środka.
 date: 2026-12-06
 image: /blog/babcia-miniatura.webp

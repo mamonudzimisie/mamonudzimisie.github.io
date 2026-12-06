@@ -1,5 +1,6 @@
 ---
 title: "New: Spanish Word Search – learn Spanish vocabulary the fun way"
+seoTitle: "Spanish Word Search – learn Spanish vocabulary the fun way"
 excerpt: Three new puzzle books for English speakers learning Spanish. Every page is one everyday topic, every word comes with its English meaning, and the books go from first words to verb forms.
 date: 2026-12-01
 image: /blog/spanish-word-search-series.webp

@@ -1,5 +1,6 @@
 ---
 title: Jak pomóc dziecku, które nie lubi czytać – 5 zabaw z literami
+seoTitle: "Dziecko nie lubi czytać? 5 zabaw z literami"
 excerpt: Pięć prostych zabaw, dzięki którym czytanie przestaje być przykrym obowiązkiem, a staje się zabawą.
 date: 2026-09-19
 ---

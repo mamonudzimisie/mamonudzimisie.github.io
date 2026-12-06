@@ -3,13 +3,14 @@ import BookCatalog from '@/components/BookCatalog';
 import { books } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
+import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'Katalog książek';
 const DESCRIPTION =
   'Wszystkie nasze książki z łamigłówkami w jednym miejscu: wykreślanki dla dzieci i dorosłych, sudoku dużym drukiem, Killer Sudoku i wykreślanki językowe.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/pl/books`,

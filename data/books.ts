@@ -19,6 +19,8 @@ export type BookLang = 'pl' | 'de' | 'en';
 export type Book = {
   slug: string; // np. "znajdz-slowko-poziom-latwy"
   title: string; // "Znajdź słówko!"
+  // Nazwisko z okładki (pseudonim z Dane.txt w repo word-search) — do schema.org Book.
+  author: string;
   // Tytuł na karcie w katalogu, gdy kilka książek ma ten sam `title` —
   // bez niego pięć kart „Znajdź słówko!” wygląda (i linkuje) identycznie.
   cardTitle?: string; // "Znajdź słówko! 5–6 lat"
@@ -103,6 +105,7 @@ export const AGE_GROUPS = [
 export const books: Book[] = [
   {
     slug: 'znajdz-slowko-poziom-latwy',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 5–6 lat',
     subtitle: 'Poziom najłatwiejszy',
@@ -134,6 +137,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-latwy-6-7',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 6–7 lat',
     subtitle: 'Poziom łatwy',
@@ -182,6 +186,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-sredni-7-9',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 7–9 lat',
     subtitle: 'Poziom średni',
@@ -213,6 +218,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-trudny-10',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 10+',
     subtitle: 'Poziom trudny',
@@ -244,6 +250,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-ekspert-13',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 13+',
     subtitle: 'Poziom ekspert',
@@ -275,6 +282,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-swieta',
+    author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko! Święta',
     subtitle: '40 świątecznych wykreślanek, 6–9 lat',
     detailSubtitle: '40 świątecznych wykreślanek dla dzieci w wieku 6–9 lat, z ciekawostkami o Bożym Narodzeniu',
@@ -299,13 +307,14 @@ export const books: Book[] = [
     isbn: '978-83-983901-1-8',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/znajdz-slowko-swieta/${n}.webp`),
     seo: {
-      title: 'Znajdź słówko! Święta – świąteczne wykreślanki dla dzieci 6–9 lat',
+      title: 'Znajdź słówko! Święta – wykreślanki dla dzieci 6–9 lat',
       description:
         '40 świątecznych wykreślanek dla dzieci 6–9 lat: kolędy, wigilijne potrawy, Mikołaj i renifery. Plansze w kształcie serca, gwiazdy i kuli, ciekawostki i rozwiązania.',
     },
   },
   {
     slug: 'moje-pierwsze-sudoku',
+    author: 'Kasia Zalewska',
     title: 'Moje pierwsze sudoku',
     subtitle: '52 łamigłówki 4×4, 6×6 i 9×9, 5–8 lat',
     detailSubtitle: 'Pomóż kapibarze Kasi poukładać cyferki! Sudoku dla dzieci 5–8 lat: 52 łamigłówki 4×4, 6×6 i 9×9',
@@ -338,6 +347,7 @@ export const books: Book[] = [
   },
   {
     slug: 'zdobywca-szczytow',
+    author: 'Katarzyna Zalewska',
     title: 'Zdobywca Szczytów',
     subtitle: '75 wykreślanek z nazwami szczytów odznak turystycznych Polski i okolic',
     ageRange: 'Dorośli',
@@ -368,6 +378,7 @@ export const books: Book[] = [
   },
   {
     slug: 'wielki-polow',
+    author: 'Katarzyna Zalewska',
     title: 'Wielki połów',
     subtitle: '50 wykreślanek dla wędkarza',
     ageRange: 'Dorośli',
@@ -391,7 +402,7 @@ export const books: Book[] = [
     isbn: '978-83-984524-1-0',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/wielki-polow/${n}.webp`),
     seo: {
-      title: 'Wielki połów – 50 wykreślanek dla wędkarza, prezent dla wędkarza',
+      title: 'Wielki połów – 50 wykreślanek, prezent dla wędkarza',
       description:
         '50 wykreślanek o rybach, sprzęcie i łowiskach, 800 słów, 38 ciekawostek i dyplom Mistrza Wielkiego Połowu. Prezent dla wędkarza na Mikołajki i pod choinkę.',
       keywords: ['prezent dla wędkarza', 'wykreślanki dla wędkarza', 'krzyżówki dla wędkarza', 'łamigłówki dla dorosłych', 'prezent dla taty'],
@@ -401,6 +412,7 @@ export const books: Book[] = [
     // Czeka na publikację w KDP. Gdy będzie link (amazon.pl): wpisać amazonUrl,
     // usunąć comingSoon, dodać isbn.
     slug: 'babcia-wie-najlepiej',
+    author: 'Katarzyna Zalewska',
     title: 'Babcia wie najlepiej',
     subtitle: '50 wykreślanek dużym drukiem',
     ageRange: 'Dorośli',
@@ -424,7 +436,7 @@ export const books: Book[] = [
     pageCount: 106,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/babcia-wie-najlepiej/${n}.webp`),
     seo: {
-      title: 'Babcia wie najlepiej – 50 wykreślanek dużym drukiem, prezent dla babci',
+      title: 'Babcia wie najlepiej – wykreślanki dużym drukiem dla babci',
       description:
         '50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, 600 słów, 41 ciekawostek i dyplom Najlepszej Babci na Świecie. Prezent na Dzień Babci.',
       keywords: ['prezent dla babci', 'wykreślanki dla seniorów', 'wykreślanki duży druk', 'prezent na Dzień Babci', 'łamigłówki dla babci'],
@@ -432,6 +444,7 @@ export const books: Book[] = [
   },
   {
     slug: 'weihnachts-wortsuchratsel',
+    author: 'Kasia Zalewska',
     title: 'Weihnachts-Wortsuchrätsel',
     subtitle: '80 Rätsel im Großdruck, mit Lösungen',
     ageRange: 'Dorośli',
@@ -462,6 +475,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-100',
+    author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – łatwe i średnie',
     subtitle: '120 łamigłówek, poziom łatwy–średni',
@@ -494,6 +508,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-zagadek-200',
+    author: 'Kasia Zalewska',
     title: 'Sudoku',
     subtitle: '300 łamigłówek od łatwych do bardzo trudnych',
     ageRange: 'Dorośli',
@@ -525,6 +540,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-101',
+    author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – trudne',
     subtitle: '120 łamigłówek, poziom trudny i bardzo trudny',
@@ -550,13 +566,14 @@ export const books: Book[] = [
     isbn: '978-83-982993-3-6',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-duzym-drukiem-101/${n}.webp`),
     seo: {
-      title: 'Sudoku dużym drukiem – 120 trudnych i bardzo trudnych łamigłówek',
+      title: 'Sudoku dużym drukiem – 120 trudnych łamigłówek',
       description:
         '120 trudnych i bardzo trudnych sudoku dużą czcionką. Dwie zagadki na stronę, wstęp z metodami zaawansowanymi (X-Wing, Swordfish, XY-Wing) i pełne rozwiązania.',
     },
   },
   {
     slug: 'sudoku-duzym-drukiem-102',
+    author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – dla początkujących',
     subtitle: '150 łamigłówek dla początkujących, rozgrzewka i poziom łatwy',
@@ -582,13 +599,14 @@ export const books: Book[] = [
     isbn: '978-83-982993-5-0',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-duzym-drukiem-102/${n}.webp`),
     seo: {
-      title: 'Sudoku dużym drukiem dla początkujących – 150 łatwych łamigłówek',
+      title: 'Sudoku dużym drukiem dla początkujących – 150 zagadek',
       description:
         '150 łatwych sudoku dla początkujących dużą czcionką. Dwie zagadki na stronę, poradnik krok po kroku i pełne rozwiązania. Spokojny pierwszy zbiór sudoku.',
     },
   },
   {
     slug: 'killer-sudoku-400',
+    author: 'Kasia Zalewska',
     title: 'Killer Sudoku',
     subtitle: '150 łatwych zagadek dla początkujących',
     ageRange: 'Dorośli',
@@ -620,6 +638,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-mini-600',
+    author: 'Kasia Zalewska',
     title: 'Sudoku mini',
     cardTitle: 'Sudoku mini – kieszonkowe',
     subtitle: '120 łatwych zagadek w poręcznym formacie',
@@ -652,6 +671,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nonogramy-zakodowane-obrazki-1',
+    author: 'Kasia Zalewska',
     title: 'Nonogramy. Zakodowane obrazki',
     cardTitle: 'Nonogramy. Zakodowane obrazki – tom 1',
     subtitle: '100 zagadek logicznych na dobry początek',
@@ -678,7 +698,7 @@ export const books: Book[] = [
     isbn: '978-83-983901-9-4',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/nonogramy-zakodowane-obrazki-1/${n}.webp`),
     seo: {
-      title: 'Nonogramy. Zakodowane obrazki – 100 łatwych obrazków logicznych',
+      title: 'Nonogramy. Zakodowane obrazki – 100 obrazków logicznych',
       description:
         '100 łatwych nonogramów (obrazków logicznych) w poręcznym formacie 145 × 205 mm: siatki 10×10, 15×15 i 20×20, zasady, przykład krok po kroku i rozwiązania.',
       keywords: ['nonogramy', 'obrazki logiczne', 'nonogramy dla początkujących', 'łamigłówki logiczne', 'japońskie łamigłówki'],
@@ -686,6 +706,7 @@ export const books: Book[] = [
   },
   {
     slug: 'meine-ersten-wortsuchratsel-stufe-1',
+    author: 'Lotte Fuchs',
     title: 'Meine ersten Wortsuchrätsel',
     cardTitle: 'Meine ersten Wortsuchrätsel – Stufe 1',
     subtitle: 'Stufe 1: 5–6 Jahre',
@@ -717,6 +738,7 @@ export const books: Book[] = [
   },
   {
     slug: 'meine-ersten-wortsuchratsel-stufe-2',
+    author: 'Lotte Fuchs',
     title: 'Meine ersten Wortsuchrätsel',
     cardTitle: 'Meine ersten Wortsuchrätsel – Stufe 2',
     subtitle: 'Stufe 2: 6–7 Jahre',
@@ -748,6 +770,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-grossdruck-100',
+    author: 'Kasia Zalewska',
     title: 'Sudoku Großdruck',
     subtitle: '120 Rätsel, leicht und mittel',
     ageRange: 'Dorośli',
@@ -772,13 +795,14 @@ export const books: Book[] = [
     isbn: '978-83-982993-8-1',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-grossdruck-100/${n}.webp`),
     seo: {
-      title: 'Sudoku Großdruck – 120 leichte und mittlere Rätsel für Senioren',
+      title: 'Sudoku Großdruck – 120 leichte und mittlere Rätsel',
       description:
         '120 Sudoku-Rätsel in wirklich großer Schrift, leicht bis mittel. Zwei Rätsel pro Seite, große Felder, eine kurze Anleitung und alle Lösungen. Ein Geschenk für Oma und Opa.',
     },
   },
   {
     slug: 'sudoku-grossdruck-103',
+    author: 'Kasia Zalewska',
     title: 'Sudoku Großdruck. Geschenkausgabe',
     cardTitle: 'Sudoku Großdruck – Geschenkausgabe',
     subtitle: '150 Rätsel, leicht, mittel und schwer',
@@ -813,6 +837,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-100',
+    author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Easy & Medium',
     subtitle: '120 puzzles, easy and medium',
@@ -845,6 +870,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-101',
+    author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Hard',
     subtitle: '120 puzzles, hard and very hard',
@@ -877,6 +903,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-102',
+    author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Beginners',
     subtitle: '150 puzzles for beginners, warm-up and easy',
@@ -902,13 +929,14 @@ export const books: Book[] = [
     isbn: '978-83-982993-6-7',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/large-print-sudoku-102/${n}.webp`),
     seo: {
-      title: 'Large Print Sudoku for Beginners – 150 Warm-up and Easy Puzzles',
+      title: 'Large Print Sudoku for Beginners – 150 Easy Puzzles',
       description:
         '150 easy Sudoku puzzles for beginners in a really large font. Two puzzles per page, a step-by-step guide and full solutions. A calm first Sudoku book.',
     },
   },
   {
     slug: 'large-print-sudoku-103',
+    author: 'Kasia Zalewska',
     title: 'Large Print Sudoku. Gift Edition',
     cardTitle: 'Large Print Sudoku – Gift Edition',
     subtitle: '150 puzzles, easy, medium and hard',
@@ -943,6 +971,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-puzzles-200',
+    author: 'Kasia Zalewska',
     title: 'Sudoku',
     subtitle: '300 puzzles from easy to very hard',
     ageRange: 'Dorośli',
@@ -976,6 +1005,7 @@ export const books: Book[] = [
     // Wydanie EN tomu 400 — czeka na publikację w KDP. Gdy będzie link (amazon.com):
     // wpisać amazonUrl, usunąć comingSoon, dodać isbn.
     slug: 'killer-sudoku-400-en',
+    author: 'Kasia Zalewska',
     title: 'Killer Sudoku',
     subtitle: '150 easy puzzles for beginners',
     ageRange: 'Dorośli',
@@ -1007,6 +1037,7 @@ export const books: Book[] = [
   },
   {
     slug: 'kakuro-puzzle-book-for-beginners',
+    author: 'Kate Zale',
     title: 'Kakuro Puzzle Book for Beginners',
     cardTitle: 'Kakuro for Beginners',
     subtitle: '192 cross-sum puzzles, super easy to normal',
@@ -1040,6 +1071,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-zakresl-zapamietaj-angielski-czasowniki',
+    author: 'Kasia Zalewska',
     title: 'Znajdź, zakreśl, zapamiętaj',
     cardTitle: 'Znajdź, zakreśl, zapamiętaj – angielski',
     subtitle: 'Angielski – czasowniki nieregularne',
@@ -1068,7 +1100,7 @@ export const books: Book[] = [
       (n) => `/samples/znajdz-zakresl-zapamietaj-angielski-czasowniki/${n}.webp`,
     ),
     seo: {
-      title: 'Angielskie czasowniki nieregularne w wykreślankach – Znajdź, zakreśl, zapamiętaj',
+      title: 'Angielskie czasowniki nieregularne w wykreślankach',
       description:
         '184 angielskie czasowniki nieregularne w 40 wykreślankach: plansze, luki i zdania w Past Simple i Present Perfect, 2 testy i tabela form. Dla młodzieży i dorosłych.',
       keywords: [
@@ -1082,6 +1114,7 @@ export const books: Book[] = [
   },
   {
     slug: 'hiszpanski-w-wykreslankach-a1-a2',
+    author: 'Lisa Macias',
     title: 'Hiszpański w wykreślankach',
     cardTitle: 'Hiszpański w wykreślankach A1–A2',
     subtitle: 'Ucz się słówek przez zabawę. Poziom A1–A2',
@@ -1108,7 +1141,7 @@ export const books: Book[] = [
     isbn: '978-83-984524-2-7',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/hiszpanski-w-wykreslankach-a1-a2/${n}.webp`),
     seo: {
-      title: 'Hiszpański w wykreślankach A1–A2 – 70 wykreślanek, 1120 słówek z tłumaczeniem',
+      title: 'Hiszpański w wykreślankach A1–A2 – 1120 słówek',
       description:
         '70 wykreślanek do nauki hiszpańskiego dla początkujących (A1–A2): 1120 słów z polskim tłumaczeniem, rzeczowniki z rodzajnikiem, hiszpański z Hiszpanii i rozwiązania.',
       keywords: ['hiszpański dla początkujących', 'wykreślanki hiszpański', 'słówka hiszpańskie', 'hiszpański A1', 'nauka hiszpańskiego'],
@@ -1116,6 +1149,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy',
+    author: 'Kasia Zalewska',
     title: 'Znajdź, zakreśl, zapamiętaj',
     cardTitle: 'Znajdź, zakreśl, zapamiętaj – niemiecki',
     subtitle: 'Niemiecki – słownictwo biznesowe',
@@ -1144,7 +1178,7 @@ export const books: Book[] = [
       (n) => `/samples/znajdz-zakresl-zapamietaj-niemiecki-biznesowy/${n}.webp`,
     ),
     seo: {
-      title: 'Niemiecki biznesowy C1–C2 w wykreślankach – Znajdź, zakreśl, zapamiętaj',
+      title: 'Niemiecki biznesowy C1–C2 w wykreślankach',
       description:
         '576 zdań z lukami i 32 wykreślanki: słownictwo specjalistyczne, Funktionsverbgefüge, korespondencja, umowy, idiomy i fałszywi przyjaciele. Niemiecki biznesowy C1–C2.',
       keywords: [
@@ -1160,6 +1194,7 @@ export const books: Book[] = [
   // robi scripts/make_spanish_word_search.py.
   {
     slug: 'spanish-word-search-beginner',
+    author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Beginner',
     subtitle: 'Volume 1 · Beginner (A1–A2)',
@@ -1186,13 +1221,14 @@ export const books: Book[] = [
     pageCount: 108,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-beginner/${n}.webp`),
     seo: {
-      title: 'Spanish Word Search for Beginners (A1–A2) – 87 Themed Puzzles',
+      title: 'Spanish Word Search for Beginners (A1–A2) – 87 Puzzles',
       description:
         'Learn Spanish vocabulary with 87 themed word search puzzles: 1,431 everyday words with English translations, articles on every noun and complete solutions. Level A1–A2.',
     },
   },
   {
     slug: 'spanish-word-search-intermediate',
+    author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Intermediate',
     subtitle: 'Volume 2 · Intermediate (A2–B1)',
@@ -1219,13 +1255,14 @@ export const books: Book[] = [
     pageCount: 104,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-intermediate/${n}.webp`),
     seo: {
-      title: 'Spanish Word Search – Intermediate (A2–B1), 84 Themed Puzzles',
+      title: 'Spanish Word Search – Intermediate (A2–B1), 84 Puzzles',
       description:
         'Build an intermediate Spanish vocabulary with 84 themed word search puzzles: 1,461 words for work, health, travel and media, plus false friends. With English translations and solutions.',
     },
   },
   {
     slug: 'spanish-word-search-verbs',
+    author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Verbs',
     subtitle: 'Volume 3 · Verbs (A2–B1)',
@@ -1252,13 +1289,14 @@ export const books: Book[] = [
     pageCount: 104,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-verbs/${n}.webp`),
     seo: {
-      title: 'Spanish Word Search – Verbs: Conjugation Practice in 78 Puzzles',
+      title: 'Spanish Word Search – Verbs: 78 Conjugation Puzzles',
       description:
         'Practice Spanish verb conjugation with 78 word search puzzles: 1,256 forms in the present, preterite, imperfect, future, conditional and commands. Grammar tables and solutions included.',
     },
   },
   {
     slug: 'dziennik-na-5-lat',
+    author: 'Antonina Pietrzyk',
     title: 'Dziennik na 5 lat',
     subtitle: 'Jedno pytanie dziennie',
     detailSubtitle: 'Jedno pytanie dziennie · 366 pytań na pięć lat wspomnień',
@@ -1293,6 +1331,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nasze-100-marzen',
+    author: 'Antonina Pietrzyk',
     title: 'Nasze 100 marzeń',
     subtitle: 'Bucket list dla dwojga',
     detailSubtitle: 'Bucket list dla dwojga · Zaplanujcie, przeżyjcie, zapamiętajcie',
@@ -1327,6 +1366,7 @@ export const books: Book[] = [
   },
   {
     slug: 'na-marginesie',
+    author: 'Antonina Pietrzyk',
     title: 'Na marginesie',
     subtitle: 'Dziennik czytelniczy',
     detailSubtitle: 'Dziennik czytelniczy · Niech przeczytane książki zostaną z tobą na dłużej',
@@ -1361,6 +1401,7 @@ export const books: Book[] = [
   },
   {
     slug: 'kaligrafia',
+    author: 'Antonina Pietrzyk',
     title: 'Kaligrafia',
     subtitle: 'Ładne pismo dla dorosłych',
     detailSubtitle: 'Ładne pismo dla dorosłych · Zeszyt ćwiczeń: od szlaczków do pięknych zdań',
@@ -1393,6 +1434,7 @@ export const books: Book[] = [
   },
   {
     slug: 'piec-liter',
+    author: 'Katarzyna Zalewska',
     title: 'Pięć liter',
     subtitle: '204 łamigłówki słowne',
     detailSubtitle: '204 łamigłówki słowne · Zgadnij słowo z cudzych prób',
@@ -1418,7 +1460,7 @@ export const books: Book[] = [
     isbn: '978-83-984524-3-4',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/piec-liter/${n}.webp`),
     seo: {
-      title: 'Pięć liter – 204 łamigłówki słowne, zgadnij pięcioliterowe słowo',
+      title: 'Pięć liter – 204 łamigłówki: zgadnij pięcioliterowe słowo',
       description:
         'Zgadywanka słowna na papierze: 204 zagadki z pięcioliterowymi polskimi słowami w trzech poziomach, z podpowiedziami i rozwiązaniami. Prezent dla miłośników krzyżówek i gier słownych.',
       keywords: ['łamigłówki słowne', 'zgadywanka słowna', 'pięć liter', 'gry słowne dla dorosłych', 'zagadki językowe'],

@@ -6,6 +6,7 @@ import { SERIES, type BookSeries } from '@/data/series';
 import { CATALOG_STRINGS, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
 import { socialMetadata } from '@/lib/og';
 import { SITE_URL } from '@/lib/site';
+import { pageTitle } from '@/lib/seo';
 
 // Podstrona serii: wszystkie książki serii w języku strony, pełną siatką.
 // Prowadzi do niej nazwa serii w katalogu (tam seria to jeden przewijany wiersz).
@@ -30,7 +31,7 @@ export function seriesMetadata(lang: SiteLang, id: string): Metadata {
   const title = CATALOG_STRINGS[lang].seriesSeoTitle(name);
   const url = `${SITE_URL}${seriesHref(lang, id)}`;
   return {
-    title,
+    title: pageTitle(title),
     description,
     alternates: { canonical: url },
     ...socialMetadata({ lang, title: `${title} | ZALKA BOOKS`, description, url }),

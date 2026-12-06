@@ -1,5 +1,6 @@
 ---
 title: Sudoku dużym drukiem dla seniorów i osób niedowidzących – jak wybrać poziom
+seoTitle: "Sudoku dużym drukiem dla seniorów – jak wybrać poziom"
 excerpt: Trzy książki z sudoku dużym drukiem, od pierwszych kroków po prawdziwe wyzwanie. Co znaczy „duży druk” w liczbach i który tom wybrać dla siebie albo na prezent.
 date: 2026-10-21
 ---
