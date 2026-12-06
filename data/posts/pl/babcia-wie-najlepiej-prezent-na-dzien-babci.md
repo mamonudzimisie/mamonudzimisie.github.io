@@ -9,7 +9,7 @@ Prezent dla babci to co roku ta sama zagadka. Kolejny szal? Ma już trzy, w tym 
 
 Zamiast czwartego szala i trzeciego kubka proponujemy coś, czego babcia na pewno jeszcze nie ma: **„Babcia wie najlepiej”**. To 50 wykreślanek dużym drukiem, a w nich 600 słów z babcinego świata, od pierogów i kłębka włóczki po stary kredens, album ze zdjęciami i przysłowia na każdą okazję. Pasuje na **Dzień Babci 21 stycznia**, a jeśli nie chcesz czekać, także **pod choinkę**.
 
-![Książka „Babcia wie najlepiej” na koronkowym obrusie obok otwartego egzemplarza, filiżanki herbaty, okularów, gałązki bzu i ciasteczek](/blog/babcia-na-stole.webp)
+![Książka „Babcia wie najlepiej” na koronkowym obrusie obok filiżanki herbaty, okularów, ołówka, gałązki bzu i ciasteczek](/blog/babcia-zamknieta.webp)
 
 ## Co jest w środku?
 
@@ -24,6 +24,8 @@ Każda plansza to jeden temat z babcinego świata. Jest kuchnia i niedzielny obi
 - **dyplom Najlepszej Babci na Świecie**.
 
 ## Zajrzyj do środka
+
+![Otwarta książka na koronkowym obrusie: po lewej ciekawostka o najstarszych skarpetach na drutach, po prawej wykreślanka „Robótki ręczne” z zakreślonym słowem SWETER](/blog/babcia-otwarta.webp)
 
 Tak wygląda plansza w trakcie rozwiązywania. Słowa chowają się poziomo, pionowo i po skosie, czasem także wspak, a każde znalezione odhacza się w kratce pod planszą. Litery są duże i wyraźne, więc nie trzeba szukać lupy.
 

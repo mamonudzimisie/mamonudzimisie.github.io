@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Grafiki do wpisu o „Babcia wie najlepiej” → public/blog/.
 
-- babcia-na-stole.webp: książka i otwarta rozkładówka na koronkowym obrusie —
-  ta sama scena co pin na Pinterest (word-search: scripts/pin_babcia.py, tło
-  z ChatGPT), bez napisów,
-- babcia-miniatura.webp: wycinek tej sceny 600 × 800 na listę wpisów,
+- babcia-zamknieta.webp: zamknięta książka na koronkowym obrusie, z herbatą i bzem,
+- babcia-otwarta.webp: otwarta rozkładówka (ciekawostka | plansza) na tym samym stole —
+  dwa osobne zdjęcia (Kate 2026-12-06), sceny z word-search scripts/pin_babcia.py
+  (tła tlo-babcia-a/b.png z ChatGPT),
+- babcia-miniatura.webp: zamknięta książka 600 × 800 na listę wpisów,
 - babcia-plansza.webp: plansza „Robótki ręczne” w trakcie rozwiązywania
   (kilka słów zakreślonych, odhaczonych na liście),
 - babcia-ciekawostka.webp: strona „Czy wiesz, że…” o wigilijnym karpiu,
@@ -142,11 +143,11 @@ def save(img, name, quality=84):
 
 
 if __name__ == '__main__':
-    scene = pin_babcia.scene()                    # 1024 x 1536
-    photo = scene.crop((0, 380, 1024, 1536))      # bez pustego obrusa u góry
-    save(photo, 'babcia-na-stole.webp')
-    thumb = scene.crop((0, 171, 1024, 1536))       # 3:4 jak inne miniatury wpisów
+    closed = pin_babcia.scene_closed()            # 1024 x 1536
+    save(closed.crop((0, 230, 1024, 1440)), 'babcia-zamknieta.webp')
+    thumb = closed.crop((0, 150, 1024, 1515))      # 3:4 jak inne miniatury wpisów
     save(thumb.resize((600, 800), Image.LANCZOS), 'babcia-miniatura.webp')
+    save(pin_babcia.scene_open().crop((0, 420, 1024, 1290)), 'babcia-otwarta.webp')
     save(card(solving(PUZZLE_PAGE), 1000), 'babcia-plansza.webp')
     save(card(render(FACT_PAGE), 1000), 'babcia-ciekawostka.webp')
     save(side_by_side(render(DEDICATION_PAGE), render(DIPLOMA_PAGE), 1300), 'babcia-dedykacja-dyplom.webp')
