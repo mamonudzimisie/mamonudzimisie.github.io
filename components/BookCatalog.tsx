@@ -87,7 +87,17 @@ export default function BookCatalog({
                   {inSeries.map((book) => (
                     <div
                       key={book.slug}
-                      className="w-[calc(50%-0.625rem)] shrink-0 snap-start sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/4)]"
+                      className={
+                        // Gdy seria nie mieści się w wierszu, ostatnia widoczna karta jest ucięta
+                        // mniej więcej w połowie: od razu widać, że dalej są następne książki.
+                        inSeries.length > 4
+                          ? 'w-[calc((100%-1.25rem)/2.4)] shrink-0 snap-start sm:w-[calc((100%-6rem)/3.45)] lg:w-[calc((100%-8rem)/4.45)]'
+                          : inSeries.length > 3
+                            ? 'w-[calc((100%-1.25rem)/2.4)] shrink-0 snap-start sm:w-[calc((100%-6rem)/3.45)] lg:w-[calc((100%-6rem)/4)]'
+                            : inSeries.length > 2
+                              ? 'w-[calc((100%-1.25rem)/2.4)] shrink-0 snap-start sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/4)]'
+                              : 'w-[calc(50%-0.625rem)] shrink-0 snap-start sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/4)]'
+                      }
                     >
                       <BookCard book={book} siteLang={siteLang} />
                     </div>
