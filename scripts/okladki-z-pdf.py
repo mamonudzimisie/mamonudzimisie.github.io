@@ -99,7 +99,9 @@ def main(slugs: list[str]) -> None:
             px = im.height / (trim[1] + 2 * BLEED)
             right = im.width - round(BLEED * px)
             top = round(BLEED * px)
-            box = (right - round(trim[0] * px), top, right, top + round(trim[1] * px))
+            # 2 px od grzbietu: przód zaczyna się równo na jego krawędzi i przy
+            # zaokrągleniu łapał 1 px ciemnego grzbietu (Cała babcia, 2026-12-06).
+            box = (right - round(trim[0] * px) + 2, top, right, top + round(trim[1] * px))
         front = im.crop(box)
         h = round(WIDTH * front.height / front.width)
         front.resize((WIDTH, h), Image.LANCZOS).save(OUT / f'{slug}.webp', 'WEBP', quality=88, method=6)
