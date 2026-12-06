@@ -5,6 +5,7 @@ import {
   type BookCategory,
   type BookLang,
 } from '@/data/books';
+import { landings } from '@/data/landings';
 
 // Języki, w których istnieje wersja strony (a więc i tłumaczenia interfejsu
 // katalogu). Książki mogą być w szerszym zbiorze języków — patrz BOOK_LANGS.
@@ -284,6 +285,15 @@ export function shouldIndexDetail(book: Book, siteLang: SiteLang): boolean {
 // Podstrona serii: /pl/seria/<id>, /de/serie/<id>, /en/series/<id>.
 export const SERIES_SEGMENT: Record<SiteLang, string> = { pl: 'seria', de: 'serie', en: 'series' };
 
+// Seria z ręcznie pisaną stroną docelową o tym samym adresie (/pl/planery,
+// /pl/wykreslanki-tematyczne…) nie ma osobnej podstrony /seria/<id>: dwie strony
+// z tymi samymi książkami konkurowały ze sobą (Kate, 2026-12-06). Stary adres
+// przekierowuje scripts/add-redirects.js.
+export function seriesHasLanding(lang: SiteLang, id: string): boolean {
+  return landings.some((landing) => landing.lang === lang && landing.slug === id);
+}
+
 export function seriesHref(lang: SiteLang, id: string): string {
+  if (seriesHasLanding(lang, id)) return `/${lang}/${id}`;
   return `/${lang}/${SERIES_SEGMENT[lang]}/${id}`;
 }

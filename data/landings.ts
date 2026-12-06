@@ -305,21 +305,22 @@ export const landings: Landing[] = [
     slug: 'wykreslanki-tematyczne',
     seoTitle: 'Wykreślanki tematyczne dla dorosłych – prezent dla pasjonata',
     seoDescription:
-      'Wykreślanki dla dorosłych wokół jednej pasji: Zdobywca Szczytów z nazwami szczytów górskich odznak i Wielki połów dla wędkarza. Pomysł na prezent dla pasjonata.',
+      'Wykreślanki dla dorosłych wokół jednej pasji: Zdobywca Szczytów dla miłośnika gór, Wielki połów dla wędkarza i Cała babcia dużym drukiem dla babci. Pomysł na prezent.',
     eyebrow: 'Wykreślanki tematyczne',
     h1: 'Wykreślanki tematyczne dla dorosłych',
     intro: [
       'W zwykłej wykreślance słowa są przypadkowe. W naszych tematycznych każda plansza kręci się wokół jednej pasji, więc szukając słów, wraca się myślami do ulubionych szlaków albo łowisk.',
-      'To dobry prezent dla kogoś, kogo trudno czymś zaskoczyć: dla miłośnika gór, który zbiera odznaki, albo dla wędkarza, który ma już cały sprzęt. Rozwiązania są na końcu każdej książki.',
+      'To dobry prezent dla kogoś, kogo trudno czymś zaskoczyć: dla miłośnika gór, który zbiera odznaki, dla wędkarza, który ma już cały sprzęt, albo dla babci, która zawsze ma czas dla wnuków. Rozwiązania są na końcu każdej książki.',
     ],
     booksHeading: 'Nasze książki',
-    bookSlugs: ['zdobywca-szczytow', 'wielki-polow'],
+    bookSlugs: ['zdobywca-szczytow', 'wielki-polow', 'cala-babcia'],
     sections: [
       {
         heading: 'Którą wybrać?',
         bullets: [
           'Zdobywca Szczytów: 75 wykreślanek z nazwami szczytów polskich odznak turystycznych, od Korony Gór Polski po Koronę Gór Stołowych. Dla miłośników gór i zdobywców odznak.',
           'Wielki połów: 50 wykreślanek o rybach, sprzęcie i łowiskach, ciekawostki „Czy wiesz, że…” między planszami i dyplom Mistrza Wielkiego Połowu na końcu. Prezent dla taty, dziadka i kolegi znad wody.',
+          'Cała babcia: 50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, 41 ciekawostek i dyplom Najlepszej Babci na Świecie. Prezent na Dzień Babci, imieniny albo pod choinkę.',
         ],
       },
     ],
@@ -331,13 +332,14 @@ export const landings: Landing[] = [
       },
       {
         q: 'Gdzie kupić te książki?',
-        a: 'Obie są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
+        a: 'Wszystkie są dostępne na Amazon.pl — linki są przy każdej książce powyżej.',
       },
     ],
     linksHeading: 'Przeczytaj też',
     links: [
       { href: '/pl/blog/zdobywca-szczytow-wykreslanki-o-gorach', label: 'Jak zdobyć Koronę Gór Polski w kapciach? Poznaj „Zdobywcę Szczytów”' },
       { href: '/pl/blog/wielki-polow-prezent-dla-wedkarza', label: 'Prezent dla wędkarza, który ma już wszystko? Poznaj „Wielki połów”' },
+      { href: '/pl/blog/cala-babcia-prezent-na-dzien-babci', label: 'Prezent na Dzień Babci i pod choinkę: wykreślanki „Cała babcia”' },
       { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent: co dla kogo w rodzinie' },
     ],
   },

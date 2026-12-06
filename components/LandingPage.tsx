@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import BookCard from '@/components/BookCard';
 import InsideBook from '@/components/InsideBook';
-import { getBookBySlug, type Book } from '@/data/books';
+import { books, getBookBySlug, type Book } from '@/data/books';
 import type { Landing } from '@/data/landings';
 import { SITE_URL } from '@/lib/site';
 import { pageTitle } from '@/lib/seo';
@@ -34,7 +34,14 @@ export function landingMetadata(landing: Landing): Metadata {
 export default function LandingPage({ landing }: { landing: Landing }) {
   const published = (slugs: string[]) =>
     slugs.map((slug) => getBookBySlug(slug)).filter((book): book is Book => Boolean(book && !book.comingSoon));
-  const landingBooks = published(landing.bookSlugs);
+  // Strona serii (slug = id serii) pokazuje też książki serii, których nie ma
+  // jeszcze w bookSlugs — nowy tom pojawia się bez ręcznej zmiany listy.
+  const seriesExtra = landing.bookGroups
+    ? []
+    : books
+        .filter((book) => book.lang === landing.lang && book.series === landing.slug && !landing.bookSlugs.includes(book.slug))
+        .map((book) => book.slug);
+  const landingBooks = published([...landing.bookSlugs, ...seriesExtra]);
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',

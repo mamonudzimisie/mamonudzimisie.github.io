@@ -17,6 +17,12 @@ const REDIRECTS = {
   // 2026-12-06: nowy tytuł książki „Babcia wie najlepiej” → „Cała babcia” (Kate).
   '/pl/books/babcia-wie-najlepiej': '/pl/books/cala-babcia',
   '/pl/blog/babcia-wie-najlepiej-prezent-na-dzien-babci': '/pl/blog/cala-babcia-prezent-na-dzien-babci',
+  // 2026-12-06: seria ze stroną docelową nie ma już osobnej podstrony /seria/<id>
+  // (te same książki pod dwoma adresami) — patrz seriesHasLanding.
+  '/pl/seria/wykreslanki-tematyczne': '/pl/wykreslanki-tematyczne',
+  '/pl/seria/wykreslanki-jezykowe': '/pl/wykreslanki-jezykowe',
+  '/pl/seria/planery': '/pl/planery',
+  '/en/series/spanish-word-search': '/en/spanish-word-search',
 };
 
 for (const [from, to] of Object.entries(REDIRECTS)) {

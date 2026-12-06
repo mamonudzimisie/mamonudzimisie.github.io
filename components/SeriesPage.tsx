@@ -3,7 +3,7 @@ import Link from 'next/link';
 import BookCard from '@/components/BookCard';
 import { books, type Book } from '@/data/books';
 import { SERIES, type BookSeries } from '@/data/series';
-import { CATALOG_STRINGS, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
+import { CATALOG_STRINGS, seriesHasLanding, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
 import { socialMetadata } from '@/lib/og';
 import { SITE_URL } from '@/lib/site';
 import { pageTitle } from '@/lib/seo';
@@ -15,9 +15,10 @@ export function seriesBooks(lang: SiteLang, id: BookSeries): Book[] {
   return books.filter((book) => book.lang === lang && book.series === id);
 }
 
-// Strona powstaje tylko dla serii, która ma w tym języku choć jedną książkę.
+// Strona powstaje tylko dla serii, która ma w tym języku choć jedną książkę
+// i nie ma strony docelowej pod tym samym adresem (patrz seriesHasLanding).
 export function seriesStaticParams(lang: SiteLang) {
-  return SERIES.filter(({ id }) => seriesBooks(lang, id).length > 0).map(({ id }) => ({ id }));
+  return SERIES.filter(({ id }) => seriesBooks(lang, id).length > 0 && !seriesHasLanding(lang, id)).map(({ id }) => ({ id }));
 }
 
 function findSeries(id: string) {
