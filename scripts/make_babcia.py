@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Podgląd stron „Babcia wie najlepiej” → public/samples/babcia-wie-najlepiej/1..8.webp.
+"""Podgląd stron „Cała babcia” → public/samples/cala-babcia/1..8.webp.
 
 Strony z wnętrza (145 × 205 mm): tytuł, dedykacja, plansza, ciekawostka,
 dwie plansze, rozwiązania, dyplom. Okładka: scripts/okladki-z-pdf.py.
@@ -14,7 +14,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT.parent / 'word-search/books/Wykreslanki_Tematyczne/Babcia/Babcia.pdf'
-SLUG = 'babcia-wie-najlepiej'
+SLUG = 'cala-babcia'
 PAGES = (1, 4, 5, 6, 7, 8, 97, 105)
 
 

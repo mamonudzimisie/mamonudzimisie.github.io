@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grafiki do wpisu o „Babcia wie najlepiej” → public/blog/.
+"""Grafiki do wpisu o „Cała babcia” → public/blog/.
 
 - babcia-zamknieta.webp: zamknięta książka na koronkowym obrusie, z herbatą i bzem,
 - babcia-otwarta.webp: otwarta rozkładówka (ciekawostka | plansza) na tym samym stole —

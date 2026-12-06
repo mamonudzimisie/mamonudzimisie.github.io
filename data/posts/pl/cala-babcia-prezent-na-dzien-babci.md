@@ -1,6 +1,6 @@
 ---
-title: "Prezent na Dzień Babci i pod choinkę: wykreślanki „Babcia wie najlepiej”"
-seoTitle: "Prezent na Dzień Babci: wykreślanki „Babcia wie najlepiej”"
+title: "Prezent na Dzień Babci i pod choinkę: wykreślanki „Cała babcia”"
+seoTitle: "Prezent na Dzień Babci: wykreślanki „Cała babcia”"
 excerpt: 50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, z ciekawostkami, stroną na laurkę od wnuków i dyplomem Najlepszej Babci na Świecie. Zajrzyj do środka.
 date: 2026-12-06
 image: /blog/babcia-miniatura.webp
@@ -8,9 +8,9 @@ image: /blog/babcia-miniatura.webp
 
 Prezent dla babci to co roku ta sama zagadka. Kolejny szal? Ma już trzy, w tym jeden zrobiony przez siebie. Czekoladki? Rozda je wnukom. Kubek z napisem „Najlepsza babcia”? Stoi w kredensie, obok dwóch poprzednich.
 
-Zamiast czwartego szala i trzeciego kubka proponujemy coś, czego babcia na pewno jeszcze nie ma: **„Babcia wie najlepiej”**. To 50 wykreślanek dużym drukiem, a w nich 600 słów z babcinego świata, od pierogów i kłębka włóczki po stary kredens, album ze zdjęciami i przysłowia na każdą okazję. Pasuje na **Dzień Babci 21 stycznia**, a jeśli nie chcesz czekać, także **pod choinkę**.
+Zamiast czwartego szala i trzeciego kubka proponujemy coś, czego babcia na pewno jeszcze nie ma: **„Cała babcia”**. To 50 wykreślanek dużym drukiem, a w nich 600 słów z babcinego świata, od pierogów i kłębka włóczki po stary kredens, album ze zdjęciami i przysłowia na każdą okazję. Pasuje na **Dzień Babci 21 stycznia**, a jeśli nie chcesz czekać, także **pod choinkę**.
 
-![Książka „Babcia wie najlepiej” na koronkowym obrusie obok filiżanki herbaty, okularów, ołówka, gałązki bzu i ciasteczek](/blog/babcia-zamknieta.webp)
+![Książka „Cała babcia” na koronkowym obrusie obok filiżanki herbaty, okularów, ołówka, gałązki bzu i ciasteczek](/blog/babcia-zamknieta.webp)
 
 ## Co jest w środku?
 
@@ -65,7 +65,7 @@ Na ostatniej stronie czeka dyplom. Stwierdza, że babcia znalazła wszystkie 600
 
 Format 145 × 205 mm, 106 stron, miękka oprawa. Książka jest poręczna i lekka, więc zmieści się w torebce obok okularów. Wystarczy długopis albo ołówek.
 
-{{ksiazki babcia-wie-najlepiej}}
+{{ksiazki cala-babcia}}
 
 ## Na koniec
 

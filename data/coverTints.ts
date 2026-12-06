@@ -1,7 +1,7 @@
 // Wygenerowane przez scripts/cover-tints.py — nie edytuj ręcznie.
 // Jasne tło pod okładką na stronie książki, w odcieniu jej głównego koloru.
 export const COVER_TINTS: Record<string, string> = {
-  '/covers/babcia-wie-najlepiej.webp': '#F5EFE2',
+  '/covers/cala-babcia.webp': '#F4EAE4',
   '/covers/dziennik-na-5-lat.webp': '#EAE7F0',
   '/covers/hiszpanski-w-wykreslankach-a1-a2.webp': '#F5EFE2',
   '/covers/kakuro-puzzle-book-for-beginners.webp': '#F2EEE6',

@@ -14,6 +14,9 @@ const siteUrl = fs
 const REDIRECTS = {
   // 2026-12-06: dwie strony o sudoku konkurowały ze sobą; treść scalona w /pl/sudoku.
   '/pl/sudoku-i-warianty': '/pl/sudoku',
+  // 2026-12-06: nowy tytuł książki „Babcia wie najlepiej” → „Cała babcia” (Kate).
+  '/pl/books/babcia-wie-najlepiej': '/pl/books/cala-babcia',
+  '/pl/blog/babcia-wie-najlepiej-prezent-na-dzien-babci': '/pl/blog/cala-babcia-prezent-na-dzien-babci',
 };
 
 for (const [from, to] of Object.entries(REDIRECTS)) {
