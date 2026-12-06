@@ -220,7 +220,7 @@ export default function HomePage({
             <div className="animate-fade-up mt-8 flex flex-col items-center gap-4 lg:items-start [animation-delay:300ms]">
               <Link
                 href={`/${lang}/books`}
-                className="inline-flex items-center gap-3 rounded-md bg-orange px-8 py-4 text-base font-semibold text-white transition hover:bg-orange/90 sm:text-lg"
+                className="inline-flex items-center gap-3 rounded-md bg-orange px-8 py-4 text-base font-semibold text-white shadow-[5px_6px_0_0_#1F2A48] transition hover:-translate-y-0.5 hover:shadow-[6px_8px_0_0_#1F2A48] active:translate-y-0.5 active:shadow-[2px_3px_0_0_#1F2A48] sm:text-lg"
               >
                 {t.cta}
                 <span aria-hidden="true">→</span>

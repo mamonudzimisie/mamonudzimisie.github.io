@@ -8,7 +8,9 @@ import { CATALOG_STRINGS, type SiteLang } from '@/lib/catalog-i18n';
 // w jednym rzędzie; reszta mniejsza, po trzy w rzędzie. Strona główna nie pokazuje pojedynczych książek — każde drzwi
 // prowadzą na stronę serii (data/landings.ts). Liczą się tylko książki w języku strony,
 // więc na /de nie ma polskich okładek.
-type Door = { series: BookSeries[]; label: string; description: string; href: string };
+// `photo`: zdjęcie-makieta z scripts/make_series_photos.py (public/mockups/<id>.webp);
+// bez niego karta pokazuje stos okładek (CoverStack).
+type Door = { series: BookSeries[]; label: string; description: string; href: string; photo?: string };
 
 const DOORS: Record<SiteLang, Door[]> = {
   pl: [
@@ -17,6 +19,7 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Wykreślanki dla dzieci',
       description: 'Znajdź słówko! — pięć poziomów od 5 do 13 lat',
       href: '/pl/wykreslanki-dla-dzieci',
+      photo: '/mockups/pl-wykreslanki-dla-dzieci.webp',
     },
     {
       // Obie serie sudoku za jednymi drzwiami; podział na serie dopiero na /pl/sudoku.
@@ -24,6 +27,7 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Sudoku',
       description: 'Duży druk dla seniorów, klasyka w czterech poziomach, sudoku mini i Killer',
       href: '/pl/sudoku',
+      photo: '/mockups/pl-sudoku.webp',
     },
     {
       // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
@@ -31,18 +35,21 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Klub Mądrych Kapibar',
       description: 'Kolorowe łamigłówki dla dzieci z kapibarami — na początek Moje pierwsze sudoku',
       href: '/pl/books/moje-pierwsze-sudoku',
+      photo: '/mockups/pl-klub-madrych-kapibar.webp',
     },
     {
       series: ['wykreslanki-jezykowe'],
       label: 'Nauka języków obcych',
       description: 'Hiszpański, angielski i niemiecki — słówka i zwroty w wykreślankach',
       href: '/pl/wykreslanki-jezykowe',
+      photo: '/mockups/pl-wykreslanki-jezykowe.webp',
     },
     {
       series: ['wykreslanki-tematyczne'],
       label: 'Wykreślanki tematyczne',
       description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie',
       href: '/pl/wykreslanki-tematyczne',
+      photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
     {
       // Na razie jeden tom — drzwi prowadzą prosto do niego; strona serii przy tomie 2.
@@ -50,6 +57,7 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Nonogramy',
       description: 'Zakodowane obrazki — 100 łatwych obrazków logicznych na dobry początek',
       href: '/pl/books/nonogramy-zakodowane-obrazki-1',
+      photo: '/mockups/pl-nonogramy.webp',
     },
     {
       // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
@@ -57,12 +65,14 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Łamigłówki słowne',
       description: 'Pięć liter — 204 zagadki: zgadnij słowo z cudzych prób',
       href: '/pl/books/piec-liter',
+      photo: '/mockups/pl-lamiglowki-slowne.webp',
     },
     {
       series: ['planery'],
       label: 'Planery i dzienniki',
       description: 'Do wypełniania — Dziennik na 5 lat, Nasze 100 marzeń, Na marginesie i Kaligrafia',
       href: '/pl/planery',
+      photo: '/mockups/pl-planery.webp',
     },
   ],
   de: [
@@ -71,12 +81,14 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Suchrätsel für Kinder',
       description: 'Meine ersten Wortsuchrätsel — für Kinder von 5 bis 7 Jahren',
       href: '/de/suchraetsel-fuer-kinder',
+      photo: '/mockups/de-suchraetsel-fuer-kinder.webp',
     },
     {
       series: ['sudoku-duzy-druk', 'wykreslanki-tematyczne'],
       label: 'Rätsel im Großdruck',
       description: 'Sudoku und Suchrätsel mit großer, gut lesbarer Schrift',
       href: '/de/raetsel-grossdruck',
+      photo: '/mockups/de-raetsel-grossdruck.webp',
     },
   ],
   en: [
@@ -85,18 +97,21 @@ const DOORS: Record<SiteLang, Door[]> = {
       label: 'Large Print Sudoku',
       description: 'For seniors and as a gift — big digits, clear grids',
       href: '/en/large-print-sudoku',
+      photo: '/mockups/en-large-print-sudoku.webp',
     },
     {
       series: ['lamiglowki-logiczne'],
       label: 'Sudoku & variants',
       description: 'Classic sudoku, Killer Sudoku, Kakuro and more',
       href: '/en/sudoku-variants',
+      photo: '/mockups/en-sudoku-variants.webp',
     },
     {
       series: ['spanish-word-search'],
       label: 'Spanish Word Search',
       description: 'Learn Spanish the fun way — vocabulary and verbs in three volumes',
       href: '/en/spanish-word-search',
+      photo: '/mockups/en-spanish-word-search.webp',
     },
   ],
 };
@@ -166,7 +181,17 @@ export default function SeriesDoors({ lang }: { lang: SiteLang }) {
         small ? 'px-5 pb-5 pt-6' : 'px-5 pb-6 pt-7 sm:px-8 sm:pb-8 sm:pt-9'
       }`}
     >
-      <CoverStack images={door.covers} small={small} />
+      {door.photo ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={door.photo}
+          alt=""
+          loading="lazy"
+          className={`-mx-1 aspect-[5/3] w-[calc(100%+0.5rem)] rounded-md object-cover transition duration-500 group-hover:scale-[1.015] ${small ? '-mt-2' : '-mt-3'}`}
+        />
+      ) : (
+        <CoverStack images={door.covers} small={small} />
+      )}
       <div className={`flex items-end justify-between gap-4 ${small ? 'mt-5' : 'mt-6 sm:mt-8'}`}>
         <div className="min-w-0">
           <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/60">
