@@ -33,13 +33,16 @@ export default function BookCard({
             {t.card.comingSoon}
           </span>
         )}
-        <span className="relative block h-full max-w-full transition duration-300 ease-out group-hover:-translate-y-1.5">
+        {/* Okładka mieści się w polu w obu wymiarach z zachowaniem proporcji:
+            przy h-full + object-contain szeroka okładka (8,5×11") w wąskiej
+            karcie na telefonie dostawała puste pasy nad i pod sobą. */}
+        <span className="relative block max-w-full transition duration-300 ease-out group-hover:-translate-y-1.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={book.coverImage}
             alt={t.card.coverAlt(title)}
             loading="lazy"
-            className="block h-full w-auto max-w-full object-contain rounded-[1px_4px_4px_1px] shadow-[0_1px_2px_rgba(31,42,72,0.12),0_14px_26px_-10px_rgba(31,42,72,0.32)] transition-shadow duration-300 group-hover:shadow-[0_1px_2px_rgba(31,42,72,0.12),0_22px_34px_-12px_rgba(31,42,72,0.38)]"
+            className="block h-auto max-h-[12.5rem] w-auto max-w-full sm:max-h-[15rem] lg:max-h-[17rem] rounded-[1px_4px_4px_1px] shadow-[0_1px_2px_rgba(31,42,72,0.12),0_14px_26px_-10px_rgba(31,42,72,0.32)] transition-shadow duration-300 group-hover:shadow-[0_1px_2px_rgba(31,42,72,0.12),0_22px_34px_-12px_rgba(31,42,72,0.38)]"
           />
           {/* grzbiet: cień i odblask przy lewej krawędzi */}
           <span
