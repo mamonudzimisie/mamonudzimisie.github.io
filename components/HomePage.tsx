@@ -26,7 +26,6 @@ type Strings = {
   cta: string;
   // Opcjonalna adnotacja pod przyciskiem.
   note?: string;
-  benefits: [string, string][];
   audiencesTitle: string;
   audiencesLead: string;
   whyLine: string;
@@ -45,11 +44,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     titleAccent: 'wciągają',
     lead: 'Łamigłówki dla dzieci i dorosłych, wykreślanki do nauki języków, planery i dzienniki do wypełniania. Wszystko z ołówkiem w ręku, bez ekranu.',
     cta: 'Zobacz książki',
-    benefits: [
-      ['Rozwijają', 'spostrzegawczość'],
-      ['Relaks', 'bez ekranu'],
-      ['Dla każdego', 'od 5 do 105 lat'],
-    ],
     audiencesTitle: 'Wybierz coś dla siebie',
     audiencesLead: 'Łamigłówki na każdą okazję dla całej rodziny.',
     whyLine: 'Dlaczego Twój mózg',
@@ -82,11 +76,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     titleAccent: 'fesseln',
     lead: 'Rätsel für Kinder und Erwachsene, Suchrätsel zum Sprachenlernen, Planer und Tagebücher zum Ausfüllen. Mit dem Stift statt Bildschirm.',
     cta: 'Bücher ansehen',
-    benefits: [
-      ['Schärfen die', 'Aufmerksamkeit'],
-      ['Entspannung', 'ohne Bildschirm'],
-      ['Für alle von 5', 'bis 105 Jahren'],
-    ],
     audiencesTitle: 'Finde etwas für dich',
     audiencesLead: 'Rätsel für jede Gelegenheit — für Kinder, Erwachsene und die ganze Familie.',
     whyLine: 'Warum dein Gehirn',
@@ -119,11 +108,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     titleAccent: 'addictive',
     lead: 'Puzzles for kids and adults, word searches for learning languages, planners and journals to fill in. All with a pencil in hand, screen-free.',
     cta: 'Browse books',
-    benefits: [
-      ['Sharpen', 'attention'],
-      ['Screen-free', 'relaxation'],
-      ['For everyone', 'aged 5 to 105'],
-    ],
     audiencesTitle: 'Find something for you',
     audiencesLead: 'Puzzles for every occasion — for kids, adults and the whole family.',
     whyLine: 'Why your brain',
@@ -164,7 +148,7 @@ function SquiggleUnderline({ className }: IconProps) {
   );
 }
 
-// Ikony i kolory stałe — kolejność odpowiada STRINGS[lang].benefits / .reasons.
+// Ikony i kolory stałe — kolejność odpowiada STRINGS[lang].reasons.
 
 
 export default function HomePage({
@@ -227,15 +211,6 @@ export default function HomePage({
               </Link>
               {t.note && <span className="text-sm font-semibold text-ink/70">{t.note}</span>}
             </div>
-
-            <ul className="animate-fade-up mt-10 hidden flex-wrap justify-center sm:flex gap-x-6 gap-y-2 border-t border-ink/10 pt-6 text-sm text-ink/70 lg:justify-start [animation-delay:350ms]">
-              {t.benefits.map(([first, second]) => (
-                <li key={first} className="flex items-center gap-2">
-                  <span className="h-1 w-1 rounded-full bg-orange" aria-hidden="true" />
-                  {first} {second}
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* Ciepły łuk za wachlarzem — jak okno księgarni. Okładki stoją na nim
