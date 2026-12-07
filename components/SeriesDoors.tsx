@@ -16,8 +16,8 @@ const DOORS: Record<SiteLang, Door[]> = {
   pl: [
     {
       series: ['znajdz-slowko'],
-      label: 'Wykreślanki dla dzieci',
-      description: 'Znajdź słówko! — pięć poziomów od 5 do 13 lat',
+      label: 'Znajdź słówko!',
+      description: 'Seria wykreślanek dla dzieci od 5 do 13 lat: dla najmłodszych nauka czytania, dla starszych trening koncentracji, dla wszystkich świetna rozrywka.',
       href: '/pl/wykreslanki-dla-dzieci',
       photo: '/mockups/pl-wykreslanki-dla-dzieci.webp',
     },
