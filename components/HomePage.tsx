@@ -40,10 +40,10 @@ const STRINGS: Record<SiteLang, Strings> = {
   pl: {
     badge: 'Dla dzieci i dorosłych',
     titleShout: 'Uwaga,',
-    titleLines: ['te zagadki'],
+    titleLines: ['te książki'],
     titlePrefix: '',
     titleAccent: 'wciągają',
-    lead: 'Łamigłówki, zadania logiczne i matematyczne, które wciągają, a przy tym relaksują i ćwiczą umysł.',
+    lead: 'Łamigłówki dla dzieci i dorosłych, wykreślanki do nauki języków, planery i dzienniki do wypełniania. Wszystko z ołówkiem w ręku, bez ekranu.',
     cta: 'Zobacz książki',
     benefits: [
       ['Rozwijają', 'spostrzegawczość'],
@@ -77,10 +77,10 @@ const STRINGS: Record<SiteLang, Strings> = {
   de: {
     badge: 'Für Kinder und Erwachsene',
     titleShout: 'Achtung,',
-    titleLines: ['diese Rätsel'],
+    titleLines: ['diese Bücher'],
     titlePrefix: '',
     titleAccent: 'fesseln',
-    lead: 'Mitmachbücher, Rätsel und Logikaufgaben, die fesseln und dabei entspannen und den Kopf trainieren.',
+    lead: 'Rätsel für Kinder und Erwachsene, Suchrätsel zum Sprachenlernen, Planer und Tagebücher zum Ausfüllen. Mit dem Stift statt Bildschirm.',
     cta: 'Bücher ansehen',
     benefits: [
       ['Schärfen die', 'Aufmerksamkeit'],
@@ -114,10 +114,10 @@ const STRINGS: Record<SiteLang, Strings> = {
   en: {
     badge: 'For kids and adults',
     titleShout: 'Warning:',
-    titleLines: ['these puzzles'],
+    titleLines: ['these books'],
     titlePrefix: 'are',
     titleAccent: 'addictive',
-    lead: "Activity books, puzzles and logic games so addictive you won't put them down, and they help you relax and keep your mind sharp.",
+    lead: 'Puzzles for kids and adults, word searches for learning languages, planners and journals to fill in. All with a pencil in hand, screen-free.',
     cta: 'Browse books',
     benefits: [
       ['Sharpen', 'attention'],

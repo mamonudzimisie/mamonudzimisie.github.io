@@ -10,21 +10,21 @@ export const metadata: Metadata = {
     absolute: 'ZALKA BOOKS — Rätselbücher für Kinder und Erwachsene',
   },
   description:
-    'Wortsuchrätsel, Labyrinthe und Logikrätsel für Kinder und Erwachsene. Konzentration trainieren und abschalten — ganz ohne Bildschirm, erhältlich bei Amazon.',
+    'Rätsel für Kinder und Erwachsene, Suchrätsel zum Sprachenlernen, Planer und Tagebücher zum Ausfüllen. Mit Stift statt Bildschirm — bei Amazon.',
   openGraph: {
     type: 'website',
     locale: 'de_DE',
     siteName: 'ZALKA BOOKS',
     title: 'ZALKA BOOKS — Rätselbücher für Kinder und Erwachsene',
     description:
-      'Wortsuchrätsel, Labyrinthe und Logikrätsel, die wirklich fesseln — ganz ohne Bildschirm.',
+      'Rätsel, Sprach-Suchrätsel, Planer und Tagebücher, die wirklich fesseln — ganz ohne Bildschirm.',
     images: [{ url: '/og/de.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ZALKA BOOKS — Rätselbücher für Kinder und Erwachsene',
     description:
-      'Wortsuchrätsel, Labyrinthe und Logikrätsel, die wirklich fesseln — ganz ohne Bildschirm.',
+      'Rätsel, Sprach-Suchrätsel, Planer und Tagebücher, die wirklich fesseln — ganz ohne Bildschirm.',
     images: ['/og/de.jpg'],
   },
 };

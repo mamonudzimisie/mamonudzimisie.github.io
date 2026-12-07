@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | ZALKA BOOKS',
   },
   description:
-    'Wykreślanki, labirynty i zagadki logiczne dla dzieci i dorosłych. Trening koncentracji i chwila wyciszenia bez ekranu — dostępne na Amazon.',
+    'Łamigłówki dla dzieci i dorosłych, wykreślanki do nauki języków, planery i dzienniki do wypełniania. Z ołówkiem w ręku, bez ekranu — na Amazon.',
   keywords: [
     'książki z łamigłówkami',
     'łamigłówki dla dorosłych',
@@ -42,14 +42,14 @@ export const metadata: Metadata = {
     siteName: 'ZALKA BOOKS',
     title: 'ZALKA BOOKS — książki z łamigłówkami dla dzieci i dorosłych',
     description:
-      'Wykreślanki, labirynty i zagadki logiczne, które naprawdę wciągają — bez ekranu.',
+      'Łamigłówki, wykreślanki językowe, planery i dzienniki, które naprawdę wciągają — bez ekranu.',
     images: [{ url: '/og/pl.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ZALKA BOOKS — książki z łamigłówkami dla dzieci i dorosłych',
     description:
-      'Wykreślanki, labirynty i zagadki logiczne, które naprawdę wciągają — bez ekranu.',
+      'Łamigłówki, wykreślanki językowe, planery i dzienniki, które naprawdę wciągają — bez ekranu.',
     images: ['/og/pl.jpg'],
   },
   verification: {

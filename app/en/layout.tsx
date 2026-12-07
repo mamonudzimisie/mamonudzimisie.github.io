@@ -10,19 +10,19 @@ export const metadata: Metadata = {
     absolute: 'ZALKA BOOKS — puzzle books for kids and adults',
   },
   description:
-    'Word searches, sudoku and logic puzzles for kids and adults. Train your focus and unwind — screen-free, available on Amazon.',
+    'Puzzles for kids and adults, word searches for learning languages, planners and journals to fill in. Pencil in hand, screen-free — on Amazon.',
   openGraph: {
     type: 'website',
     locale: 'en_GB',
     siteName: 'ZALKA BOOKS',
     title: 'ZALKA BOOKS — puzzle books for kids and adults',
-    description: 'Word searches, sudoku and logic puzzles that really draw you in — screen-free.',
+    description: 'Puzzles, language word searches, planners and journals that really draw you in — screen-free.',
     images: [{ url: '/og/en.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ZALKA BOOKS — puzzle books for kids and adults',
-    description: 'Word searches, sudoku and logic puzzles that really draw you in — screen-free.',
+    description: 'Puzzles, language word searches, planners and journals that really draw you in — screen-free.',
     images: ['/og/en.jpg'],
   },
 };
