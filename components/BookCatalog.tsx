@@ -24,13 +24,12 @@ const MERGED: Partial<Record<SiteLang, MergedSection[]>> = {
   ],
 };
 
-// Serie przesunięte w katalogu na sam dół (Kate 2026-12-05: Znajdź słówko się
-// nie sprzedaje). Drzwi na stronie głównej zostają w kolejności z data/series.ts.
+// Kolejność serii w katalogu: na górze seria z najnowszą książką (najpóźniejsze
+// `publishedAt` wśród książek w języku strony; sekcja połączona liczy się jako
+// całość), przy remisie kolejność z data/series.ts. Wyjątek: serie z
+// CATALOG_LAST stoją zawsze na dole (Kate 2026-12-05: Znajdź słówko się nie
+// sprzedaje). Drzwi na stronie głównej zostają w kolejności z data/series.ts.
 const CATALOG_LAST: BookSeries[] = ['znajdz-slowko'];
-const CATALOG_SERIES = [
-  ...SERIES.filter(({ id }) => !CATALOG_LAST.includes(id)),
-  ...SERIES.filter(({ id }) => CATALOG_LAST.includes(id)),
-];
 
 // Katalog bez filtrów: książki w języku strony, pogrupowane w serie
 // (data/series.ts) w tej samej kolejności co drzwi na stronie głównej.
@@ -49,16 +48,26 @@ export default function BookCatalog({
     (lang) => lang !== siteLang && books.some((book) => book.lang === lang),
   );
 
+  const newest = (list: Book[]) => list.reduce((max, b) => (b.publishedAt > max ? b.publishedAt : max), '');
+  const sections = SERIES.flatMap(({ id, text }, order) => {
+    const merged = MERGED[siteLang]?.find((m) => m.series.includes(id));
+    // Dalsze serie grupy są już w sekcji pierwszej.
+    if (merged && merged.series[0] !== id) return [];
+    const ids = merged ? merged.series : [id];
+    const inSeries = ids.flatMap((s) => ownBooks.filter((book) => book.series === s));
+    if (inSeries.length === 0) return [];
+    return [{ id, text, merged, ids, inSeries, order, last: CATALOG_LAST.includes(id), newest: newest(inSeries) }];
+  }).sort(
+    (a, b) =>
+      Number(a.last) - Number(b.last) ||
+      b.newest.localeCompare(a.newest) ||
+      a.order - b.order,
+  );
+
   return (
     <div>
       <div className="space-y-16 sm:space-y-20">
-        {CATALOG_SERIES.map(({ id, text }) => {
-          const merged = MERGED[siteLang]?.find((m) => m.series.includes(id));
-          // Dalsze serie grupy są już w sekcji pierwszej.
-          if (merged && merged.series[0] !== id) return null;
-          const ids = merged ? merged.series : [id];
-          const inSeries = ids.flatMap((s) => ownBooks.filter((book) => book.series === s));
-          if (inSeries.length === 0) return null;
+        {sections.map(({ id, text, merged, ids, inSeries }) => {
           const name = merged ? merged.name : text[siteLang].name;
           const description = merged ? merged.description : text[siteLang].description;
           const href = merged ? merged.href : seriesHref(siteLang, id);

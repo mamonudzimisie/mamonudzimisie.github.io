@@ -18,6 +18,10 @@ export type BookLang = 'pl' | 'de' | 'en';
 
 export type Book = {
   slug: string; // np. "znajdz-slowko-poziom-latwy"
+  // Data wydania na KDP (z opublikowano_<data>.txt w repo word-search), RRRR-MM-DD.
+  // Katalog stawia na górze serię z najnowszą książką. Książka „wkrótce” —
+  // planowana data.
+  publishedAt: string;
   title: string; // "Znajdź słówko!"
   // Nazwisko z okładki (pseudonim z Dane.txt w repo word-search) — do schema.org Book.
   author: string;
@@ -105,6 +109,7 @@ export const AGE_GROUPS = [
 export const books: Book[] = [
   {
     slug: 'znajdz-slowko-poziom-latwy',
+    publishedAt: '2026-07-11',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 5–6 lat',
@@ -137,6 +142,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-latwy-6-7',
+    publishedAt: '2026-07-08',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 6–7 lat',
@@ -186,6 +192,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-sredni-7-9',
+    publishedAt: '2026-07-08',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 7–9 lat',
@@ -218,6 +225,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-trudny-10',
+    publishedAt: '2026-07-09',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 10+',
@@ -250,6 +258,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-poziom-ekspert-13',
+    publishedAt: '2026-07-10',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko!',
     cardTitle: 'Znajdź słówko! 13+',
@@ -282,6 +291,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-slowko-swieta',
+    publishedAt: '2026-10-21',
     author: 'Katarzyna Zalewska',
     title: 'Znajdź słówko! Święta',
     subtitle: '40 świątecznych wykreślanek, 6–9 lat',
@@ -314,6 +324,7 @@ export const books: Book[] = [
   },
   {
     slug: 'moje-pierwsze-sudoku',
+    publishedAt: '2026-11-09',
     author: 'Kasia Zalewska',
     title: 'Moje pierwsze sudoku',
     subtitle: '52 łamigłówki 4×4, 6×6 i 9×9, 5–8 lat',
@@ -347,6 +358,7 @@ export const books: Book[] = [
   },
   {
     slug: 'zdobywca-szczytow',
+    publishedAt: '2026-07-24',
     author: 'Katarzyna Zalewska',
     title: 'Zdobywca Szczytów',
     subtitle: '75 wykreślanek z nazwami szczytów odznak turystycznych Polski i okolic',
@@ -378,6 +390,7 @@ export const books: Book[] = [
   },
   {
     slug: 'wielki-polow',
+    publishedAt: '2026-11-23',
     author: 'Katarzyna Zalewska',
     title: 'Wielki połów',
     subtitle: '50 wykreślanek dla wędkarza',
@@ -410,6 +423,7 @@ export const books: Book[] = [
   },
   {
     slug: 'cala-babcia',
+    publishedAt: '2026-12-06',
     author: 'Katarzyna Zalewska',
     title: 'Cała babcia',
     subtitle: '50 wykreślanek dużym drukiem',
@@ -442,6 +456,7 @@ export const books: Book[] = [
   },
   {
     slug: 'weihnachts-wortsuchratsel',
+    publishedAt: '2026-10-26',
     author: 'Kasia Zalewska',
     title: 'Weihnachts-Wortsuchrätsel',
     subtitle: '80 Rätsel im Großdruck, mit Lösungen',
@@ -473,6 +488,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-100',
+    publishedAt: '2026-08-28',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – łatwe i średnie',
@@ -506,6 +522,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-zagadek-200',
+    publishedAt: '2026-09-13',
     author: 'Kasia Zalewska',
     title: 'Sudoku',
     subtitle: '300 łamigłówek od łatwych do bardzo trudnych',
@@ -538,6 +555,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-101',
+    publishedAt: '2026-09-19',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – trudne',
@@ -571,6 +589,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-102',
+    publishedAt: '2026-09-27',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
     cardTitle: 'Sudoku dużym drukiem – dla początkujących',
@@ -604,6 +623,7 @@ export const books: Book[] = [
   },
   {
     slug: 'killer-sudoku-400',
+    publishedAt: '2026-10-10',
     author: 'Kasia Zalewska',
     title: 'Killer Sudoku',
     subtitle: '150 łatwych zagadek dla początkujących',
@@ -636,6 +656,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-mini-600',
+    publishedAt: '2026-11-12',
     author: 'Kasia Zalewska',
     title: 'Sudoku mini',
     cardTitle: 'Sudoku mini – kieszonkowe',
@@ -669,6 +690,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nonogramy-zakodowane-obrazki-1',
+    publishedAt: '2026-11-17',
     author: 'Kasia Zalewska',
     title: 'Nonogramy. Zakodowane obrazki',
     cardTitle: 'Nonogramy. Zakodowane obrazki – tom 1',
@@ -704,6 +726,7 @@ export const books: Book[] = [
   },
   {
     slug: 'meine-ersten-wortsuchratsel-stufe-1',
+    publishedAt: '2026-07-22',
     author: 'Lotte Fuchs',
     title: 'Meine ersten Wortsuchrätsel',
     cardTitle: 'Meine ersten Wortsuchrätsel – Stufe 1',
@@ -736,6 +759,7 @@ export const books: Book[] = [
   },
   {
     slug: 'meine-ersten-wortsuchratsel-stufe-2',
+    publishedAt: '2026-08-24',
     author: 'Lotte Fuchs',
     title: 'Meine ersten Wortsuchrätsel',
     cardTitle: 'Meine ersten Wortsuchrätsel – Stufe 2',
@@ -768,6 +792,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-grossdruck-100',
+    publishedAt: '2026-10-13',
     author: 'Kasia Zalewska',
     title: 'Sudoku Großdruck',
     subtitle: '120 Rätsel, leicht und mittel',
@@ -800,6 +825,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-grossdruck-103',
+    publishedAt: '2026-10-23',
     author: 'Kasia Zalewska',
     title: 'Sudoku Großdruck. Geschenkausgabe',
     cardTitle: 'Sudoku Großdruck – Geschenkausgabe',
@@ -835,6 +861,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-100',
+    publishedAt: '2026-09-11',
     author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Easy & Medium',
@@ -868,6 +895,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-101',
+    publishedAt: '2026-09-20',
     author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Hard',
@@ -901,6 +929,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-102',
+    publishedAt: '2026-09-27',
     author: 'Kasia Zalewska',
     title: 'Large Print Sudoku',
     cardTitle: 'Large Print Sudoku – Beginners',
@@ -934,6 +963,7 @@ export const books: Book[] = [
   },
   {
     slug: 'large-print-sudoku-103',
+    publishedAt: '2026-10-23',
     author: 'Kasia Zalewska',
     title: 'Large Print Sudoku. Gift Edition',
     cardTitle: 'Large Print Sudoku – Gift Edition',
@@ -969,6 +999,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-puzzles-200',
+    publishedAt: '2026-09-15',
     author: 'Kasia Zalewska',
     title: 'Sudoku',
     subtitle: '300 puzzles from easy to very hard',
@@ -1003,6 +1034,7 @@ export const books: Book[] = [
     // Wydanie EN tomu 400 — czeka na publikację w KDP. Gdy będzie link (amazon.com):
     // wpisać amazonUrl, usunąć comingSoon, dodać isbn.
     slug: 'killer-sudoku-400-en',
+    publishedAt: '2026-10-21',
     author: 'Kasia Zalewska',
     title: 'Killer Sudoku',
     subtitle: '150 easy puzzles for beginners',
@@ -1035,6 +1067,7 @@ export const books: Book[] = [
   },
   {
     slug: 'kakuro-puzzle-book-for-beginners',
+    publishedAt: '2026-08-26',
     author: 'Kate Zale',
     title: 'Kakuro Puzzle Book for Beginners',
     cardTitle: 'Kakuro for Beginners',
@@ -1069,6 +1102,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-zakresl-zapamietaj-angielski-czasowniki',
+    publishedAt: '2026-10-15',
     author: 'Kasia Zalewska',
     title: 'Znajdź, zakreśl, zapamiętaj',
     cardTitle: 'Znajdź, zakreśl, zapamiętaj – angielski',
@@ -1112,6 +1146,7 @@ export const books: Book[] = [
   },
   {
     slug: 'hiszpanski-w-wykreslankach-a1-a2',
+    publishedAt: '2026-11-25',
     author: 'Lisa Macias',
     title: 'Hiszpański w wykreślankach',
     cardTitle: 'Hiszpański w wykreślankach A1–A2',
@@ -1147,6 +1182,7 @@ export const books: Book[] = [
   },
   {
     slug: 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy',
+    publishedAt: '2026-10-19',
     author: 'Kasia Zalewska',
     title: 'Znajdź, zakreśl, zapamiętaj',
     cardTitle: 'Znajdź, zakreśl, zapamiętaj – niemiecki',
@@ -1192,6 +1228,7 @@ export const books: Book[] = [
   // robi scripts/make_spanish_word_search.py.
   {
     slug: 'spanish-word-search-beginner',
+    publishedAt: '2026-10-27',
     author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Beginner',
@@ -1226,6 +1263,7 @@ export const books: Book[] = [
   },
   {
     slug: 'spanish-word-search-intermediate',
+    publishedAt: '2026-11-01',
     author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Intermediate',
@@ -1260,6 +1298,7 @@ export const books: Book[] = [
   },
   {
     slug: 'spanish-word-search-verbs',
+    publishedAt: '2026-11-01',
     author: 'Lisa Macias',
     title: 'Spanish Word Search',
     cardTitle: 'Spanish Word Search – Verbs',
@@ -1294,6 +1333,7 @@ export const books: Book[] = [
   },
   {
     slug: 'dziennik-na-5-lat',
+    publishedAt: '2026-11-27',
     author: 'Antonina Pietrzyk',
     title: 'Dziennik na 5 lat',
     subtitle: 'Jedno pytanie dziennie',
@@ -1329,6 +1369,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nasze-100-marzen',
+    publishedAt: '2026-11-27',
     author: 'Antonina Pietrzyk',
     title: 'Nasze 100 marzeń',
     subtitle: 'Bucket list dla dwojga',
@@ -1364,6 +1405,7 @@ export const books: Book[] = [
   },
   {
     slug: 'na-marginesie',
+    publishedAt: '2026-12-03',
     author: 'Antonina Pietrzyk',
     title: 'Na marginesie',
     subtitle: 'Dziennik czytelniczy',
@@ -1399,6 +1441,7 @@ export const books: Book[] = [
   },
   {
     slug: 'kaligrafia',
+    publishedAt: '2026-12-04',
     author: 'Antonina Pietrzyk',
     title: 'Kaligrafia',
     subtitle: 'Ładne pismo dla dorosłych',
@@ -1432,6 +1475,7 @@ export const books: Book[] = [
   },
   {
     slug: 'piec-liter',
+    publishedAt: '2026-11-30',
     author: 'Katarzyna Zalewska',
     title: 'Pięć liter',
     subtitle: '204 łamigłówki słowne',

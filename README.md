@@ -30,6 +30,9 @@ Wszystkie książki znajdują się w jednym pliku: **`data/books.ts`**.
 
    - `slug` — unikalny adres w URL, tylko małe litery, myślniki zamiast spacji i
      bez polskich znaków, np. `"wykreslanki-zwierzeta"`.
+   - `publishedAt` — data wydania na KDP w formacie `"2026-12-06"` (z pliku
+     `opublikowano_<data>.txt` książki). Katalog stawia na górze serię, która
+     dostała najnowszą książkę.
    - `title` — tytuł widoczny na stronie, np. `"Zwierzątka z lasu"`.
    - `subtitle` — podtytuł, np. `"Wykreślanki tematyczne"`.
    - `ageRange` — jedna z wartości: `"3–4 lata"`, `"5–6 lat"` lub `"7+"`.
