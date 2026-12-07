@@ -47,7 +47,7 @@ const DOORS: Record<SiteLang, Door[]> = {
     {
       series: ['wykreslanki-tematyczne'],
       label: 'Wykreślanki tematyczne',
-      description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie',
+      description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie, babcine klimaty',
       href: '/pl/wykreslanki-tematyczne',
       photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
