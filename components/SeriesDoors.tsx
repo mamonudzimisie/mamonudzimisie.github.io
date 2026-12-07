@@ -25,7 +25,7 @@ const DOORS: Record<SiteLang, Door[]> = {
       // Obie serie sudoku za jednymi drzwiami; podział na serie dopiero na /pl/sudoku.
       series: ['sudoku-duzy-druk', 'lamiglowki-logiczne'],
       label: 'Sudoku',
-      description: 'Duży druk dla seniorów, klasyka w czterech poziomach, sudoku mini i Killer',
+      description: 'Od pierwszej rozgrzewki po bardzo trudne: duży druk, który nie męczy oczu, poręczne mini do torebki i Killer dla tych, którym klasyka już nie wystarcza.',
       href: '/pl/sudoku',
       photo: '/mockups/pl-sudoku.webp',
     },
