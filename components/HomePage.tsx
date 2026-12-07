@@ -27,7 +27,6 @@ type Strings = {
   // Opcjonalna adnotacja pod przyciskiem.
   note?: string;
   audiencesTitle: string;
-  audiencesLead: string;
   whyLine: string;
   whyPrefix: string;
   whyAccent: string;
@@ -45,7 +44,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     lead: 'Łamigłówki dla dzieci i dorosłych, wykreślanki do nauki języków, planery i dzienniki do wypełniania. Wszystko z ołówkiem w ręku, bez ekranu.',
     cta: 'Zobacz książki',
     audiencesTitle: 'Wybierz coś dla siebie',
-    audiencesLead: 'Łamigłówki na każdą okazję dla całej rodziny.',
     whyLine: 'Dlaczego Twój mózg',
     whyPrefix: 'lubi',
     whyAccent: 'łamigłówki?',
@@ -77,7 +75,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     lead: 'Rätsel für Kinder und Erwachsene, Suchrätsel zum Sprachenlernen, Planer und Tagebücher zum Ausfüllen. Mit dem Stift statt Bildschirm.',
     cta: 'Bücher ansehen',
     audiencesTitle: 'Finde etwas für dich',
-    audiencesLead: 'Rätsel für jede Gelegenheit — für Kinder, Erwachsene und die ganze Familie.',
     whyLine: 'Warum dein Gehirn',
     whyPrefix: '',
     whyAccent: 'Rätsel mag',
@@ -109,7 +106,6 @@ const STRINGS: Record<SiteLang, Strings> = {
     lead: 'Puzzles for kids and adults, word searches for learning languages, planners and journals to fill in. All with a pencil in hand, screen-free.',
     cta: 'Browse books',
     audiencesTitle: 'Find something for you',
-    audiencesLead: 'Puzzles for every occasion — for kids, adults and the whole family.',
     whyLine: 'Why your brain',
     whyPrefix: '',
     whyAccent: 'loves puzzles',
@@ -243,7 +239,6 @@ export default function HomePage({
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <h2 className="font-display text-3xl font-700 text-navy sm:text-4xl">{t.audiencesTitle}</h2>
-            <p className="max-w-md text-base text-ink/65 sm:text-right">{t.audiencesLead}</p>
           </div>
           <div className="mt-10">
             <SeriesDoors lang={lang} />
