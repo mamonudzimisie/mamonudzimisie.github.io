@@ -57,6 +57,19 @@ COVERS = {
     'meine-ersten-wortsuchratsel-stufe-2': ('Meine_Ersten_Wortsuchraetsel/Stufe2', LETTER),
 }
 
+# Twarde okładki: skrypty okładek środkują przód nie na tekturze bez zawiasu,
+# tylko bliżej grzbietu - wycięcie przesuwa się o tyle w lewo (cale), żeby
+# napisy stały na środku (Kate 2026-12-09: „krzywo wycięte”).
+# 103 (okladka_prezent.py): karta od zawiasu + 0,06" do krawędzi − 0,6" → 0,27".
+# Planery (okladka_100_marzen.py, okladka_kluska_5lat.py): prawy margines o 0,2"
+# większy → 0,1".
+SHIFT = {
+    'sudoku-grossdruck-103': 0.27,
+    'large-print-sudoku-103': 0.27,
+    'nasze-100-marzen': 0.1,
+    'dziennik-na-5-lat': 0.1,
+}
+
 
 def render(pdf: Path) -> Image.Image:
     with tempfile.TemporaryDirectory() as tmp:
@@ -65,7 +78,8 @@ def render(pdf: Path) -> Image.Image:
         return Image.open(f'{tmp}/p.png').convert('RGB')
 
 
-def hard_box(folder: Path, im: Image.Image, panel: tuple[float, ...] | None = None) -> tuple[int, int, int, int]:
+def hard_box(folder: Path, im: Image.Image, panel: tuple[float, ...] | None = None,
+             shift: float = 0.0) -> tuple[int, int, int, int]:
     into_hinge = panel[2] if panel and len(panel) > 2 else 0.0
     panel = panel[:2] if panel else None
     if panel:
@@ -77,8 +91,8 @@ def hard_box(folder: Path, im: Image.Image, panel: tuple[float, ...] | None = No
         t = yaml.safe_load((folder / 'okladka.yaml').read_text())['twarda']
     px = im.width / t['calosc'][0]
     front_x0 = t['zawiniecie'] + t['przod'][0] + t['grzbiet']
-    x0 = front_x0 + t['zawias'] - into_hinge
-    x1 = front_x0 + t['przod'][0]
+    x0 = front_x0 + t['zawias'] - into_hinge - shift
+    x1 = front_x0 + t['przod'][0] - shift
     # Ramka okładki na stronie ma proporcje 3:4, a przód bez zawiasu jest
     # wyższy - przycinamy po równo z góry i z dołu (jak okładki 103 z 21.11).
     # Planery 6 × 9" są dużo smuklejsze: cały przód, a strona książki dostaje
@@ -94,9 +108,9 @@ def main(slugs: list[str]) -> None:
         folder = BOOKS / rel
         im = render(folder / 'okladka.pdf')
         if trim == 'twarda':
-            box = hard_box(folder, im)
+            box = hard_box(folder, im, shift=SHIFT.get(slug, 0.0))
         elif isinstance(trim, tuple) and trim[0] == 'twarda':
-            box = hard_box(folder, im, trim[1:])
+            box = hard_box(folder, im, trim[1:], SHIFT.get(slug, 0.0))
         else:
             px = im.height / (trim[1] + 2 * BLEED)
             right = im.width - round(BLEED * px)

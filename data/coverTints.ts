@@ -11,7 +11,7 @@ export const COVER_TINTS: Record<string, string> = {
   '/covers/large-print-sudoku-100.webp': '#F1EEE7',
   '/covers/large-print-sudoku-101.webp': '#E8F0EF',
   '/covers/large-print-sudoku-102.webp': '#E8ECF0',
-  '/covers/large-print-sudoku-103.webp': '#E8F0ED',
+  '/covers/large-print-sudoku-103.webp': '#E8F0EC',
   '/covers/meine-ersten-wortsuchratsel-stufe-1.webp': '#F5EFE2',
   '/covers/meine-ersten-wortsuchratsel-stufe-2.webp': '#F5EFE2',
   '/covers/moje-pierwsze-sudoku.webp': '#F5EFE2',
