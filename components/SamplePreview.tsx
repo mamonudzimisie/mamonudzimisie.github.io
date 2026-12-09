@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import Flipbook, { type FlipbookHandle } from '@/components/Flipbook';
 import { CATALOG_STRINGS, type SiteLang } from '@/lib/catalog-i18n';
 
 export function IconEye({ className }: { className?: string }) {
@@ -19,8 +20,11 @@ export default function SamplePreview({
   amazonUrl,
   siteLang,
   variant = 'button',
+  cover,
 }: {
   pages: string[];
+  // okładka — podgląd zaczyna się od zamkniętej książki, która się otwiera
+  cover?: string;
   bookTitle: string;
   amazonUrl: string;
   siteLang: SiteLang;
@@ -35,9 +39,28 @@ export default function SamplePreview({
   const closeRef = useRef<HTMLButtonElement>(null);
   const triggerRef = useRef<HTMLButtonElement | null>(null);
 
-  const last = pages.length - 1;
-  const prev = useCallback(() => setIndex((i) => Math.max(0, i - 1)), []);
-  const next = useCallback(() => setIndex((i) => Math.min(last, i + 1)), [last]);
+  const book = useRef<FlipbookHandle>(null);
+  const [view, setView] = useState({ first: -1, last: -1, atStart: true, atEnd: false });
+  const [single, setSingle] = useState(false);
+  const [ratio, setRatio] = useState(17 / 22);
+  const prev = useCallback(() => book.current?.prev(), []);
+  const next = useCallback(() => book.current?.next(), []);
+
+  // Wąski ekran: jedna strona zamiast rozkładówki.
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 639px)');
+    const update = () => setSingle(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+  // Proporcje strony z pierwszego obrazka (letter 17/22, mini 145/205…).
+  useEffect(() => {
+    const img = new Image();
+    img.onload = () => img.naturalWidth && setRatio(img.naturalWidth / img.naturalHeight);
+    img.src = pages[0];
+  }, [pages]);
+  const spread = single ? ratio : 2 * ratio;
   const close = useCallback(() => {
     setOpen(false);
     triggerRef.current?.focus();
@@ -177,7 +200,8 @@ export default function SamplePreview({
           </button>
 
           <div
-            className="relative flex max-h-[calc(100vh-9rem)] w-full max-w-2xl justify-center"
+            className="relative w-full"
+            style={{ aspectRatio: `${spread}`, maxWidth: `min(100%, calc((100vh - 10rem) * ${spread}), ${single ? 32 : 64}rem)` }}
             onTouchStart={(e) => {
               touchX.current = e.touches[0].clientX;
             }}
@@ -189,23 +213,41 @@ export default function SamplePreview({
               touchX.current = null;
             }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={pages[index]}
-              alt={`${bookTitle} — ${t.detail.samplePage(index + 1, pages.length)}`}
-              className="max-h-[calc(100vh-9rem)] w-auto rounded-md bg-white object-contain shadow-cover"
-            />
-            <button type="button" onClick={prev} disabled={index === 0} aria-label={t.detail.samplePrev} className={`${navBtn} left-0 sm:-left-14`}>
+            <div
+              className="h-full w-full cursor-pointer"
+              onClick={(e) => {
+                // klik w prawą połowę — dalej, w lewą — wstecz
+                const r = e.currentTarget.getBoundingClientRect();
+                if (e.clientX - r.left > r.width / 2) next();
+                else prev();
+              }}
+            >
+              <Flipbook
+                ref={book}
+                pages={pages}
+                cover={cover}
+                single={single}
+                startPage={index}
+                alt={(n) => `${bookTitle} — ${t.detail.samplePage(n, pages.length)}`}
+                coverAlt={bookTitle}
+                onChange={setView}
+              />
+            </div>
+            <button type="button" onClick={prev} disabled={view.atStart} aria-label={t.detail.samplePrev} className={`${navBtn} left-0 -translate-x-1/3 sm:-left-14 sm:translate-x-0`}>
               ‹
             </button>
-            <button type="button" onClick={next} disabled={index === last} aria-label={t.detail.sampleNext} className={`${navBtn} right-0 sm:-right-14`}>
+            <button type="button" onClick={next} disabled={view.atEnd} aria-label={t.detail.sampleNext} className={`${navBtn} right-0 translate-x-1/3 sm:-right-14 sm:translate-x-0`}>
               ›
             </button>
           </div>
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
             <p className="text-sm font-semibold text-white/80" aria-live="polite">
-              {t.detail.samplePage(index + 1, pages.length)}
+              {view.first < 0
+                ? '\u00a0'
+                : view.last > view.first
+                  ? t.detail.samplePages(view.first + 1, view.last + 1, pages.length)
+                  : t.detail.samplePage(view.first + 1, pages.length)}
             </p>
             {amazonUrl && (
               <a

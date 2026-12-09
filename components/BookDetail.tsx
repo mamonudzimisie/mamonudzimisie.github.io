@@ -234,6 +234,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
                 {book.samplePages?.length ? (
                   <SamplePreview
                     pages={book.samplePages}
+                    cover={book.coverImage}
                     bookTitle={book.title}
                     amazonUrl=""
                     siteLang={siteLang}
@@ -253,6 +254,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
                 {book.samplePages?.length ? (
                   <SamplePreview
                     pages={book.samplePages}
+                    cover={book.coverImage}
                     bookTitle={book.title}
                     amazonUrl={book.amazonUrl}
                     siteLang={siteLang}
@@ -293,6 +295,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
         <div className="mx-auto mt-14 max-w-6xl border-t border-navy/[0.08] pt-10">
           <SamplePreview
             pages={book.samplePages}
+            cover={book.coverImage}
             bookTitle={book.title}
             amazonUrl={book.comingSoon ? '' : book.amazonUrl}
             siteLang={siteLang}

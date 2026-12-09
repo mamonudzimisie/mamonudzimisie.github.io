@@ -47,6 +47,7 @@ export type CatalogStrings = {
     comingSoon: string;
     lookInside: string;
     samplePage: (n: number, total: number) => string;
+    samplePages: (a: number, b: number, total: number) => string;
     sampleClose: string;
     samplePrev: string;
     sampleNext: string;
@@ -104,6 +105,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       comingSoon: 'Ta książka wkrótce się pojawi',
       lookInside: 'Zajrzyj do środka',
       samplePage: (n, total) => `Strona ${n} z ${total}`,
+      samplePages: (a, b, total) => `Strony ${a}–${b} z ${total}`,
       sampleClose: 'Zamknij',
       samplePrev: 'Poprzednia strona',
       sampleNext: 'Następna strona',
@@ -170,6 +172,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       comingSoon: 'Dieses Buch erscheint bald',
       lookInside: 'Blick ins Buch',
       samplePage: (n, total) => `Seite ${n} von ${total}`,
+      samplePages: (a, b, total) => `Seiten ${a}–${b} von ${total}`,
       sampleClose: 'Schließen',
       samplePrev: 'Vorherige Seite',
       sampleNext: 'Nächste Seite',
@@ -236,6 +239,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       comingSoon: 'This book is coming soon',
       lookInside: 'Look inside',
       samplePage: (n, total) => `Page ${n} of ${total}`,
+      samplePages: (a, b, total) => `Pages ${a}–${b} of ${total}`,
       sampleClose: 'Close',
       samplePrev: 'Previous page',
       sampleNext: 'Next page',
