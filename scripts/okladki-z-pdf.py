@@ -53,6 +53,8 @@ COVERS = {
     # wycięcie sięga 8 mm w zawias, żeby rama była na środku (4. liczba, cale).
     'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236, 8 / 25.4)),
     'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
+    'meine-ersten-wortsuchratsel-stufe-1': ('Meine_Ersten_Wortsuchraetsel/Stufe1', LETTER),
+    'meine-ersten-wortsuchratsel-stufe-2': ('Meine_Ersten_Wortsuchraetsel/Stufe2', LETTER),
 }
 
 
