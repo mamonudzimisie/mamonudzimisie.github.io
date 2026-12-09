@@ -48,6 +48,8 @@ export type CatalogStrings = {
     lookInside: string;
     samplePage: (n: number, total: number) => string;
     samplePages: (a: number, b: number, total: number) => string;
+    sampleZoom: string;
+    sampleBack: string;
     sampleClose: string;
     samplePrev: string;
     sampleNext: string;
@@ -106,6 +108,8 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       lookInside: 'Zajrzyj do środka',
       samplePage: (n, total) => `Strona ${n} z ${total}`,
       samplePages: (a, b, total) => `Strony ${a}–${b} z ${total}`,
+      sampleZoom: 'Powiększ stronę',
+      sampleBack: 'Wróć do książki',
       sampleClose: 'Zamknij',
       samplePrev: 'Poprzednia strona',
       sampleNext: 'Następna strona',
@@ -173,6 +177,8 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       lookInside: 'Blick ins Buch',
       samplePage: (n, total) => `Seite ${n} von ${total}`,
       samplePages: (a, b, total) => `Seiten ${a}–${b} von ${total}`,
+      sampleZoom: 'Seite vergrößern',
+      sampleBack: 'Zurück zum Buch',
       sampleClose: 'Schließen',
       samplePrev: 'Vorherige Seite',
       sampleNext: 'Nächste Seite',
@@ -240,6 +246,8 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       lookInside: 'Look inside',
       samplePage: (n, total) => `Page ${n} of ${total}`,
       samplePages: (a, b, total) => `Pages ${a}–${b} of ${total}`,
+      sampleZoom: 'Enlarge page',
+      sampleBack: 'Back to the book',
       sampleClose: 'Close',
       samplePrev: 'Previous page',
       sampleNext: 'Next page',

@@ -21,10 +21,13 @@ export default function SamplePreview({
   siteLang,
   variant = 'button',
   cover,
+  largePrint = false,
 }: {
   pages: string[];
   // okładka — podgląd zaczyna się od zamkniętej książki, która się otwiera
   cover?: string;
+  // duży druk: przycisk od razu pokazuje pojedyncze duże strony (liczy się wielkość cyfr)
+  largePrint?: boolean;
   bookTitle: string;
   amazonUrl: string;
   siteLang: SiteLang;
@@ -43,8 +46,31 @@ export default function SamplePreview({
   const [view, setView] = useState({ first: -1, last: -1, atStart: true, atEnd: false });
   const [single, setSingle] = useState(false);
   const [ratio, setRatio] = useState(17 / 22);
-  const prev = useCallback(() => book.current?.prev(), []);
-  const next = useCallback(() => book.current?.next(), []);
+  // 'book' — przewracana książka; 'page' — jedna duża strona (miniatury, powiększenie, duży druk)
+  const [mode, setMode] = useState<'book' | 'page'>('book');
+  // strona otwarta z książki — wtedy jest „Wróć do książki”
+  const [fromBook, setFromBook] = useState(false);
+  // książka po powrocie z powiększenia — bez ponownego otwierania okładki
+  const [returning, setReturning] = useState(false);
+  const last = pages.length - 1;
+  const prev = useCallback(() => {
+    if (mode === 'book') book.current?.prev();
+    else setIndex((i) => Math.max(0, i - 1));
+  }, [mode]);
+  const next = useCallback(() => {
+    if (mode === 'book') book.current?.next();
+    else setIndex((i) => Math.min(last, i + 1));
+  }, [mode, last]);
+  const zoom = useCallback((n: number) => {
+    setIndex(n);
+    setFromBook(true);
+    setMode('page');
+  }, []);
+  const backToBook = useCallback(() => {
+    setFromBook(false);
+    setReturning(true);
+    setMode('book');
+  }, []);
 
   // Wąski ekran: jedna strona zamiast rozkładówki.
   useEffect(() => {
@@ -127,6 +153,8 @@ export default function SamplePreview({
                     onClick={(e) => {
                       triggerRef.current = e.currentTarget;
                       setIndex(i);
+                      setMode('page');
+                      setFromBook(false);
                       setOpen(true);
                     }}
                     className="block rounded-md bg-white p-1.5 shadow-cover transition hover:-translate-y-1"
@@ -170,6 +198,9 @@ export default function SamplePreview({
         onClick={(e) => {
           triggerRef.current = e.currentTarget;
           setIndex(0);
+          setMode(largePrint ? 'page' : 'book');
+          setFromBook(false);
+          setReturning(false);
           setOpen(true);
         }}
         className="inline-flex items-center gap-2 text-sm font-semibold text-ink/70 underline decoration-dotted decoration-ink/40 underline-offset-4 hover:text-orange-ink"
@@ -199,6 +230,7 @@ export default function SamplePreview({
             ×
           </button>
 
+          {mode === 'book' ? (
           <div
             className="relative w-full"
             style={{ aspectRatio: `${spread}`, maxWidth: `min(100%, calc((100vh - 10rem) * ${spread}), ${single ? 32 : 64}rem)` }}
@@ -213,26 +245,19 @@ export default function SamplePreview({
               touchX.current = null;
             }}
           >
-            <div
-              className="h-full w-full cursor-pointer"
-              onClick={(e) => {
-                // klik w prawą połowę — dalej, w lewą — wstecz
-                const r = e.currentTarget.getBoundingClientRect();
-                if (e.clientX - r.left > r.width / 2) next();
-                else prev();
-              }}
-            >
-              <Flipbook
-                ref={book}
-                pages={pages}
-                cover={cover}
-                single={single}
-                startPage={index}
-                alt={(n) => `${bookTitle} — ${t.detail.samplePage(n, pages.length)}`}
-                coverAlt={bookTitle}
-                onChange={setView}
-              />
-            </div>
+            <Flipbook
+              ref={book}
+              pages={pages}
+              cover={cover}
+              single={single}
+              startPage={index}
+              instant={returning}
+              alt={(n) => `${bookTitle} — ${t.detail.samplePage(n, pages.length)}`}
+              coverAlt={bookTitle}
+              zoomLabel={t.detail.sampleZoom}
+              onPageClick={zoom}
+              onChange={setView}
+            />
             <button type="button" onClick={prev} disabled={view.atStart} aria-label={t.detail.samplePrev} className={`${navBtn} left-0 -translate-x-1/3 sm:-left-14 sm:translate-x-0`}>
               ‹
             </button>
@@ -240,14 +265,53 @@ export default function SamplePreview({
               ›
             </button>
           </div>
+          ) : (
+          <div
+            className="relative flex max-h-[calc(100vh-9rem)] w-full max-w-2xl justify-center"
+            onTouchStart={(e) => {
+              touchX.current = e.touches[0].clientX;
+            }}
+            onTouchEnd={(e) => {
+              if (touchX.current === null) return;
+              const dx = e.changedTouches[0].clientX - touchX.current;
+              if (dx > 40) prev();
+              else if (dx < -40) next();
+              touchX.current = null;
+            }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={pages[index]}
+              alt={`${bookTitle} — ${t.detail.samplePage(index + 1, pages.length)}`}
+              className="max-h-[calc(100vh-9rem)] w-auto rounded-md bg-white object-contain shadow-cover"
+            />
+            <button type="button" onClick={prev} disabled={index === 0} aria-label={t.detail.samplePrev} className={`${navBtn} left-0 sm:-left-14`}>
+              ‹
+            </button>
+            <button type="button" onClick={next} disabled={index === last} aria-label={t.detail.sampleNext} className={`${navBtn} right-0 sm:-right-14`}>
+              ›
+            </button>
+          </div>
+          )}
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+            {mode === 'page' && fromBook && (
+              <button
+                type="button"
+                onClick={backToBook}
+                className="inline-flex items-center gap-2 rounded-md border border-white/40 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                <span aria-hidden="true">←</span> {t.detail.sampleBack}
+              </button>
+            )}
             <p className="text-sm font-semibold text-white/80" aria-live="polite">
-              {view.first < 0
-                ? '\u00a0'
-                : view.last > view.first
-                  ? t.detail.samplePages(view.first + 1, view.last + 1, pages.length)
-                  : t.detail.samplePage(view.first + 1, pages.length)}
+              {mode === 'page'
+                ? t.detail.samplePage(index + 1, pages.length)
+                : view.first < 0
+                  ? '\u00a0'
+                  : view.last > view.first
+                    ? t.detail.samplePages(view.first + 1, view.last + 1, pages.length)
+                    : t.detail.samplePage(view.first + 1, pages.length)}
             </p>
             {amazonUrl && (
               <a

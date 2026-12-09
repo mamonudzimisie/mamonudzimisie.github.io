@@ -24,11 +24,15 @@ type Props = {
   // indeks strony (0..), którą pokazać po otwarciu
   startPage: number;
   single: boolean;
+  // bez animacji otwarcia (powrót z powiększonej strony)
+  instant?: boolean;
+  zoomLabel: string;
+  onPageClick: (n: number) => void;
   onChange: (state: { first: number; last: number; atStart: boolean; atEnd: boolean }) => void;
 };
 
 const Flipbook = forwardRef<FlipbookHandle, Props>(function Flipbook(
-  { pages, cover, alt, coverAlt, startPage, single, onChange },
+  { pages, cover, alt, coverAlt, startPage, single, instant, zoomLabel, onPageClick, onChange },
   ref,
 ) {
   // Strony jako lista „twarzy”: null = czysty papier (wyklejka).
@@ -110,7 +114,7 @@ const Flipbook = forwardRef<FlipbookHandle, Props>(function Flipbook(
   useEffect(() => {
     reduced.current = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const target = targetFor(startPage);
-    if (reduced.current) {
+    if (reduced.current || instant) {
       flippedRef.current = shownRef.current = target;
       setFlipped(target);
       return;
@@ -164,7 +168,13 @@ const Flipbook = forwardRef<FlipbookHandle, Props>(function Flipbook(
   const closed = flipped === 0 && !!cover;
   const face = (f: Face, back: boolean) => (
     <div
-      className="absolute inset-0 overflow-hidden"
+      className={`absolute inset-0 overflow-hidden ${f ? (f.kind === 'page' ? 'cursor-zoom-in' : 'cursor-pointer') : ''}`}
+      role={f ? 'button' : undefined}
+      aria-label={f?.kind === 'page' ? `${zoomLabel}: ${alt(f.n + 1)}` : undefined}
+      onClick={() => {
+        if (f?.kind === 'page') onPageClick(f.n);
+        else if (f?.kind === 'cover') goTo(first);
+      }}
       style={{
         backfaceVisibility: 'hidden',
         WebkitBackfaceVisibility: 'hidden',

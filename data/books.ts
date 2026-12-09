@@ -75,6 +75,13 @@ export type Book = {
 };
 
 // Kategorie do filtrowania w katalogu — etykiety po polsku.
+// Duży druk: „Zajrzyj do środka” pokazuje od razu pojedyncze duże strony —
+// w rozkładówce strona jest o połowę węższa, a tu chodzi o wielkość cyfr i liter.
+const LARGE_PRINT_SLUGS = new Set(['cala-babcia', 'weihnachts-wortsuchratsel']);
+export function isLargePrint(book: Book): boolean {
+  return book.series === 'sudoku-duzy-druk' || LARGE_PRINT_SLUGS.has(book.slug);
+}
+
 export const CATEGORY_LABELS: Record<BookCategory, string> = {
   wykreslanki: 'Wykreślanki',
   sudoku: 'Sudoku',

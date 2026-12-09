@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { LANG_LABELS, books, getBookBySlug, type Book } from '@/data/books';
+import { LANG_LABELS, books, getBookBySlug, isLargePrint, type Book } from '@/data/books';
 import { CATALOG_STRINGS, canonicalBookHref, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
 import { seriesBooks } from '@/components/SeriesPage';
 import { SITE_URL } from '@/lib/site';
@@ -235,6 +235,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
                   <SamplePreview
                     pages={book.samplePages}
                     cover={book.coverImage}
+                    largePrint={isLargePrint(book)}
                     bookTitle={book.title}
                     amazonUrl=""
                     siteLang={siteLang}
@@ -255,6 +256,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
                   <SamplePreview
                     pages={book.samplePages}
                     cover={book.coverImage}
+                    largePrint={isLargePrint(book)}
                     bookTitle={book.title}
                     amazonUrl={book.amazonUrl}
                     siteLang={siteLang}
