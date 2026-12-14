@@ -15,11 +15,11 @@ type Door = { series: BookSeries[]; label: string; description: string; href: st
 const DOORS: Record<SiteLang, Door[]> = {
   pl: [
     {
-      series: ['znajdz-slowko'],
-      label: 'Znajdź słówko!',
-      description: 'Seria wykreślanek dla dzieci od 5 do 13 lat: dla najmłodszych nauka czytania, dla starszych trening koncentracji, dla wszystkich świetna rozrywka.',
-      href: '/pl/wykreslanki-dla-dzieci',
-      photo: '/mockups/pl-wykreslanki-dla-dzieci.webp',
+      series: ['wykreslanki-tematyczne'],
+      label: 'Wykreślanki tematyczne',
+      description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie, babcine klimaty',
+      href: '/pl/wykreslanki-tematyczne',
+      photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
     {
       // Obie serie sudoku za jednymi drzwiami; podział na serie dopiero na /pl/sudoku.
@@ -28,6 +28,13 @@ const DOORS: Record<SiteLang, Door[]> = {
       description: 'Od pierwszej rozgrzewki po bardzo trudne: duży druk, który nie męczy oczu, poręczne mini do torebki i Killer dla tych, którym klasyka już nie wystarcza.',
       href: '/pl/sudoku',
       photo: '/mockups/pl-sudoku.webp',
+    },
+    {
+      series: ['znajdz-slowko'],
+      label: 'Znajdź słówko!',
+      description: 'Seria wykreślanek dla dzieci od 5 do 13 lat: dla najmłodszych nauka czytania, dla starszych trening koncentracji, dla wszystkich świetna rozrywka.',
+      href: '/pl/wykreslanki-dla-dzieci',
+      photo: '/mockups/pl-wykreslanki-dla-dzieci.webp',
     },
     {
       // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
@@ -43,13 +50,6 @@ const DOORS: Record<SiteLang, Door[]> = {
       description: 'Hiszpański, angielski i niemiecki — słówka i zwroty w wykreślankach',
       href: '/pl/wykreslanki-jezykowe',
       photo: '/mockups/pl-wykreslanki-jezykowe.webp',
-    },
-    {
-      series: ['wykreslanki-tematyczne'],
-      label: 'Wykreślanki tematyczne',
-      description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie, babcine klimaty',
-      href: '/pl/wykreslanki-tematyczne',
-      photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
     {
       // Na razie jeden tom — drzwi prowadzą prosto do niego; strona serii przy tomie 2.
