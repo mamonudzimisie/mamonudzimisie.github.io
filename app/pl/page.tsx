@@ -4,12 +4,12 @@ import { getBookBySlug, getFeaturedBooks } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 
 // Kolejność w wachlarzu: pierwsza z przodu, druga po prawej, ostatnia po lewej.
-// Trzy tomy jednej serii (Sudoku dużym drukiem): trzy różne książki obok siebie
-// dawały misz-masz (Kate, 2026-11-21). Od lewej widać 100, 101, 102.
+// Te same trzy wykreślanki tematyczne i w tym samym układzie co na karcie serii
+// pod spodem (Kate, 2026-12-14; wcześniej trzy tomy Sudoku dużym drukiem).
 const HERO_SLUGS = [
-  'sudoku-duzym-drukiem-101',
-  'sudoku-duzym-drukiem-102',
-  'sudoku-duzym-drukiem-100',
+  'tak-bylo-w-prl-u',
+  'cala-babcia',
+  'wielki-polow',
 ];
 
 export const metadata: Metadata = {
