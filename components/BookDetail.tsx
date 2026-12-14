@@ -100,9 +100,11 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
     <section className="px-4 py-12 sm:px-6 sm:py-16">
       <JsonLd data={[jsonLd, breadcrumb]} />
       <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:gap-16">
-        {/* Okładka na jasnym tle w odcieniu jej własnego koloru (data/coverTints.ts). */}
+        {/* Okładka na jasnym tle w odcieniu jej własnego koloru (data/coverTints.ts),
+            a na nim półprzezroczysty gradient łuku z hero: brzoskwinia → żółty → szałwia
+            (Kate, 2026-12-14). */}
         <div
-          className="flex items-center justify-center self-start rounded-xl px-[12%] py-[10%]"
+          className="flex items-center justify-center self-start rounded-xl bg-[linear-gradient(160deg,rgba(248,211,192,0.75)_0%,rgba(243,221,176,0.35)_45%,rgba(207,227,207,0.75)_100%)] px-[12%] py-[10%]"
           style={{ backgroundColor: COVER_TINTS[book.coverImage] ?? '#F6F2EC' }}
         >
         <div
