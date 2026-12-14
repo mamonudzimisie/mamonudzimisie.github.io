@@ -31,7 +31,7 @@ export default function Header() {
         <div className="flex items-center gap-3 sm:gap-6">
           <Link
             href="/pl/books"
-            className="inline-flex whitespace-nowrap rounded-md border border-navy/80 px-4 py-2 text-sm font-semibold text-navy transition hover:bg-navy hover:text-white"
+            className="inline-flex whitespace-nowrap rounded-md border border-navy/80 px-4 py-2 text-sm font-semibold text-navy shadow-[5px_6px_0_0_#1F2A48] transition hover:-translate-y-0.5 hover:bg-navy hover:text-white hover:shadow-[6px_8px_0_0_#1F2A48] active:translate-y-0.5 active:shadow-[2px_3px_0_0_#1F2A48]"
           >
             Zobacz książki
           </Link>
