@@ -209,12 +209,13 @@ export default function HomePage({
             </div>
           </div>
 
-          {/* Ciepły łuk za wachlarzem — jak okno księgarni. Okładki stoją na nim
+          {/* Ciepły łuk za wachlarzem — jak okno księgarni; pastelowy gradient
+              brzoskwinia → żółty → szałwia (Kate, 2026-12-14). Okładki stoją na nim
               i lekko wystają poza krawędź, co daje głębię bez ciężkiego bloku. */}
           <div className="relative mx-auto w-full max-w-sm sm:max-w-md lg:mx-0 lg:max-w-[34rem] lg:justify-self-end">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-x-0 bottom-[54px] top-[-8%] rounded-t-full bg-[#F3DDB0]"
+              className="pointer-events-none absolute inset-x-0 bottom-[54px] top-[-8%] rounded-t-full bg-[linear-gradient(160deg,#F8D3C0_0%,#F3DDB0_45%,#CFE3CF_100%)]"
             />
             <div
               aria-hidden="true"
