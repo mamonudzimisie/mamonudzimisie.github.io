@@ -77,7 +77,7 @@ export type Book = {
 // Kategorie do filtrowania w katalogu — etykiety po polsku.
 // Duży druk: „Zajrzyj do środka” pokazuje od razu pojedyncze duże strony —
 // w rozkładówce strona jest o połowę węższa, a tu chodzi o wielkość cyfr i liter.
-const LARGE_PRINT_SLUGS = new Set(['cala-babcia', 'weihnachts-wortsuchratsel']);
+const LARGE_PRINT_SLUGS = new Set(['cala-babcia', 'tak-bylo-w-prl-u', 'weihnachts-wortsuchratsel']);
 export function isLargePrint(book: Book): boolean {
   return book.series === 'sudoku-duzy-druk' || LARGE_PRINT_SLUGS.has(book.slug);
 }
@@ -364,35 +364,37 @@ export const books: Book[] = [
     },
   },
   {
-    slug: 'zdobywca-szczytow',
-    publishedAt: '2026-07-24',
+    slug: 'tak-bylo-w-prl-u',
+    publishedAt: '2026-12-14',
     author: 'Katarzyna Zalewska',
-    title: 'Zdobywca Szczytów',
-    subtitle: '75 wykreślanek z nazwami szczytów odznak turystycznych Polski i okolic',
+    title: 'Tak było w PRL-u!',
+    subtitle: '60 wykreślanek dużym drukiem',
+    detailSubtitle: '60 wykreślanek z ciekawostkami. Przywołaj wspomnienia minionej epoki',
     ageRange: 'Dorośli',
     category: 'wykreslanki',
     series: 'wykreslanki-tematyczne',
-    audience: 'dorosli',
+    audience: 'duzy-druk',
     lang: 'pl',
+    isbn: '978-83-984524-6-5',
     description:
-      'Korona Gór Polski, Diadem Polskich Gór, Korona Beskidu Żywieckiego, Korona Gór Stołowych — w Polsce nie brakuje górskich wyzwań. A co, gdyby tym razem zdobywać szczyty z ołówkiem w dłoni? To 75 wykreślanek pełnych nazw szczytów związanych z polskimi odznakami turystycznymi, a w każdej czeka nowy zestaw nazw do odnalezienia. Dla tych, którzy kochają góry, zdobywają odznaki i planują kolejne wyprawy — i świetny prezent dla każdego miłośnika gór.',
+      'Maluch, trzepak i oranżada, kolejki, wczasy pod gruszą i niedzielny Teleranek. Pakiet wspomnień dla każdego, kto pamięta tamte czasy. 60 wykreślanek dużym drukiem o codzienności w PRL-u: meblościanka i kredens, słodycze z dzieciństwa, kolonie i podwórko, Frania i prodiż, bar mleczny, imieniny u cioci, na stacji CPN, pierwsze komputery i muzyka młodości. Każda plansza to jeden temat i 12 słów do znalezienia, słowa biegną tylko poziomo, pionowo i po skosie w dół. Między planszami czekają 32 ciekawostki „Czy wiesz, że…”. Prezent dla rodziców i dziadków na urodziny, imieniny, Dzień Babci i Dziadka albo pod choinkę.',
     features: [
-      '75 wykreślanek z nazwami szczytów górskich odznak',
-      'Ponad 1500 nazw do znalezienia',
-      'Rozwiązania na końcu książki',
-      'Dla miłośników gór i zdobywców odznak turystycznych',
+      '60 wykreślanek dużym drukiem, 720 słów do znalezienia',
+      '32 ciekawostki z rysunkami o życiu w PRL-u',
+      'Słowa tylko poziomo, pionowo i po skosie w dół, bez pisanych wspak',
+      'Lista słów z kratkami, rozwiązania i dyplom Przodownika Wykreślania',
     ],
-    coverImage: '/covers/zdobywca-szczytow.webp',
-    amazonUrl: 'https://amzn.eu/d/03CTNBDE',
+    coverImage: '/covers/tak-bylo-w-prl-u.webp',
+    amazonUrl: 'https://www.amazon.pl/dp/8398452463',
     featured: true,
-    formatInches: '8,5 × 11 cala',
-    pageCount: 100,
-    isbn: '978-83-981441-7-9',
-    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/zdobywca-szczytow/${n}.webp`),
+    formatInches: '5,71 × 8,07 cala',
+    pageCount: 108,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/tak-bylo-w-prl-u/${n}.webp`),
     seo: {
-      title: 'Zdobywca Szczytów – wykreślanki o polskich górach',
+      title: 'Tak było w PRL-u! – wykreślanki dużym drukiem dla seniorów',
       description:
-        '75 wykreślanek z nazwami szczytów z Korony Gór Polski, Diademu i innych odznak turystycznych. Ponad 1500 nazw. Prezent dla miłośnika gór.',
+        '60 wykreślanek dużym drukiem o codzienności w PRL-u, 720 słów, 32 ciekawostki i dyplom Przodownika Wykreślania. Prezent dla rodziców i dziadków.',
+      keywords: ['wykreślanki PRL', 'prezent dla seniora', 'wykreślanki duży druk', 'prezent dla dziadków', 'łamigłówki dla seniorów'],
     },
   },
   {
@@ -459,6 +461,38 @@ export const books: Book[] = [
       description:
         '50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, 600 słów, 41 ciekawostek i dyplom Najlepszej Babci na Świecie. Prezent na Dzień Babci.',
       keywords: ['prezent dla babci', 'wykreślanki dla seniorów', 'wykreślanki duży druk', 'prezent na Dzień Babci', 'łamigłówki dla babci'],
+    },
+  },
+  {
+    slug: 'zdobywca-szczytow',
+    publishedAt: '2026-07-24',
+    author: 'Katarzyna Zalewska',
+    title: 'Zdobywca Szczytów',
+    subtitle: '75 wykreślanek z nazwami szczytów odznak turystycznych Polski i okolic',
+    ageRange: 'Dorośli',
+    category: 'wykreslanki',
+    series: 'wykreslanki-tematyczne',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Korona Gór Polski, Diadem Polskich Gór, Korona Beskidu Żywieckiego, Korona Gór Stołowych — w Polsce nie brakuje górskich wyzwań. A co, gdyby tym razem zdobywać szczyty z ołówkiem w dłoni? To 75 wykreślanek pełnych nazw szczytów związanych z polskimi odznakami turystycznymi, a w każdej czeka nowy zestaw nazw do odnalezienia. Dla tych, którzy kochają góry, zdobywają odznaki i planują kolejne wyprawy — i świetny prezent dla każdego miłośnika gór.',
+    features: [
+      '75 wykreślanek z nazwami szczytów górskich odznak',
+      'Ponad 1500 nazw do znalezienia',
+      'Rozwiązania na końcu książki',
+      'Dla miłośników gór i zdobywców odznak turystycznych',
+    ],
+    coverImage: '/covers/zdobywca-szczytow.webp',
+    amazonUrl: 'https://amzn.eu/d/03CTNBDE',
+    featured: false,
+    formatInches: '8,5 × 11 cala',
+    pageCount: 100,
+    isbn: '978-83-981441-7-9',
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/zdobywca-szczytow/${n}.webp`),
+    seo: {
+      title: 'Zdobywca Szczytów – wykreślanki o polskich górach',
+      description:
+        '75 wykreślanek z nazwami szczytów z Korony Gór Polski, Diademu i innych odznak turystycznych. Ponad 1500 nazw. Prezent dla miłośnika gór.',
     },
   },
   {

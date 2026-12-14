@@ -305,22 +305,23 @@ export const landings: Landing[] = [
     slug: 'wykreslanki-tematyczne',
     seoTitle: 'Wykreślanki tematyczne dla dorosłych – prezent dla pasjonata',
     seoDescription:
-      'Wykreślanki dla dorosłych wokół jednej pasji: Zdobywca Szczytów dla miłośnika gór, Wielki połów dla wędkarza i Cała babcia dużym drukiem dla babci. Pomysł na prezent.',
+      'Wykreślanki dla dorosłych wokół jednej pasji: Tak było w PRL-u! i Cała babcia dużym drukiem, Wielki połów dla wędkarza, Zdobywca Szczytów dla miłośnika gór. Pomysł na prezent.',
     eyebrow: 'Wykreślanki tematyczne',
     h1: 'Wykreślanki tematyczne dla dorosłych',
     intro: [
       'W zwykłej wykreślance słowa są przypadkowe. W naszych tematycznych każda plansza kręci się wokół jednej pasji, więc szukając słów, wraca się myślami do ulubionych szlaków albo łowisk.',
-      'To dobry prezent dla kogoś, kogo trudno czymś zaskoczyć: dla miłośnika gór, który zbiera odznaki, dla wędkarza, który ma już cały sprzęt, albo dla babci, która zawsze ma czas dla wnuków. Rozwiązania są na końcu każdej książki.',
+      'To dobry prezent dla kogoś, kogo trudno czymś zaskoczyć: dla rodziców i dziadków, którzy pamiętają PRL, dla babci, która zawsze ma czas dla wnuków, dla wędkarza, który ma już cały sprzęt, albo dla miłośnika gór, który zbiera odznaki. Rozwiązania są na końcu każdej książki.',
     ],
     booksHeading: 'Nasze książki',
-    bookSlugs: ['zdobywca-szczytow', 'wielki-polow', 'cala-babcia'],
+    bookSlugs: ['tak-bylo-w-prl-u', 'wielki-polow', 'cala-babcia', 'zdobywca-szczytow'],
     sections: [
       {
         heading: 'Którą wybrać?',
         bullets: [
-          'Zdobywca Szczytów: 75 wykreślanek z nazwami szczytów polskich odznak turystycznych, od Korony Gór Polski po Koronę Gór Stołowych. Dla miłośników gór i zdobywców odznak.',
+          'Tak było w PRL-u!: 60 wykreślanek dużym drukiem o codzienności w PRL-u, od meblościanki i Frani po kolonie i muzykę młodości, 32 ciekawostki i dyplom Przodownika Wykreślania. Prezent dla rodziców i dziadków.',
           'Wielki połów: 50 wykreślanek o rybach, sprzęcie i łowiskach, ciekawostki „Czy wiesz, że…” między planszami i dyplom Mistrza Wielkiego Połowu na końcu. Prezent dla taty, dziadka i kolegi znad wody.',
           'Cała babcia: 50 wykreślanek dużym drukiem o kuchni, robótkach, ogródku i wnukach, 41 ciekawostek i dyplom Najlepszej Babci na Świecie. Prezent na Dzień Babci, imieniny albo pod choinkę.',
+          'Zdobywca Szczytów: 75 wykreślanek z nazwami szczytów polskich odznak turystycznych, od Korony Gór Polski po Koronę Gór Stołowych. Dla miłośników gór i zdobywców odznak.',
         ],
       },
     ],

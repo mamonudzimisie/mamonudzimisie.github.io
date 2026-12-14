@@ -42,6 +42,7 @@ COVERS = {
     'nonogramy-zakodowane-obrazki-1': ('Nonogramy/1-Latwe/pl', MINI),
     'wielki-polow': ('Wykreslanki_Tematyczne/Wedkarz', MINI),
     'cala-babcia': ('Wykreslanki_Tematyczne/Babcia', MINI),
+    'tak-bylo-w-prl-u': ('Wykreslanki_Tematyczne/Wykreslanki_PRL', MINI),
     'piec-liter': ('Pojedyncze/Piec_Liter', MINI),
     'sudoku-grossdruck-103': ('Sudoku/103-DuzyDruk-Prezent/de', 'twarda'),
     'large-print-sudoku-103': ('Sudoku/103-DuzyDruk-Prezent/en', 'twarda'),
