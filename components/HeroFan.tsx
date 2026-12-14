@@ -196,6 +196,14 @@ export default function HeroFan({
                 {cover}
               </button>
             )}
+            {/* Cienki kontur: jasne okładki (pastele wykreślanek) zlewały się
+                z kremowym łukiem za wachlarzem (Kate, 2026-12-14). */}
+            <span
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-0 rounded-[7px] ring-1 ring-inset ${
+                dark ? 'ring-white/20' : 'ring-ink/25'
+              }`}
+            />
           </div>
         );
       })}
