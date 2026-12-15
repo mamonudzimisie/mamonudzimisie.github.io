@@ -350,6 +350,7 @@ export const books: Book[] = [
       'Kolorowe wnętrze, odznaka Mistrza Sudoku i rozwiązania z numerem strony zadania',
     ],
     coverImage: '/covers/moje-pierwsze-sudoku.webp',
+    coverAspect: '850/1203', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398390174',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -385,6 +386,7 @@ export const books: Book[] = [
       'Lista słów z kratkami, rozwiązania i dyplom Przodownika Wykreślania',
     ],
     coverImage: '/covers/tak-bylo-w-prl-u.webp',
+    coverAspect: '850/1203', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398452463',
     featured: true,
     formatInches: '5,71 × 8,07 cala',
@@ -417,6 +419,7 @@ export const books: Book[] = [
       'Rozwiązania i dyplom Mistrza Wielkiego Połowu',
     ],
     coverImage: '/covers/wielki-polow.webp',
+    coverAspect: '850/1202', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398452412',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -451,6 +454,7 @@ export const books: Book[] = [
       'Strona z dedykacją, rozwiązania i dyplom Najlepszej Babci na Świecie',
     ],
     coverImage: '/covers/cala-babcia.webp',
+    coverAspect: '850/1203', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398452455',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -716,6 +720,7 @@ export const books: Book[] = [
       'Komplet rozwiązań na końcu książki',
     ],
     coverImage: '/covers/sudoku-mini-600.webp',
+    coverAspect: '850/1202', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398390182',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -752,6 +757,7 @@ export const books: Book[] = [
       'Rozwiązania na końcu, każde podpisane nazwą obrazka',
     ],
     coverImage: '/covers/nonogramy-zakodowane-obrazki-1.webp',
+    coverAspect: '850/1202', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398390190',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -1208,6 +1214,7 @@ export const books: Book[] = [
       'Rozwiązania wszystkich plansz na końcu książki',
     ],
     coverImage: '/covers/hiszpanski-w-wykreslankach-a1-a2.webp',
+    coverAspect: '850/1203', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398452420',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
@@ -1536,6 +1543,7 @@ export const books: Book[] = [
       'Alfabet do skreślania liter, zasady i przykład na początek, rozwiązania na końcu',
     ],
     coverImage: '/covers/piec-liter.webp',
+    coverAspect: '850/1202', // 145×205 mm: ramka 3:4 ucinała górę i dół
     amazonUrl: 'https://www.amazon.pl/dp/8398452439',
     featured: false,
     formatInches: '5,71 × 8,07 cala',
