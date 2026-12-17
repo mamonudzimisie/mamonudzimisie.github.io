@@ -4,6 +4,7 @@ export const COVER_TINTS: Record<string, string> = {
   '/covers/cala-babcia.webp': '#F4EAE4',
   '/covers/dziennik-na-5-lat.webp': '#EAE7F0',
   '/covers/hiszpanski-w-wykreslankach-a1-a2.webp': '#F5EFE2',
+  '/covers/hiszpanski-w-wykreslankach-tom-2-a2-b1.webp': '#E4EEF4',
   '/covers/kakuro-puzzle-book-for-beginners.webp': '#F2EEE6',
   '/covers/kaligrafia.webp': '#F1E9E7',
   '/covers/killer-sudoku-400-en.webp': '#E8EAF0',

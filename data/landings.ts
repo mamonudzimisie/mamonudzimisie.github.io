@@ -437,7 +437,7 @@ export const landings: Landing[] = [
     slug: 'wykreslanki-jezykowe',
     seoTitle: 'Wykreślanki językowe – angielski, niemiecki, hiszpański',
     seoDescription:
-      'Wykreślanki do nauki języków: hiszpańskie słówka A1–A2 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemieckie słownictwo biznesowe C1–C2.',
+      'Wykreślanki do nauki języków: hiszpańskie słówka A1–B1 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemieckie słownictwo biznesowe C1–C2.',
     eyebrow: 'Nauka języków obcych',
     h1: 'Wykreślanki językowe: angielski, niemiecki i hiszpański',
     intro: [
@@ -445,12 +445,13 @@ export const landings: Landing[] = [
       'Hiszpański w wykreślankach to same wykreślanki ze słówkami i polskim tłumaczeniem pod planszą — na start. W książkach z serii Znajdź, zakreśl, zapamiętaj każda rozkładówka to plansza po lewej i zadania po prawej: uzupełniasz lukę w zdaniu, a potem szukasz brakującego słowa w planszy. Jeśli je znajdziesz, odpowiedź jest dobra.',
     ],
     booksHeading: 'Nasze książki',
-    bookSlugs: ['hiszpanski-w-wykreslankach-a1-a2', 'znajdz-zakresl-zapamietaj-angielski-czasowniki', 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy'],
+    bookSlugs: ['hiszpanski-w-wykreslankach-a1-a2', 'hiszpanski-w-wykreslankach-tom-2-a2-b1', 'znajdz-zakresl-zapamietaj-angielski-czasowniki', 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy'],
     sections: [
       {
         heading: 'Którą wybrać?',
         bullets: [
           'Hiszpański w wykreślankach: dla początkujących (A1–A2) i dla tych, którzy chcą odświeżyć hiszpański sprzed lat. 70 wykreślanek, 1120 słów z polskim tłumaczeniem pod planszą, rzeczowniki z rodzajnikiem, hiszpański z Hiszpanii. Poręczny format na wakacje.',
+          'Hiszpański w wykreślankach. Tom 2: dla średnio zaawansowanych (A2–B1). 88 wykreślanek i 1408 nowych słów, ani jednego z tomu 1: praca, mieszkanie, zdrowie, media, podróże, sztuka i przyroda.',
           'Angielski – czasowniki nieregularne: dla młodzieży i dorosłych. 184 czasowniki (120 podstawowych i 64 zaawansowane) w 40 wykreślankach, 5 poziomów od wyszukiwania form do zdań z lukami w Past Simple i Present Perfect.',
           'Niemiecki – słownictwo biznesowe: dla osób na poziomie C1–C2. 32 wykreślanki i 576 zdań z lukami w pięciu częściach: słownictwo specjalistyczne, Funktionsverbgefüge, korespondencja, umowy i negocjacje, idiomy i fałszywi przyjaciele.',
         ],

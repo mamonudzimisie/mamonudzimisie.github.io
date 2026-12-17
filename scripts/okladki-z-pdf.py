@@ -39,6 +39,7 @@ COVERS = {
     'sudoku-300-zagadek-200': ('Sudoku/200-Klasyczny-LatwyTrudny/pl', LETTER),
     'sudoku-300-puzzles-200': ('Sudoku/200-Klasyczny-LatwyTrudny/en', LETTER),
     'hiszpanski-w-wykreslankach-a1-a2': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki', MINI),
+    'hiszpanski-w-wykreslankach-tom-2-a2-b1': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki_A2_B1', MINI),
     'nonogramy-zakodowane-obrazki-1': ('Nonogramy/1-Latwe/pl', MINI),
     'wielki-polow': ('Wykreslanki_Tematyczne/Wedkarz', MINI),
     'cala-babcia': ('Wykreslanki_Tematyczne/Babcia', MINI),
