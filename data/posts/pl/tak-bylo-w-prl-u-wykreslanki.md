@@ -38,8 +38,6 @@ Między planszami czekają **32 ciekawostki** z rysunkami. Kilka na zachętę:
 
 Dla każdego, kto pamięta tamte czasy, i dla każdego, kto słyszał o nich od rodziców i dziadków. To dobry prezent na urodziny, imieniny, Dzień Babci i Dziadka albo pod choinkę. Najlepiej działa w duecie: jedna osoba szuka słów, druga opowiada, jak to było z tą kolejką po pomarańcze.
 
-![Ilustracja: osiedlowe podwórko z blokiem, trzepakiem z dywanem, żółtym Maluchem z bagażem na dachu, kioskiem i kotem na ławce](/blog/prl-podworko.webp)
-
 ## Gdzie kupić?
 
 {{ksiazki tak-bylo-w-prl-u}}
