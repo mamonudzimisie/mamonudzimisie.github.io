@@ -18,7 +18,7 @@ Każda plansza to jeden temat i 12 słów do znalezienia: „W kuchni u mamy”,
 
 Litery są duże i wyraźne, a słowa biegną tylko poziomo, pionowo i po skosie w dół. Żadnych słów pisanych wspak, żadnego wytężania wzroku. Pod każdą planszą jest lista słów z kratkami do odhaczania, a na końcu rozwiązania i dyplom Przodownika Wykreślania.
 
-![Otwarta książka: po lewej ciekawostka o gumie Donald, po prawej wykreślanka „Słodycze z dzieciństwa”](/blog/prl-otwarta.webp)
+![Otwarta książka: po lewej ciekawostka o gumie Donald, po prawej wykreślanka „Słodycze z dzieciństwa”](/blog/prl-otwarta-biale.webp)
 
 ## Czy wiesz, że…
 
