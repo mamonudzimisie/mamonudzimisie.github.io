@@ -4,6 +4,7 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import { getBookBySlug } from '@/data/books';
 import { CATALOG_STRINGS } from '@/lib/catalog-i18n';
+import { thumbCover } from '@/data/coverCards';
 import { buildPuzzle, type Puzzle } from './wordsearch';
 
 export type PostLang = 'pl' | 'de' | 'en';
@@ -56,7 +57,7 @@ function renderBookCards(slugs: string[], lang: PostLang): string {
       (book) => `
   <div class="flex gap-4 rounded-2xl bg-white/70 p-4 shadow-sm ring-1 ring-ink/10">
     <a href="/${lang}/books/${book.slug}" class="shrink-0">
-      <img src="${book.coverImage}" alt="${escapeHtml(`${book.title} — ${book.subtitle}`)}" loading="lazy" class="!m-0 w-24 rounded-md shadow-cover" />
+      <img src="${thumbCover(book.coverImage)}" alt="${escapeHtml(`${book.title} — ${book.subtitle}`)}" loading="lazy" class="!m-0 w-24 rounded-md shadow-cover" />
     </a>
     <div class="flex flex-col">
       <p class="!m-0 font-display font-700 leading-tight text-navy">${escapeHtml(book.title)}</p>

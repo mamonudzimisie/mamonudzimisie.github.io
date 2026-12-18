@@ -7,6 +7,7 @@ import { SITE_URL } from '@/lib/site';
 import SamplePreview, { IconEye } from '@/components/SamplePreview';
 import BookCard from '@/components/BookCard';
 import { COVER_TINTS } from '@/data/coverTints';
+import { thumbCover } from '@/data/coverCards';
 import { seriesText } from '@/data/series';
 import JsonLd from '@/components/JsonLd';
 import { breadcrumbJsonLd, organizationRef } from '@/lib/jsonld';
@@ -326,7 +327,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
                 >
                   <div className="relative aspect-[3/4] w-16 shrink-0 overflow-hidden rounded border-2 border-white shadow-cover">
                     <Image
-                      src={other.coverImage}
+                      src={thumbCover(other.coverImage)}
                       alt={t.card.coverAlt(other.title)}
                       fill
                       unoptimized

@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useRef, useState } from 'react';
+import { cardCover } from '@/data/coverCards';
 
 export type HeroFanBook = {
   slug: string;
@@ -137,7 +138,8 @@ export default function HeroFan({
         const label = `${book.title} — ${book.subtitle}`;
         const cover = (
           <Image
-            src={book.coverImage}
+            // Przednia okładka w pełnej rozdzielczości, tylne (częściowo zakryte) w wersji na kartę.
+            src={isFront ? book.coverImage : cardCover(book.coverImage).src}
             // Opis także dla okładek z tyłu — czytniki ekranu i tak je pomijają
             // (aria-hidden na kontenerze), a puste alt zgłaszają audyty SEO.
             alt={t.cover(label)}

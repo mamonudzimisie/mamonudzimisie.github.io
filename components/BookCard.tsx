@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LANG_LABELS, type Book } from '@/data/books';
+import { cardCover } from '@/data/coverCards';
 import { bookHref, CATALOG_STRINGS, type SiteLang } from '@/lib/catalog-i18n';
 
 export default function BookCard({
@@ -39,7 +40,9 @@ export default function BookCard({
         <span className="relative block max-w-full transition duration-300 ease-out group-hover:-translate-y-1.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={book.coverImage}
+            {...cardCover(book.coverImage)}
+            // Karta ma najwyżej ~210 px szerokości (max-h 17rem), na telefonie ~155 px.
+            sizes="(min-width: 1024px) 210px, (min-width: 640px) 185px, 155px"
             alt={t.card.coverAlt(title)}
             loading="lazy"
             className="block h-auto max-h-[12.5rem] w-auto max-w-full sm:max-h-[15rem] lg:max-h-[17rem] rounded-[1px_4px_4px_1px] shadow-[0_1px_2px_rgba(31,42,72,0.12),0_14px_26px_-10px_rgba(31,42,72,0.32)] transition-shadow duration-300 group-hover:shadow-[0_1px_2px_rgba(31,42,72,0.12),0_22px_34px_-12px_rgba(31,42,72,0.38)]"

@@ -70,6 +70,9 @@ Wszystkie okładki trzymane są w folderze **`public/covers/`**.
    wejdź do folderu na GitHubie → „Add file” → „Upload files”).
 4. Upewnij się, że w `data/books.ts` pole `coverImage` wskazuje dokładnie na
    ten plik, np. `"/covers/wykreslanki-zwierzeta.jpg"`.
+5. Zrób mniejsze wersje okładki (karta w katalogu pobiera wersję 480 px, małe
+   okładki miniaturę 320 px, zamiast pełnej):
+   `python3 scripts/cover-cards.py && python3 scripts/cover-thumbs.py && python3 scripts/cover-tints.py`
 
 Obecnie w projekcie są dwa pliki tymczasowe (placeholdery):
 `public/covers/znajdz-slowko-poziom-latwy.jpg` oraz

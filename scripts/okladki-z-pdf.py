@@ -7,7 +7,7 @@ Twarda (tom 103): przód = tektura przodu bez zawinięcia i bez zawiasu
 
     python3 scripts/okladki-z-pdf.py [slug ...]      # bez argumentów: wszystkie
 
-Potem: scripts/cover-thumbs.py, scripts/cover-tints.py, scripts/make_og.py.
+Potem: scripts/cover-cards.py, scripts/cover-thumbs.py, scripts/cover-tints.py, scripts/make_og.py.
 Wymaga pdftoppm.
 """
 import subprocess
