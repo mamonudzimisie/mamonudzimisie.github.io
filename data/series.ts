@@ -71,9 +71,9 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
   {
     id: 'lamiglowki-slowne',
     text: {
-      pl: { name: 'Łamigłówki słowne', description: 'Zagadki ze słowami dla dorosłych — na początek Pięć liter: zgadnij pięcioliterowe słowo z cudzych prób.' },
-      de: { name: 'Łamigłówki słowne', description: 'Polnische Worträtsel für Erwachsene — zum Start „Pięć liter“: ein Wort aus fünf Buchstaben erraten.' },
-      en: { name: 'Łamigłówki słowne', description: 'Polish word puzzles for adults — starting with Pięć liter: guess the five-letter word from someone else’s tries.' },
+      pl: { name: 'Łamigłówki', description: 'Łamigłówki dla dorosłych: zgadnij pięcioliterowe słowo z cudzych prób albo poprowadź tor kolejowy przez prawdziwe trasy po Polsce.' },
+      de: { name: 'Łamigłówki', description: 'Polnische Rätselbücher für Erwachsene: ein Wort aus fünf Buchstaben erraten oder Bahngleise über echte Strecken durch Polen legen.' },
+      en: { name: 'Łamigłówki', description: 'Polish puzzle books for adults: guess the five-letter word from someone else’s tries, or lay railway tracks along real routes across Poland.' },
     },
   },
   {

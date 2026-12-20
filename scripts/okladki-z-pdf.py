@@ -25,6 +25,7 @@ WIDTH = 850
 BLEED = 0.125
 LETTER = (8.5, 11.0)
 MINI = (145 / 25.4, 205 / 25.4)
+SIX_NINE = (6.0, 9.0)
 
 # slug → (folder książki, format przycięcia w calach albo 'twarda')
 COVERS = {
@@ -45,6 +46,7 @@ COVERS = {
     'cala-babcia': ('Wykreslanki_Tematyczne/Babcia', MINI),
     'tak-bylo-w-prl-u': ('Wykreslanki_Tematyczne/Wykreslanki_PRL', MINI),
     'piec-liter': ('Pojedyncze/Piec_Liter', MINI),
+    'tory-kolejowe': ('Pojedyncze/Tory/pl', SIX_NINE),
     'sudoku-grossdruck-103': ('Sudoku/103-DuzyDruk-Prezent/de', 'twarda'),
     'large-print-sudoku-103': ('Sudoku/103-DuzyDruk-Prezent/en', 'twarda'),
     # Planery bez okladka.yaml: panel przodu (format + 0,197" × 0,236"),

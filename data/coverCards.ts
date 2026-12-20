@@ -32,6 +32,7 @@ export const COVER_SIZES: Record<string, { w: number; h: number }> = {
   '/covers/sudoku-grossdruck-103.webp': { w: 850, h: 1133 },
   '/covers/sudoku-mini-600.webp': { w: 850, h: 1202 },
   '/covers/tak-bylo-w-prl-u.webp': { w: 850, h: 1203 },
+  '/covers/tory-kolejowe.webp': { w: 850, h: 1276 },
   '/covers/weihnachts-wortsuchratsel.webp': { w: 850, h: 1100 },
   '/covers/wielki-polow.webp': { w: 850, h: 1202 },
   '/covers/zdobywca-szczytow.webp': { w: 808, h: 973 },

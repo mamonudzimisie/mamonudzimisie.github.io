@@ -1595,6 +1595,42 @@ export const books: Book[] = [
       keywords: ['łamigłówki słowne', 'zgadywanka słowna', 'pięć liter', 'gry słowne dla dorosłych', 'zagadki językowe'],
     },
   },
+  {
+    slug: 'tory-kolejowe',
+    publishedAt: '2026-12-20',
+    author: 'Kasia Zalewska',
+    title: 'Tory kolejowe. Zagadki logiczne',
+    cardTitle: 'Tory kolejowe',
+    subtitle: '168 tras po Polsce',
+    detailSubtitle: 'Łamigłówki dla dorosłych · 168 tras po Polsce, od łatwych do trudnych',
+    ageRange: 'Dorośli i młodzież',
+    category: 'inne',
+    series: 'lamiglowki-slowne',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Dokąd dziś pojedziesz? Z Gdyni na Hel, ze Szczecina do Świnoujścia, z Wrocławia do Zielonej Góry, z Poznania do Kołobrzegu, z Krakowa do Zakopanego. Na każdej planszy trzeba poprowadzić jeden ciągły tor kolejowy od stacji A do stacji B. Liczby przy brzegach mówią, przez ile pól każdego wiersza i każdej kolumny przechodzi tor, a kilka kawałków szyn leży już na swoim miejscu. Reszta to czysta logika. Jedziesz pięcioma prawdziwymi trasami pociągu regionalnego, stacja po stacji, według rozkładu jazdy: każda plansza to odcinek od jednej stacji do następnej. Zaczynasz od krótkich odcinków nad morzem, a kończysz na planszach 10 × 10 w drodze pod Tatry.',
+    features: [
+      '168 tras na 5 prawdziwych liniach kolejowych, plansze od 6 × 6 do 10 × 10',
+      'Przykład rozwiązany krok po kroku i 7 sprytnych sztuczek z rysunkami',
+      'Każda podróż zaczyna się listą stacji do odhaczania',
+      'Dwie trasy na stronę, nad każdą pasek z postępem podróży',
+      'Rozwiązania wszystkich tras na końcu książki',
+    ],
+    coverImage: '/covers/tory-kolejowe.webp',
+    coverAspect: '850/1276', // 6 × 9 cala: ramka 3:4 ucinała górę i dół
+    amazonUrl: 'https://www.amazon.pl/dp/B0HWZZJGN4',
+    featured: false,
+    formatInches: '6 × 9 cala',
+    pageCount: 128,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/tory-kolejowe/${n}.webp`),
+    seo: {
+      title: 'Tory kolejowe – zagadki logiczne: 168 tras po Polsce',
+      description:
+        'Łamigłówki logiczne dla dorosłych: poprowadź tor kolejowy od stacji do stacji na 168 planszach od 6 × 6 do 10 × 10, według prawdziwych tras pociągów po Polsce. Instrukcja krok po kroku i rozwiązania.',
+      keywords: ['tory kolejowe łamigłówki', 'zagadki logiczne dla dorosłych', 'łamigłówki kolejowe', 'prezent dla miłośnika kolei', 'zagadki jak sudoku'],
+    },
+  },
 ];
 
 export function getBookBySlug(slug: string): Book | undefined {

@@ -60,11 +60,10 @@ const DOORS: Record<SiteLang, Door[]> = {
       photo: '/mockups/pl-nonogramy.webp',
     },
     {
-      // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
       series: ['lamiglowki-slowne'],
-      label: 'Łamigłówki słowne',
-      description: 'Pięć liter — 204 zagadki: zgadnij słowo z cudzych prób',
-      href: '/pl/books/piec-liter',
+      label: 'Łamigłówki',
+      description: 'Pięć liter i Tory kolejowe — zagadki ze słowami i trasy po Polsce',
+      href: '/pl/seria/lamiglowki-slowne',
       photo: '/mockups/pl-lamiglowki-slowne.webp',
     },
     {
