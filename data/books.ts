@@ -1466,7 +1466,7 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'pl',
     description:
-      'Każda para ma swoje „kiedyś”: kiedyś pojedziemy do Wenecji, kiedyś przespimy noc pod gwiazdami, kiedyś nauczymy się tańczyć. Ten dziennik zamienia „kiedyś” w plan. Zapisujecie sto wspólnych marzeń, a potem spełniacie je jedno po drugim. Każde marzenie ma własną stronę: najpierw plan (dlaczego, czego potrzebujecie, do kiedy), potem hasło „Do dzieła!”, a po wszystkim data, miejsce, najlepszy moment i ramka na wspólne zdjęcie albo bilet. Prezent na ślub, rocznicę, Walentynki albo święta.',
+      'Każda para ma swoje „kiedyś”. Kiedyś zobaczymy Wenecję. Kiedyś prześpimy noc pod gwiazdami. Kiedyś nauczymy się tańczyć. W tym dzienniku „kiedyś” dostaje datę. Wpisujecie sto wspólnych marzeń, dużych i całkiem małych, a potem spełniacie je w dowolnej kolejności. Każde ma własną stronę: na górze plan (dlaczego tego chcecie? co jest potrzebne, aby to spełnić? do kiedy dajecie sobie na to czas?), dalej hasło „Do dzieła!”, a pod nim miejsce na wspomnienie: datę, najlepszy moment i zdjęcie albo bilet. Brakuje wam pomysłów? W środku czeka ich sto: obejrzeć wschód słońca w górach, wrócić tam, gdzie się poznaliście, zrobić remont i się nie pokłócić. Z każdą zapisaną stroną lista planów zamienia się w historię o was dwojgu. Na ślub, rocznicę, Walentynki albo bez okazji.',
     features: [
       '100 stron na wspólne marzenia, każde z planem i wspomnieniem',
       'Wspólna lista 1–100 do odhaczania',
