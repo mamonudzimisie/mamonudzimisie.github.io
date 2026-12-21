@@ -17,7 +17,7 @@ const DOORS: Record<SiteLang, Door[]> = {
     {
       series: ['wykreslanki-tematyczne'],
       label: 'Wykreślanki tematyczne',
-      description: 'Wykreślanki dla hobbystów i idealne na prezent. Każda książka kręci się wokół jednej pasji, więc szukając słów, wraca się myślami do tego, co się kocha.',
+      description: 'Wykreślanki dla hobbystów i idealne na prezent. Każda książka kręci się wokół jednej pasji. Sprawdź, co już mamy!',
       href: '/pl/wykreslanki-tematyczne',
       photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
