@@ -225,3 +225,56 @@ html[data-nf='en'] .nf-en {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Wpis na blogu: większy pierwszy akapit i karty numerowanych punktów. */
+.post-body > div:first-child > p:first-child {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: #1e1c19;
+}
+
+.post-body .post-card {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #f6f2ec;
+}
+
+.post-body .post-card h3 {
+  margin-top: 0.4rem !important;
+}
+
+.post-card-number {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  background: #b9532f;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (max-width: 480px) {
+  .post-body .post-card {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: 0.875rem;
+    padding: 1.125rem;
+  }
+
+  .post-card-number {
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1.15rem;
+  }
+
+  .post-body .post-card h3 {
+    margin-top: 0.1rem !important;
+  }
+}
