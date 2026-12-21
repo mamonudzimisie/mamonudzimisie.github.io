@@ -17,7 +17,7 @@ const DOORS: Record<SiteLang, Door[]> = {
     {
       series: ['wykreslanki-tematyczne'],
       label: 'Wykreślanki tematyczne',
-      description: 'Wykreślanki dla dorosłych wokół jednej pasji — góry, wędkowanie, babcine klimaty',
+      description: 'Wykreślanki dla hobbystów i idealne na prezent. Każda książka kręci się wokół jednej pasji, więc szukając słów, wraca się myślami do tego, co się kocha.',
       href: '/pl/wykreslanki-tematyczne',
       photo: '/mockups/pl-wykreslanki-tematyczne.webp',
     },
