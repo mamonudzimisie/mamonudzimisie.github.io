@@ -1526,6 +1526,46 @@ export const books: Book[] = [
     },
   },
   {
+    // Czeka na publikację w KDP. Gdy będzie link (amazon.pl): wpisać amazonUrl,
+    // usunąć comingSoon, poprawić publishedAt, dopisać do /pl/planery (data/landings.ts)
+    // i uruchomić scripts/make_series_photos.py.
+    slug: 'planer-budzetu-domowego',
+    publishedAt: '2026-12-22',
+    author: 'Antonina Pietrzyk',
+    title: 'Planer budżetu domowego',
+    subtitle: 'Plan, wydatki, oszczędności',
+    detailSubtitle: '12 miesięcy: plan, wydatki, oszczędności',
+    ageRange: 'Dorośli',
+    category: 'planery',
+    series: 'planery',
+    audience: 'dorosli',
+    lang: 'pl',
+    description:
+      'Pieniądze lubią znikać po cichu. Tu zapiszesz, dokąd idą, i zdecydujesz, na co mają zostać. Nie trzeba arkuszy ani aplikacji, wystarczy długopis i kilka minut dziennie. Każdy miesiąc ma osiem stron: plan z dochodami i opłatami stałymi, budżet z podziałem na kategorie, dziennik wydatków na każdy tydzień i podsumowanie. Do tego strony na cały rok: cele finansowe, poduszka finansowa, skarbonki na wakacje, auto czy prezenty, subskrypcje, umowy i spłata długów. Planer nie ma wpisanych dat, więc zaczynasz, kiedy chcesz: w styczniu, po wypłacie albo dziś wieczorem. A jeśli nie wiesz, jak zacząć, na początku czeka przykład wypełnionego miesiąca.',
+    features: [
+      '12 miesięcy po 8 stron: plan, budżet, dziennik wydatków i podsumowanie',
+      'Poduszka finansowa i dziewięć skarbonek celowych',
+      'Opłaty stałe i roczne, subskrypcje, umowy i spłata długów',
+      'Budżet świąteczny, dwa budżety urlopu i dwie wyprawki szkolne',
+      'Bez dat, przykład wypełnionego miesiąca, twarda oprawa',
+    ],
+    coverImage: '/covers/planer-budzetu-domowego.webp',
+    coverAspect: '850/1279',
+    amazonUrl: '',
+    featured: false,
+    comingSoon: true,
+    formatInches: '7 × 10 cali',
+    hardcover: true,
+    pageCount: 138,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/planer-budzetu-domowego/${n}.webp`),
+    seo: {
+      title: 'Planer budżetu domowego na 12 miesięcy, bez dat',
+      description:
+        'Planer budżetu domowego w twardej oprawie: plan miesiąca, dziennik wydatków na każdy tydzień, poduszka finansowa, skarbonki i spłata długów. 12 miesięcy, bez dat.',
+      keywords: ['planer budżetu domowego', 'budżet domowy', 'planer finansowy', 'zeszyt wydatków', 'kontrola wydatków'],
+    },
+  },
+  {
     slug: 'kaligrafia',
     publishedAt: '2026-12-04',
     author: 'Antonina Pietrzyk',

@@ -31,16 +31,19 @@ SECTIONS = {
         'headline': ['Łamigłówki,', 'które naprawdę', 'wciągają'],
         'accent': '— bez ekranu',
         'amazon': 'Dostępne na Amazon',
+        'soon': 'Wkrótce na Amazon',
     },
     'de': {
         'headline': ['Rätselbücher,', 'die wirklich', 'fesseln'],
         'accent': '— ohne Bildschirm',
         'amazon': 'Erhältlich bei Amazon',
+        'soon': 'Bald bei Amazon',
     },
     'en': {
         'headline': ['Puzzle books', 'that really', 'draw you in'],
         'accent': '— screen-free',
         'amazon': 'Available on Amazon',
+        'soon': 'Coming soon to Amazon',
     },
 }
 
@@ -67,6 +70,7 @@ def load_books():
     for block in re.split(r'\n  \{\n', src)[1:]:
         fields = dict(re.findall(r"^    (\w+): '((?:[^'\\]|\\.)*)'", block, re.M))
         fields['featured'] = 'featured: true' in block
+        fields['comingSoon'] = 'comingSoon: true' in block
         books.append(fields)
     return books
 
@@ -259,7 +263,7 @@ def book_image(book):
         top = y + 4
         d.rounded_rectangle([x, top, x + w + 40, top + 50], radius=25, fill=ORANGE_LIGHT)
         d.text((x + 20, top + 25), label, font=f, fill=ORANGE, anchor='lm')
-    footer(img, x, H - 64, cfg['amazon'])
+    footer(img, x, H - 64, cfg['soon' if book['comingSoon'] else 'amazon'])
     return img
 
 

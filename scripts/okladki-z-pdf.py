@@ -56,6 +56,8 @@ COVERS = {
     # Na marginesie: rama przodu stoi 3 mm od zawiasu, a 11 mm od reszty krawędzi;
     # wycięcie sięga 8 mm w zawias, żeby rama była na środku (4. liczba, cale).
     'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236, 8 / 25.4)),
+    # 7 × 10", grzbiet 0,5"
+    'planer-budzetu-domowego': ('Planery/Kluska_Budzet_Domowy', ('twarda', 7.197, 10.236)),
     'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
     'meine-ersten-wortsuchratsel-stufe-1': ('Meine_Ersten_Wortsuchraetsel/Stufe1', LETTER),
     'meine-ersten-wortsuchratsel-stufe-2': ('Meine_Ersten_Wortsuchraetsel/Stufe2', LETTER),
@@ -72,6 +74,7 @@ SHIFT = {
     'large-print-sudoku-103': 0.27,
     'nasze-100-marzen': 0.1,
     'dziennik-na-5-lat': 0.1,
+    'planer-budzetu-domowego': 0.12,
 }
 
 
