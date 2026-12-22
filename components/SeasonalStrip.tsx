@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { SiteLang } from '@/lib/catalog-i18n';
 
-// Sezonowy pasek na stronie głównej (np. prezenty na Mikołajki i święta).
+// Sezonowy pasek na stronie głównej (np. prezenty na święta albo Dzień Babci).
 // Znika sam po dacie `until`: przy budowaniu strony nie trafia do HTML-a,
 // a jeśli strona nie była przebudowana, ukrywa go przeglądarka. Nowy sezon =
 // nowy wpis w SEASONAL.
@@ -12,13 +12,13 @@ type Seasonal = { text: string; link: string; href: string; until: string };
 
 const SEASONAL: Partial<Record<SiteLang, Seasonal>> = {
   pl: {
-    text: 'Szukasz prezentu na Mikołajki albo pod choinkę?',
-    link: 'Poradnik: co dla kogo',
-    href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta',
-    until: '2026-12-24',
+    text: '21 stycznia jest Dzień Babci. Szukasz prezentu?',
+    link: 'Zobacz „Całą babcię”',
+    href: '/pl/blog/cala-babcia-prezent-na-dzien-babci',
+    until: '2027-01-21',
   },
   de: {
-    text: 'Noch ein Geschenk für Nikolaus oder Weihnachten gesucht?',
+    text: 'Noch ein Geschenk für Weihnachten gesucht?',
     link: 'Rätselbücher im Großdruck ansehen',
     href: '/de/raetsel-grossdruck',
     until: '2026-12-24',

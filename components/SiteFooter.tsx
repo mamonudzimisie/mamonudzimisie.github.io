@@ -37,7 +37,7 @@ const TEXT: Record<
     ],
   },
   en: {
-    tagline: 'Puzzle books for kids and adults — focus training, a calm break and plenty of fun.',
+    tagline: 'Puzzle books for adults and seniors — focus training, a calm break and plenty of fun.',
     navTitle: 'Explore',
     langTitle: 'Language',
     rights: 'All rights reserved.',

@@ -34,7 +34,7 @@ export const downloadSets: DownloadSet[] = [
     slug: 'sudoku-jigsaw-do-druku',
     title: 'Sudoku Jigsaw do druku',
     description:
-      'Nieregularne obszary zamiast kwadratów 3×3. Książka wkrótce.',
+      'Nieregularne obszary zamiast kwadratów 3×3.',
     group: 'sudoku',
     post: { href: '/pl/blog/sudoku-jigsaw-zasady', label: 'Zasady i sposoby na start' },
     variants: [

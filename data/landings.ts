@@ -672,7 +672,7 @@ export const landings: Landing[] = [
     faq: [
       {
         q: 'Czy dzienniki mają daty?',
-        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz sama, więc zaczynasz kiedy chcesz. Nasze 100 marzeń i Na marginesie nie mają żadnych dat: dziennik czytelniczy wypełnisz w pół roku albo w trzy lata.',
+        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz samodzielnie, więc zaczynasz kiedy chcesz. Nasze 100 marzeń i Na marginesie nie mają żadnych dat: dziennik czytelniczy wypełnisz w pół roku albo w trzy lata.',
       },
       {
         q: 'Gdzie kupić te książki?',

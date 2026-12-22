@@ -5,24 +5,24 @@ import FooterEn from '@/components/FooterEn';
 
 export const metadata: Metadata = {
   title: {
-    default: 'ZALKA BOOKS — puzzle books for kids and adults',
+    default: 'ZALKA BOOKS — puzzle books for adults and seniors',
     template: '%s | ZALKA BOOKS',
-    absolute: 'ZALKA BOOKS — puzzle books for kids and adults',
+    absolute: 'ZALKA BOOKS — puzzle books for adults and seniors',
   },
   description:
-    'Puzzles for kids and adults, word searches for learning languages, planners and journals to fill in. Pencil in hand, screen-free — on Amazon.',
+    'Large print sudoku, Killer Sudoku, Kakuro and word searches for learning Spanish. Pencil in hand, screen-free — on Amazon.',
   openGraph: {
     type: 'website',
     locale: 'en_GB',
     siteName: 'ZALKA BOOKS',
-    title: 'ZALKA BOOKS — puzzle books for kids and adults',
-    description: 'Puzzles, language word searches, planners and journals that really draw you in — screen-free.',
+    title: 'ZALKA BOOKS — puzzle books for adults and seniors',
+    description: 'Large print sudoku, number puzzles and Spanish word searches that really draw you in — screen-free.',
     images: [{ url: '/og/en.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ZALKA BOOKS — puzzle books for kids and adults',
-    description: 'Puzzles, language word searches, planners and journals that really draw you in — screen-free.',
+    title: 'ZALKA BOOKS — puzzle books for adults and seniors',
+    description: 'Large print sudoku, number puzzles and Spanish word searches that really draw you in — screen-free.',
     images: ['/og/en.jpg'],
   },
 };

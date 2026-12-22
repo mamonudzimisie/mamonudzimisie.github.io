@@ -95,7 +95,7 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
   {
     id: 'wykreslanki-tematyczne',
     text: {
-      pl: { name: 'Wykreślanki tematyczne', description: 'Wykreślanki dla dorosłych wokół jednego tematu — na początek polskie góry i odznaki turystyczne.' },
+      pl: { name: 'Wykreślanki tematyczne', description: 'Wykreślanki dla dorosłych wokół jednego tematu: PRL, wędkarstwo, świat babci i polskie góry.' },
       de: { name: 'Themen-Suchrätsel', description: 'Suchrätsel für Erwachsene rund um ein Thema — zum Beispiel Weihnachten im Großdruck.' },
       en: { name: 'Themed word searches', description: 'Word searches for adults built around one theme — Christmas in large print (German) and the Polish mountains (Polish).' },
     },

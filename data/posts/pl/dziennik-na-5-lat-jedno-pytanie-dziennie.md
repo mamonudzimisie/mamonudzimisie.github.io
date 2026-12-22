@@ -50,7 +50,7 @@ Pytania pasują do pory roku. W styczniu pojawiają się plany na nowy rok, w gr
 
 ## Od kiedy zacząć?
 
-Kiedy chcesz. W dzienniku nie ma wydrukowanych lat, rok dopisujesz sama w wolnym polu. Możesz zacząć **1 stycznia**, w urodziny albo po prostu dziś. Strona żadnego dnia się nie zmarnuje, a jeśli jakiś dzień opuścisz, nic się nie stanie. Za rok ta strona też na ciebie poczeka.
+Kiedy chcesz. W dzienniku nie ma wydrukowanych lat, rok dopisujesz samodzielnie w wolnym polu. Możesz zacząć **1 stycznia**, w urodziny albo po prostu dziś. Strona żadnego dnia się nie zmarnuje, a jeśli jakiś dzień opuścisz, nic się nie stanie. Za rok ta strona też na ciebie poczeka.
 
 Jeśli dostajesz dziennik pod choinkę, 1 stycznia to naturalny start. Pierwsze pytanie brzmi: *Jak chciałabyś opisać nadchodzący rok?*
 

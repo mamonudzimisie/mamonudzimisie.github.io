@@ -59,10 +59,8 @@ Najlepiej sprawdzić to na papierze. Przygotowaliśmy **darmowy zestaw do druku*
 
 Możesz je drukować i kopiować do domu, klubu, świetlicy czy szkoły.
 
-## Wkrótce: książka Sudoku Jigsaw
+## Co dalej?
 
-Pracujemy nad książką z samymi planszami Jigsaw: **200 zagadek na trzech poziomach** – łatwym, średnim i trudnym – z poradnikiem i pełnymi rozwiązaniami. Żadna z plansz z darmowego zestawu się w niej nie powtórzy. Damy znać tutaj, gdy tylko będzie dostępna.
-
-A jeśli lubisz sudoku z dodatkową regułą, już teraz możesz spróbować Killer Sudoku – [zasady i darmowe plansze są w osobnym wpisie](/pl/blog/czym-jest-killer-sudoku).
+Jeśli lubisz sudoku z dodatkową regułą, spróbuj też Killer Sudoku – [zasady i darmowe plansze są w osobnym wpisie](/pl/blog/czym-jest-killer-sudoku).
 
 {{ksiazki killer-sudoku-400}}
