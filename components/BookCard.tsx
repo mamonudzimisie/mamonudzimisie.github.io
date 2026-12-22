@@ -29,11 +29,6 @@ export default function BookCard({
   return (
     <article className="group flex flex-col text-center">
       <Link href={href} className="relative flex h-[12.5rem] items-end justify-center sm:h-[15rem] lg:h-[17rem]">
-        {book.comingSoon && (
-          <span className="absolute left-1/2 top-0 z-10 -translate-x-1/2 text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-orange-ink">
-            {t.card.comingSoon}
-          </span>
-        )}
         {/* Okładka mieści się w polu w obu wymiarach z zachowaniem proporcji:
             przy h-full + object-contain szeroka okładka (8,5×11") w wąskiej
             karcie na telefonie dostawała puste pasy nad i pod sobą. */}
@@ -68,6 +63,10 @@ export default function BookCard({
           <Link href={href} className="text-navy transition-colors hover:text-orange-ink">
             {t.card.details} <span aria-hidden="true">→</span>
           </Link>
+          {/* „Wkrótce” w miejscu linku „Kup” — na okładce napis zlewał się z tytułem. */}
+          {book.comingSoon && (
+            <span className="rounded-full bg-orange-light px-3 py-0.5 text-orange-ink">{t.card.comingSoon}</span>
+          )}
           {!book.comingSoon && (
             <a
               href={book.amazonUrl}
