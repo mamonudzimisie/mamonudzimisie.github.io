@@ -134,17 +134,20 @@
 
     var style = document.createElement('style');
     style.textContent =
-      '.zb-consent{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;' +
-      'background:#fff;color:#2a2140;border:1px solid rgba(42,33,64,.14);border-radius:16px;' +
-      'box-shadow:0 18px 40px -18px rgba(42,33,64,.45);padding:18px 20px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
-      '.zb-consent p{margin:0 0 14px}' +
+      '.zb-consent{position:fixed;z-index:2147483000;left:12px;right:12px;bottom:12px;max-width:1040px;box-sizing:border-box;margin:0 auto;' +
+      'background:#fff;color:#2a2140;border:1px solid rgba(42,33,64,.14);border-radius:14px;' +
+      'box-shadow:0 18px 40px -18px rgba(42,33,64,.45);padding:12px 14px;font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}' +
+      '.zb-consent p{margin:0 0 10px}' +
       '.zb-consent a{color:inherit;text-decoration:underline;text-underline-offset:2px}' +
-      '.zb-consent-actions{display:flex;gap:10px;flex-wrap:wrap}' +
-      '.zb-consent button{flex:1 1 140px;font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;padding:12px 16px;' +
+      '.zb-consent-actions{display:flex;gap:8px;flex-wrap:wrap}' +
+      '.zb-consent button{flex:1 1 120px;font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;padding:11px 18px;' +
       'border-radius:999px;cursor:pointer;border:2px solid #2a2140}' +
       '.zb-consent .zb-accept{background:#2a2140;color:#fff}' +
       '.zb-consent .zb-reject{background:#fff;color:#2a2140}' +
       '.zb-consent button:focus-visible{outline:3px solid #5b3d8f;outline-offset:2px}' +
+      // Szerszy ekran: tekst i przyciski w jednym rzędzie, żeby baner był niski.
+      '@media (min-width:768px){.zb-consent{display:flex;align-items:center;gap:20px;padding:10px 12px 10px 20px;font-size:14px}' +
+      '.zb-consent p{flex:1;margin:0}.zb-consent-actions{flex:none;flex-wrap:nowrap}.zb-consent button{flex:none}}' +
       '@media (prefers-color-scheme:dark){.zb-consent{background:#221c33;color:#f3eee6;border-color:rgba(255,255,255,.14)}' +
       '.zb-consent button{border-color:#f3eee6}.zb-consent .zb-accept{background:#f3eee6;color:#221c33}' +
       '.zb-consent .zb-reject{background:transparent;color:#f3eee6}}';
