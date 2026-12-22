@@ -91,7 +91,7 @@ export const CATEGORY_LABELS: Record<BookCategory, string> = {
   'nauka-jezykow': 'Nauka języków',
   'obrazki-logiczne': 'Obrazki logiczne',
   planery: 'Planery i dzienniki',
-  inne: 'Inne',
+  inne: 'Łamigłówki',
 };
 
 // Kolejność języków (linki do katalogów w innych językach).
