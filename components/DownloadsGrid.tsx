@@ -12,11 +12,12 @@ import { getBookBySlug } from '@/data/books';
 type Lang = 'pl' | 'en';
 
 // Wykreślanki dla dzieci na górze: to one są sezonowe i do nich prowadzą piny.
-const GROUP_ORDER: DownloadGroup[] = ['kids', 'sudoku'];
+const GROUP_ORDER: DownloadGroup[] = ['kids', 'nonograms', 'sudoku'];
 
 const TEXT = {
   pl: {
     groups: {
+      nonograms: { title: 'Nonogramy', note: 'dla dorosłych i starszych dzieci · zasady z przykładem i rozwiązania' },
       sudoku: { title: 'Sudoku i odmiany', note: 'dla dorosłych · zasady z rysunkiem, 6 zagadek i rozwiązania' },
       kids: { title: 'Wykreślanki dla dzieci', note: '5–7 lat · po 5 plansz z rozwiązaniami' },
     },
@@ -28,6 +29,7 @@ const TEXT = {
   },
   en: {
     groups: {
+      nonograms: { title: 'Nonograms', note: '' },
       sudoku: { title: 'Sudoku and variants', note: 'for adults' },
       kids: { title: 'Word searches for kids', note: '' },
     },

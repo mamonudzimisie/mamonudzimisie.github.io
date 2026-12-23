@@ -6,7 +6,7 @@ import { pageTitle } from '@/lib/seo';
 
 const TITLE = 'Sudoku i wykreślanki do druku – darmowe PDF z rozwiązaniami';
 const DESCRIPTION =
-  'Darmowe łamigłówki do wydrukowania: Sudoku Jigsaw i Killer Sudoku dla dorosłych z poradnikiem oraz wykreślanki dla dzieci 5–7 lat (Boże Narodzenie, Halloween, jesień). PDF z rozwiązaniami – do domu, szkoły i klubu.';
+  'Darmowe łamigłówki do wydrukowania: nonogramy, Sudoku Jigsaw i Killer Sudoku dla dorosłych z poradnikiem oraz wykreślanki dla dzieci 5–7 lat (Boże Narodzenie, Halloween, jesień). PDF z rozwiązaniami – do domu, szkoły i klubu.';
 
 export const metadata: Metadata = {
   title: pageTitle(TITLE),

@@ -2,6 +2,7 @@
 // PDF-y leżą w /public/materialy/. Wykreślanki składa skrypt
 // ~/AmazonKDP/word-search/books/Znajdz_Slowko/_www/assemble.py, Killer Sudoku
 // ~/AmazonKDP/word-search/books/Sudoku/_www/assemble_free_killer.py (PL i EN),
+// nonogramy ~/AmazonKDP/word-search/books/Nonogramy/_www/assemble_free_nonogramy.py (PL),
 // Sudoku Jigsaw ~/AmazonKDP/word-search/books/Sudoku/_www/assemble_free_jigsaw.py (PL).
 //
 // Materiały są pogrupowane w zestawy tematyczne (np. Halloween), a w każdym
@@ -17,7 +18,7 @@ export type DownloadVariant = {
   bookLabel?: string; // tekst linku do książki (domyślnie „książka dla dzieci N lat” / „the full book for beginners”)
 };
 
-export type DownloadGroup = 'sudoku' | 'kids';
+export type DownloadGroup = 'nonograms' | 'sudoku' | 'kids';
 
 export type DownloadSet = {
   slug: string;
@@ -30,6 +31,23 @@ export type DownloadSet = {
 };
 
 export const downloadSets: DownloadSet[] = [
+  {
+    slug: 'nonogramy-do-druku',
+    title: 'Nonogramy do druku',
+    description: 'Dwa ukryte obrazki i przykład w trzech krokach.',
+    group: 'nonograms',
+    isNew: true,
+    variants: [
+      {
+        level: 'Łatwe',
+        note: 'Siatki 20 × 10 i 15 × 15 kratek',
+        pdf: '/materialy/nonogramy-do-druku.pdf',
+        pages: 4,
+        bookSlug: 'nonogramy-zakodowane-obrazki-1',
+        bookLabel: 'książka',
+      },
+    ],
+  },
   {
     slug: 'sudoku-jigsaw-do-druku',
     title: 'Sudoku Jigsaw do druku',
@@ -70,7 +88,6 @@ export const downloadSets: DownloadSet[] = [
     description:
       'Choinka, zima za oknem, Święty Mikołaj, Wigilia i prezenty.',
     group: 'kids',
-    isNew: true,
     variants: [
       {
         level: '5–6 lat',
