@@ -69,7 +69,7 @@ const DOORS: Record<SiteLang, Door[]> = {
     {
       series: ['planery'],
       label: 'Planery i dzienniki',
-      description: 'Do wypełniania — Dziennik na 5 lat, Nasze 100 marzeń, Na marginesie i Kaligrafia',
+      description: 'Do wypełniania — Planer budżetu domowego, Dziennik na 5 lat, Nasze 100 marzeń, Na marginesie i Kaligrafia',
       href: '/pl/planery',
       photo: '/mockups/pl-planery.webp',
     },

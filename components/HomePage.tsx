@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import Link from 'next/link';
 import HeroFan from '@/components/HeroFan';
 import SeriesDoors from '@/components/SeriesDoors';
+import BestsellerRow from '@/components/BestsellerRow';
 import SeasonalStrip from '@/components/SeasonalStrip';
 import type { Book } from '@/data/books';
 import type { SiteLang } from '@/lib/catalog-i18n';
@@ -234,7 +235,9 @@ export default function HomePage({
 
       </section>
 
-      <SeasonalStrip lang={lang} />
+      <SeasonalStrip lang={lang} buildDate={new Date().toISOString().slice(0, 10)} />
+
+      <BestsellerRow lang={lang} />
 
       <section className="relative px-4 pb-16 pt-12 sm:px-6 sm:pb-24 sm:pt-16">
         <div className="mx-auto max-w-6xl">

@@ -51,7 +51,8 @@ export type Book = {
   comingSoon?: boolean;
   // Znaczek „Nasz bestseller”: co najmniej 10 egzemplarzy sprzedanych w jednym
   // miesiącu według raportu KDP (Kate 2026-12-23). Raz zdobyty zostaje.
-  bestseller?: boolean;
+  // Liczba to miejsce według sprzedaży — kolejność na stronie głównej.
+  bestseller?: number;
   formatInches: string; // np. '8,5 × 11 cala'
   hardcover?: boolean; // twarda oprawa (wydania prezentowe) — inny format, oprawa i schema.org
   pageCount: number;
@@ -61,6 +62,10 @@ export type Book = {
   // Wybierane parami jako prawdziwe rozkładówki z PDF-a (strona parzysta, potem
   // następna nieparzysta), żeby sąsiednie miniatury były sąsiednimi stronami.
   samplePages?: string[];
+  // Od której strony przykładowej (od 1) zaczyna się pasek miniatur, gdy pierwsze
+  // strony to sam tekst: najpierw plansze, wstęp na końcu paska. Przewracana
+  // książka zostaje w kolejności druku.
+  sampleStart?: number;
   // Sekcja „Dla kogo jest ta książka?” pod głównym blokiem. `easier` / `harder`
   // to slugi sąsiednich poziomów, pokazywanych jako miniatury z linkami.
   forWhom?: {
@@ -143,6 +148,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 128,
     isbn: '978-83-981441-2-4',
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/znajdz-slowko-poziom-latwy/${n}.webp`),
     seo: {
       title: 'Znajdź słówko! Wykreślanki dla dzieci 5–6 lat',
@@ -325,6 +331,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 64,
     isbn: '978-83-983901-1-8',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/znajdz-slowko-swieta/${n}.webp`),
     seo: {
       title: 'Znajdź słówko! Święta – wykreślanki dla dzieci 6–9 lat',
@@ -404,7 +411,7 @@ export const books: Book[] = [
   },
   {
     slug: 'wielki-polow',
-    bestseller: true,
+    bestseller: 4,
     publishedAt: '2026-11-23',
     author: 'Katarzyna Zalewska',
     title: 'Wielki połów',
@@ -496,6 +503,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 100,
     isbn: '978-83-981441-7-9',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/zdobywca-szczytow/${n}.webp`),
     seo: {
       title: 'Zdobywca Szczytów – wykreślanki o polskich górach',
@@ -528,6 +536,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 Zoll',
     pageCount: 104,
     isbn: '978-83-983901-6-3',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/weihnachts-wortsuchratsel/${n}.webp`),
     seo: {
       title: 'Weihnachts-Wortsuchrätsel – 80 Rätsel im Großdruck',
@@ -537,7 +546,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-100',
-    bestseller: true,
+    bestseller: 2,
     publishedAt: '2026-08-28',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
@@ -563,6 +572,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8,5 × 11 cala',
     pageCount: 96,
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-duzym-drukiem-100/${n}.webp`),
     seo: {
       title: 'Sudoku dużym drukiem – 120 łamigłówek dla seniorów',
@@ -572,7 +582,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-zagadek-200',
-    bestseller: true,
+    bestseller: 1,
     publishedAt: '2026-09-13',
     author: 'Kasia Zalewska',
     title: 'Sudoku',
@@ -597,6 +607,7 @@ export const books: Book[] = [
     featured: true,
     formatInches: '8,5 × 11 cala',
     pageCount: 132,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-300-zagadek-200/${n}.webp`),
     seo: {
       title: 'Sudoku – 300 łamigłówek od łatwych do bardzo trudnych',
@@ -606,7 +617,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-101',
-    bestseller: true,
+    bestseller: 5,
     publishedAt: '2026-09-19',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
@@ -632,6 +643,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 100,
     isbn: '978-83-982993-3-6',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-duzym-drukiem-101/${n}.webp`),
     seo: {
       title: 'Sudoku dużym drukiem – 120 trudnych łamigłówek',
@@ -666,6 +678,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 122,
     isbn: '978-83-982993-5-0',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-duzym-drukiem-102/${n}.webp`),
     seo: {
       title: 'Sudoku dużym drukiem dla początkujących – 150 zagadek',
@@ -699,6 +712,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 110,
     isbn: '978-83-982993-7-4',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/killer-sudoku-400/${n}.webp`),
     seo: {
       title: 'Killer Sudoku – 150 łatwych zagadek dla początkujących',
@@ -733,6 +747,7 @@ export const books: Book[] = [
     formatInches: '5,71 × 8,07 cala',
     pageCount: 146,
     isbn: '978-83-983901-8-7',
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-mini-600/${n}.webp`),
     seo: {
       title: 'Sudoku mini – 120 łatwych zagadek w kieszonkowym formacie',
@@ -743,7 +758,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nonogramy-zakodowane-obrazki-1',
-    bestseller: true,
+    bestseller: 3,
     publishedAt: '2026-11-17',
     author: 'Kasia Zalewska',
     title: 'Nonogramy. Zakodowane obrazki',
@@ -771,6 +786,7 @@ export const books: Book[] = [
     formatInches: '5,71 × 8,07 cala',
     pageCount: 124,
     isbn: '978-83-983901-9-4',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/nonogramy-zakodowane-obrazki-1/${n}.webp`),
     seo: {
       title: 'Nonogramy. Zakodowane obrazki – 100 obrazków logicznych',
@@ -871,6 +887,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 Zoll',
     pageCount: 96,
     isbn: '978-83-982993-8-1',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-grossdruck-100/${n}.webp`),
     seo: {
       title: 'Sudoku Großdruck – 120 leichte und mittlere Rätsel',
@@ -907,6 +924,7 @@ export const books: Book[] = [
     hardcover: true,
     pageCount: 122,
     isbn: '978-83-983901-4-9',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-grossdruck-103/${n}.webp`),
     seo: {
       title: 'Sudoku Großdruck Geschenkausgabe – 150 Rätsel im Hardcover',
@@ -941,6 +959,7 @@ export const books: Book[] = [
     formatInches: '8.5 × 11 in',
     pageCount: 96,
     isbn: '978-83-982993-0-5',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/large-print-sudoku-100/${n}.webp`),
     seo: {
       title: 'Large Print Sudoku – 120 Easy and Medium Puzzles for Seniors',
@@ -975,6 +994,7 @@ export const books: Book[] = [
     formatInches: '8.5 × 11 in',
     pageCount: 100,
     isbn: '978-83-982993-4-3',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/large-print-sudoku-101/${n}.webp`),
     seo: {
       title: 'Large Print Sudoku – 120 Hard and Very Hard Puzzles',
@@ -1009,6 +1029,7 @@ export const books: Book[] = [
     formatInches: '8.5 × 11 in',
     pageCount: 122,
     isbn: '978-83-982993-6-7',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/large-print-sudoku-102/${n}.webp`),
     seo: {
       title: 'Large Print Sudoku for Beginners – 150 Easy Puzzles',
@@ -1045,6 +1066,7 @@ export const books: Book[] = [
     hardcover: true,
     pageCount: 122,
     isbn: '978-83-983901-5-6',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/large-print-sudoku-103/${n}.webp`),
     seo: {
       title: 'Large Print Sudoku Gift Edition – 150 Puzzles in Hardcover',
@@ -1078,6 +1100,7 @@ export const books: Book[] = [
     featured: true,
     formatInches: '8.5 × 11 in',
     pageCount: 132,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/sudoku-300-puzzles-200/${n}.webp`),
     seo: {
       title: '300 Sudoku Puzzles – From Easy to Very Hard',
@@ -1113,6 +1136,7 @@ export const books: Book[] = [
     formatInches: '8.5 × 11 in',
     pageCount: 110,
     isbn: '978-83-983901-2-5',
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/killer-sudoku-400-en/${n}.webp`),
     seo: {
       title: 'Killer Sudoku – 150 Easy Puzzles for Beginners',
@@ -1183,6 +1207,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 126,
     isbn: '978-83-982993-9-8',
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7].map(
       (n) => `/samples/znajdz-zakresl-zapamietaj-angielski-czasowniki/${n}.webp`,
     ),
@@ -1302,6 +1327,7 @@ export const books: Book[] = [
     formatInches: '8,5 × 11 cala',
     pageCount: 92,
     isbn: '978-83-983901-0-1',
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7].map(
       (n) => `/samples/znajdz-zakresl-zapamietaj-niemiecki-biznesowy/${n}.webp`,
     ),
@@ -1348,6 +1374,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8.5 × 11 in',
     pageCount: 108,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-beginner/${n}.webp`),
     seo: {
       title: 'Spanish Word Search for Beginners (A1–A2) – 87 Puzzles',
@@ -1383,6 +1410,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8.5 × 11 in',
     pageCount: 104,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-intermediate/${n}.webp`),
     seo: {
       title: 'Spanish Word Search – Intermediate (A2–B1), 84 Puzzles',
@@ -1418,6 +1446,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8.5 × 11 in',
     pageCount: 104,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-verbs/${n}.webp`),
     seo: {
       title: 'Spanish Word Search – Verbs: 78 Conjugation Puzzles',
@@ -1525,6 +1554,7 @@ export const books: Book[] = [
     formatInches: '6 × 9 cala',
     hardcover: true,
     pageCount: 166,
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/na-marginesie/${n}.webp`),
     seo: {
       title: 'Na marginesie – dziennik czytelniczy, 52 recenzje książek',
@@ -1631,6 +1661,7 @@ export const books: Book[] = [
     formatInches: '5,71 × 8,07 cala',
     pageCount: 108,
     isbn: '978-83-984524-3-4',
+    sampleStart: 3,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/piec-liter/${n}.webp`),
     seo: {
       title: 'Pięć liter – 204 łamigłówki: zgadnij pięcioliterowe słowo',
@@ -1667,6 +1698,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '6 × 9 cala',
     pageCount: 128,
+    sampleStart: 4,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/tory-kolejowe/${n}.webp`),
     seo: {
       title: 'Tory kolejowe – zagadki logiczne: 168 tras po Polsce',
@@ -1696,6 +1728,12 @@ export const FEATURED_LIMIT = 6;
 
 // Każda wersja językowa strony głównej poleca własne tytuły — inaczej polska
 // strona główna pokazywałaby niemieckie książki i odwrotnie.
+export function getBestsellers(lang: BookLang): Book[] {
+  return books
+    .filter((book) => book.bestseller && book.lang === lang && !book.comingSoon)
+    .sort((a, b) => (a.bestseller ?? 0) - (b.bestseller ?? 0));
+}
+
 export function getFeaturedBooks(lang: BookLang): Book[] {
   return books
     .filter((book) => book.featured && book.lang === lang)

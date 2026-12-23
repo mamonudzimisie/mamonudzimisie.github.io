@@ -310,6 +310,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
             amazonUrl={book.comingSoon ? '' : book.amazonUrl}
             siteLang={siteLang}
             variant="strip"
+            start={book.sampleStart}
           />
         </div>
       ) : null}

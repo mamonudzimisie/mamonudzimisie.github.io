@@ -5,40 +5,43 @@ import { useEffect, useState } from 'react';
 import type { SiteLang } from '@/lib/catalog-i18n';
 
 // Sezonowy pasek na stronie głównej (np. prezenty na święta albo Dzień Babci).
-// Znika sam po dacie `until`: przy budowaniu strony nie trafia do HTML-a,
-// a jeśli strona nie była przebudowana, ukrywa go przeglądarka. Nowy sezon =
-// nowy wpis w SEASONAL.
-type Seasonal = { text: string; link: string; href: string; until: string };
+// Pokazuje pierwszy wpis, którego okres (`from`–`until`, włącznie) obejmuje dziś;
+// krótsze okazje wpisuj przed dłuższymi. HTML powstaje z datą budowania strony,
+// a przeglądarka poprawia go na dzisiejszą, więc zmiana nie wymaga wdrożenia.
+type Seasonal = { text: string; link: string; href: string; from?: string; until: string };
 
-const SEASONAL: Partial<Record<SiteLang, Seasonal>> = {
-  pl: {
-    text: '21 stycznia jest Dzień Babci. Szukasz prezentu?',
-    link: 'Zobacz „Całą babcię”',
-    href: '/pl/blog/cala-babcia-prezent-na-dzien-babci',
-    until: '2027-01-21',
-  },
-  de: {
-    text: 'Noch ein Geschenk für Weihnachten gesucht?',
-    link: 'Rätselbücher im Großdruck ansehen',
-    href: '/de/raetsel-grossdruck',
-    until: '2026-12-24',
-  },
+const SEASONAL: Partial<Record<SiteLang, Seasonal[]>> = {
+  pl: [
+    {
+      text: 'Nowy rok, nowy budżet?',
+      link: 'Zacznij od 5 prostych kroków',
+      href: '/pl/blog/jak-zaczac-budzet-domowy',
+      from: '2026-12-26',
+      until: '2027-01-06',
+    },
+    {
+      text: '21 stycznia jest Dzień Babci. Szukasz prezentu?',
+      link: 'Zobacz „Całą babcię”',
+      href: '/pl/blog/cala-babcia-prezent-na-dzien-babci',
+      until: '2027-01-21',
+    },
+  ],
+  de: [
+    {
+      text: 'Noch ein Geschenk für Weihnachten gesucht?',
+      link: 'Rätselbücher im Großdruck ansehen',
+      href: '/de/raetsel-grossdruck',
+      until: '2026-12-24',
+    },
+  ],
 };
 
-function isActive(until: string): boolean {
-  return new Date().toISOString().slice(0, 10) <= until;
-}
-
-export default function SeasonalStrip({ lang }: { lang: SiteLang }) {
-  const item = SEASONAL[lang];
-  // Stan startowy zawsze true, żeby HTML z budowania i pierwszy render
-  // w przeglądarce były zgodne; datę sprawdza efekt.
-  const [visible, setVisible] = useState(true);
-  useEffect(() => {
-    if (item && !isActive(item.until)) setVisible(false);
-  }, [item]);
-  if (!item || !visible) return null;
-  if (typeof window === 'undefined' && !isActive(item.until)) return null;
+export default function SeasonalStrip({ lang, buildDate }: { lang: SiteLang; buildDate: string }) {
+  // Pierwszy render z datą budowania, żeby zgadzał się z HTML-em.
+  const [today, setToday] = useState(buildDate);
+  useEffect(() => setToday(new Date().toISOString().slice(0, 10)), []);
+  const item = SEASONAL[lang]?.find((s) => (!s.from || s.from <= today) && today <= s.until);
+  if (!item) return null;
   return (
     <div className="px-4 sm:px-6">
       <Link

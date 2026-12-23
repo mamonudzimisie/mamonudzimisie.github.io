@@ -22,6 +22,7 @@ export default function SamplePreview({
   variant = 'button',
   cover,
   largePrint = false,
+  start = 1,
 }: {
   pages: string[];
   // okładka — podgląd zaczyna się od zamkniętej książki, która się otwiera
@@ -34,6 +35,8 @@ export default function SamplePreview({
   // 'button' — sam przycisk „Zajrzyj do środka”; 'strip' — pasek miniatur stron
   // widoczny od razu, kliknięcie otwiera ten sam podgląd na wybranej stronie.
   variant?: 'button' | 'strip';
+  // 'strip': pierwsza miniatura (numer strony od 1); wcześniejsze idą na koniec paska
+  start?: number;
 }) {
   const t = CATALOG_STRINGS[siteLang];
   const [open, setOpen] = useState(false);
@@ -53,6 +56,8 @@ export default function SamplePreview({
   // książka po powrocie z powiększenia — bez ponownego otwierania okładki
   const [returning, setReturning] = useState(false);
   const last = pages.length - 1;
+  const numbered = pages.map((src, i) => ({ src, i }));
+  const stripOrder = [...numbered.slice(start - 1), ...numbered.slice(0, start - 1)];
   const prev = useCallback(() => {
     if (mode === 'book') book.current?.prev();
     else setIndex((i) => Math.max(0, i - 1));
@@ -146,7 +151,7 @@ export default function SamplePreview({
               onScroll={updateArrows}
               className="no-scrollbar -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto px-4 pb-10 pt-2 [mask-image:linear-gradient(to_right,black_85%,transparent)] sm:mx-0 sm:scroll-px-1 sm:px-1"
             >
-              {pages.map((src, i) => (
+              {stripOrder.map(({ src, i }) => (
                 <li key={src} className="shrink-0 snap-start">
                   <button
                     type="button"
