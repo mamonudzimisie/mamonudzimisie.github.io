@@ -12,13 +12,13 @@ from PIL import Image, ImageDraw
 
 PLANER = WS / 'books/Planery/Kluska_Budzet_Domowy/Kluska_Budzet_Domowy.pdf'
 KARTA = ROOT / 'public/materialy/wyzwanie-52-tygodni.pdf'
-INK, BRICK = '#26382F', '#8F4A33'
+INK, BRICK = '#26382F', '#7E3B26'
 md.BG = '#DCE7D6'  # szałwia z okładki
 md.PDF = PLANER
 
 
 def hero():
-    img = Image.new('RGBA', (W, H), md.BG)
+    img = Image.new('RGBA', (W, H), '#F4CDB9')  # brzoskwinia: na szałwii okładka się zlewała
     d = ImageDraw.Draw(img)
     serif = f('DMSerifDisplay-Regular.ttf', 84)
     for y, line in ((260, 'Budżet domowy'), (365, 'w 5 krokach')):
