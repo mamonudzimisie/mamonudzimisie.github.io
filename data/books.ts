@@ -1526,9 +1526,6 @@ export const books: Book[] = [
     },
   },
   {
-    // Czeka na publikację w KDP. Gdy będzie link (amazon.pl): wpisać amazonUrl,
-    // usunąć comingSoon, poprawić publishedAt, dopisać do /pl/planery (data/landings.ts)
-    // i uruchomić scripts/make_series_photos.py.
     slug: 'planer-budzetu-domowego',
     publishedAt: '2026-12-22',
     author: 'Antonina Pietrzyk',
@@ -1551,9 +1548,8 @@ export const books: Book[] = [
     ],
     coverImage: '/covers/planer-budzetu-domowego.webp',
     coverAspect: '850/1279',
-    amazonUrl: '',
+    amazonUrl: 'https://www.amazon.pl/dp/B0HX9WQ84T',
     featured: false,
-    comingSoon: true,
     formatInches: '7 × 10 cali',
     hardcover: true,
     pageCount: 138,
