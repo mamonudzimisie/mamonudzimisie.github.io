@@ -114,8 +114,9 @@ def as_book(img):
     sd.line([(spine + 4, 0), (spine + 4, h)], fill=(0, 0, 0, 30))
     face = Image.alpha_composite(face, shade)
     # Połysk: ukośne rozjaśnienie od lewego górnego rogu, lekkie przyciemnienie w prawym dolnym.
-    vertical = Image.linear_gradient('L').resize((w, h))
-    gloss = ImageChops.add(vertical, vertical.rotate(90).resize((w, h)), scale=2)
+    # Obrót przed skalowaniem: obrót prostokąta zostawiał puste pasy i widoczną krawędź.
+    gradient = Image.linear_gradient('L')
+    gloss = ImageChops.add(gradient.resize((w, h)), gradient.rotate(90).resize((w, h)), scale=2)
     light = Image.new('RGBA', (w, h), (255, 255, 255, 0))
     light.putalpha(gloss.point(lambda v: round(max(0, 128 - v) * 0.35)))
     dark = Image.new('RGBA', (w, h), (0, 0, 0, 0))

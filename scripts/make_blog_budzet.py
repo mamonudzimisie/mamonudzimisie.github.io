@@ -6,28 +6,41 @@ z make_karta_52_tygodnie.py (najpierw uruchom tamten skrypt).
 Uruchomienie: python3 scripts/make_blog_budzet.py
 """
 import make_blog_dziennik as md
-from make_blog_dziennik import H, ROOT, W, WS, closeup, f, page_card, place, render, save
-from make_og import cover, paste_with_shadow
-from PIL import Image, ImageDraw
+from make_blog_dziennik import ROOT, WS, closeup, page_card, place, render, save
+from make_og import as_book, cover
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 PLANER = WS / 'books/Planery/Kluska_Budzet_Domowy/Kluska_Budzet_Domowy.pdf'
+TLO = PLANER.parent / 'marketing/tlo-biurko.png'
 KARTA = ROOT / 'public/materialy/wyzwanie-52-tygodni.pdf'
-INK, BRICK = '#26382F', '#7E3B26'
 md.BG = '#DCE7D6'  # szałwia z okładki
 md.PDF = PLANER
 
 
 def hero():
-    img = Image.new('RGBA', (W, H), '#F4CDB9')  # brzoskwinia: na szałwii okładka się zlewała
-    d = ImageDraw.Draw(img)
-    serif = f('DMSerifDisplay-Regular.ttf', 84)
-    for y, line in ((260, 'Budżet domowy'), (365, 'w 5 krokach')):
-        d.text((70, y), line, font=serif, fill=INK, anchor='ls')
-    d.text((74, 470), 'Długopis i kilka minut dziennie.', font=f('Nunito-Bold.ttf', 40), fill=BRICK, anchor='ls')
-    d.text((74, 590), '+ darmowa karta do druku', font=f('Nunito-ExtraBold.ttf', 34), fill=INK, anchor='ls')
-    place(img, page_card(7, 760), 1010, 440, angle=2)
-    paste_with_shadow(img, cover('planer-budzetu-domowego', 540), (1375, 550), angle=-4)
-    return img
+    """Okładka na zdjęciu biurka (tło z ChatGPT, bez książki); światło z lewej u góry."""
+    img = Image.open(TLO).convert('RGBA')
+    k = 2  # liczone w podwójnym rozmiarze: ostrzejszy tytuł po obrocie
+    book = as_book(cover('planer-budzetu-domowego', 850 * k))
+    # ciepłe światło pokoju na okładce
+    tint = Image.new('RGB', book.size, (255, 244, 226))
+    lit = ImageChops.multiply(book.convert('RGB'), tint)
+    lit.putalpha(book.getchannel('A'))
+    pad = 120 * k
+    size = (book.width + 2 * pad, book.height + 2 * pad)
+    layer = Image.new('RGBA', size, (0, 0, 0, 0))
+    for dx, dy, blur, alpha in ((22, 26, 24, 120), (7, 8, 6, 130)):
+        sh = Image.new('RGBA', size, (50, 25, 8, 0))
+        ImageDraw.Draw(sh).rectangle([pad + dx * k, pad + dy * k, pad + book.width + dx * k // 2,
+                                      pad + book.height + dy * k // 2], fill=(50, 25, 8, alpha))
+        layer = Image.alpha_composite(layer, sh.filter(ImageFilter.GaussianBlur(blur * k)))
+    layer.alpha_composite(lit, (pad, pad))
+    layer = layer.rotate(3, resample=Image.BICUBIC, expand=True)
+    layer = layer.resize((layer.width // k, layer.height // k), Image.LANCZOS)
+    cx, cy = 735, 512
+    out = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    out.paste(layer, (round(cx - layer.width / 2), round(cy - layer.height / 2)))
+    return Image.alpha_composite(img, out)
 
 
 def karta():
