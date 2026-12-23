@@ -31,6 +31,7 @@ export type CatalogStrings = {
   card: {
     coverAlt: (title: string) => string;
     comingSoon: string;
+    bestseller: string;
     details: string;
     buy: string;
   };
@@ -91,6 +92,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     card: {
       coverAlt: (title) => `Okładka książki ${title}`,
       comingSoon: 'Wkrótce',
+      bestseller: 'Nasz bestseller',
       details: 'Zobacz szczegóły',
       buy: 'Kup na Amazon',
     },
@@ -160,6 +162,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     card: {
       coverAlt: (title) => `Buchcover ${title}`,
       comingSoon: 'Bald',
+      bestseller: 'Unser Bestseller',
       details: 'Details ansehen',
       buy: 'Bei Amazon kaufen',
     },
@@ -229,6 +232,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
     card: {
       coverAlt: (title) => `Book cover: ${title}`,
       comingSoon: 'Soon',
+      bestseller: 'Our bestseller',
       details: 'See details',
       buy: 'Buy on Amazon',
     },

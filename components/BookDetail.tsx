@@ -138,6 +138,11 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
             <p className="inline-block rounded border border-navy/25 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy">
               {t.detail.language}: {t.langNames[book.lang]} ({LANG_LABELS[book.lang]})
             </p>
+            {book.bestseller && (
+              <p className="inline-block rounded-full bg-orange-light px-3 py-1 text-sm font-semibold text-orange-ink">
+                {t.card.bestseller}
+              </p>
+            )}
           </div>
           <Link
             // Strona serii w języku strony; gdy seria nie ma tu książek (np. tom DE

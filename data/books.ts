@@ -49,6 +49,9 @@ export type Book = {
   amazonUrl: string;
   featured: boolean;
   comingSoon?: boolean;
+  // Znaczek „Nasz bestseller”: co najmniej 10 egzemplarzy sprzedanych w jednym
+  // miesiącu według raportu KDP (Kate 2026-12-23). Raz zdobyty zostaje.
+  bestseller?: boolean;
   formatInches: string; // np. '8,5 × 11 cala'
   hardcover?: boolean; // twarda oprawa (wydania prezentowe) — inny format, oprawa i schema.org
   pageCount: number;
@@ -401,6 +404,7 @@ export const books: Book[] = [
   },
   {
     slug: 'wielki-polow',
+    bestseller: true,
     publishedAt: '2026-11-23',
     author: 'Katarzyna Zalewska',
     title: 'Wielki połów',
@@ -533,6 +537,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-100',
+    bestseller: true,
     publishedAt: '2026-08-28',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
@@ -567,6 +572,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-300-zagadek-200',
+    bestseller: true,
     publishedAt: '2026-09-13',
     author: 'Kasia Zalewska',
     title: 'Sudoku',
@@ -600,6 +606,7 @@ export const books: Book[] = [
   },
   {
     slug: 'sudoku-duzym-drukiem-101',
+    bestseller: true,
     publishedAt: '2026-09-19',
     author: 'Kasia Zalewska',
     title: 'Sudoku dużym drukiem',
@@ -736,6 +743,7 @@ export const books: Book[] = [
   },
   {
     slug: 'nonogramy-zakodowane-obrazki-1',
+    bestseller: true,
     publishedAt: '2026-11-17',
     author: 'Kasia Zalewska',
     title: 'Nonogramy. Zakodowane obrazki',

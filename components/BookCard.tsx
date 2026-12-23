@@ -59,6 +59,11 @@ export default function BookCard({
           </Link>
         </h3>
         <p className="mt-1 text-sm leading-relaxed text-ink/70">{book.subtitle}</p>
+        {book.bestseller && (
+          <p className="mt-2.5 rounded-full bg-orange-light px-3 py-0.5 text-sm font-medium text-orange-ink">
+            {t.card.bestseller}
+          </p>
+        )}
         <div className="mt-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 pt-3 text-sm font-medium">
           <Link href={href} className="text-navy transition-colors hover:text-orange-ink">
             {t.card.details} <span aria-hidden="true">→</span>
