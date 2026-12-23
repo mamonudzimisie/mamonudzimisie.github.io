@@ -19,7 +19,7 @@ export const COVER_SIZES: Record<string, { w: number; h: number }> = {
   '/covers/na-marginesie.webp': { w: 850, h: 1283 },
   '/covers/nasze-100-marzen.webp': { w: 850, h: 1353 },
   '/covers/nonogramy-zakodowane-obrazki-1.webp': { w: 850, h: 1202 },
-  '/covers/piec-liter.webp': { w: 850, h: 1202 },
+  '/covers/piec-liter.webp': { w: 850, h: 1203 },
   '/covers/planer-budzetu-domowego.webp': { w: 850, h: 1279 },
   '/covers/spanish-word-search-beginner.webp': { w: 850, h: 1100 },
   '/covers/spanish-word-search-intermediate.webp': { w: 850, h: 1100 },
