@@ -3,6 +3,7 @@
 export const COVER_SIZES: Record<string, { w: number; h: number }> = {
   '/covers/cala-babcia.webp': { w: 850, h: 1203 },
   '/covers/dziennik-na-5-lat.webp': { w: 850, h: 1353 },
+  '/covers/hiragana-i-katakana-w-24-dni.webp': { w: 850, h: 1101 },
   '/covers/hiszpanski-w-wykreslankach-a1-a2.webp': { w: 850, h: 1203 },
   '/covers/hiszpanski-w-wykreslankach-tom-2-a2-b1.webp': { w: 850, h: 1203 },
   '/covers/kakuro-puzzle-book-for-beginners.webp': { w: 850, h: 1100 },

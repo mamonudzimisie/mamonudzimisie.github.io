@@ -257,7 +257,7 @@ def book_image(book):
         y += 42
     # Wiek jako znaczek tylko w polskich książkach dla dzieci, gdy nie ma go w podtytule.
     subtitle = book.get('detailSubtitle') or book['subtitle']
-    if lang == 'pl' and book['ageRange'] != 'Dorośli' and book['ageRange'] not in subtitle:
+    if lang == 'pl' and book['audience'] == 'dzieci' and book['ageRange'] not in subtitle:
         label = f"Wiek: {book['ageRange']}"
         f = body(28, 'ExtraBold')
         w = d.textlength(label, font=f)

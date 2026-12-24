@@ -3,6 +3,7 @@
 export const COVER_TINTS: Record<string, string> = {
   '/covers/cala-babcia.webp': '#F4EAE4',
   '/covers/dziennik-na-5-lat.webp': '#EAE7F0',
+  '/covers/hiragana-i-katakana-w-24-dni.webp': '#F4EDE4',
   '/covers/hiszpanski-w-wykreslankach-a1-a2.webp': '#F5EFE2',
   '/covers/hiszpanski-w-wykreslankach-tom-2-a2-b1.webp': '#E4EEF4',
   '/covers/kakuro-puzzle-book-for-beginners.webp': '#F2EEE6',

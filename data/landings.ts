@@ -435,21 +435,23 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'wykreslanki-jezykowe',
-    seoTitle: 'Wykreślanki językowe – angielski, niemiecki, hiszpański',
+    seoTitle: 'Nauka języków: wykreślanki i zeszyt do japońskiego',
     seoDescription:
-      'Wykreślanki do nauki języków: hiszpańskie słówka A1–B1 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemieckie słownictwo biznesowe C1–C2.',
+      'Wykreślanki do nauki języków: hiszpańskie słówka A1–B1 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemiecki biznesowy. Do tego hiragana i katakana w 24 dni.',
     eyebrow: 'Nauka języków obcych',
-    h1: 'Wykreślanki językowe: angielski, niemiecki i hiszpański',
+    h1: 'Wykreślanki językowe i zeszyt do japońskiego pisma',
     intro: [
-      'Słówko, które trzeba najpierw sobie przypomnieć, a potem wypatrzyć w planszy litera po literze, zostaje w głowie na dłużej niż to przeczytane na liście. Na tym opierają się wszystkie nasze książki do nauki języków.',
+      'Słówko, które trzeba najpierw sobie przypomnieć, a potem wypatrzyć w planszy litera po literze, zostaje w głowie na dłużej niż to przeczytane na liście. Na tym opierają się nasze wykreślanki językowe.',
       'Hiszpański w wykreślankach to same wykreślanki ze słówkami i polskim tłumaczeniem pod planszą — na start. W książkach z serii Znajdź, zakreśl, zapamiętaj każda rozkładówka to plansza po lewej i zadania po prawej: uzupełniasz lukę w zdaniu, a potem szukasz brakującego słowa w planszy. Jeśli je znajdziesz, odpowiedź jest dobra.',
+      'Hiragana i katakana w 24 dni to zeszyt do pisania: codziennie kilka nowych znaków kreska po kresce, ćwiczenia ze słówkami, a prawie każdego dnia także wykreślanka.',
     ],
     booksHeading: 'Nasze książki',
-    bookSlugs: ['hiszpanski-w-wykreslankach-a1-a2', 'hiszpanski-w-wykreslankach-tom-2-a2-b1', 'znajdz-zakresl-zapamietaj-angielski-czasowniki', 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy'],
+    bookSlugs: ['hiragana-i-katakana-w-24-dni', 'hiszpanski-w-wykreslankach-a1-a2', 'hiszpanski-w-wykreslankach-tom-2-a2-b1', 'znajdz-zakresl-zapamietaj-angielski-czasowniki', 'znajdz-zakresl-zapamietaj-niemiecki-biznesowy'],
     sections: [
       {
         heading: 'Którą wybrać?',
         bullets: [
+          'Hiragana i katakana w 24 dni: dla młodzieży i dorosłych, którzy zaczynają japoński od zera. Oba alfabety kreska po kresce, 42 wykreślanki, ponad 900 słówek z polskim znaczeniem, powtórki i test końcowy.',
           'Hiszpański w wykreślankach: dla początkujących (A1–A2) i dla tych, którzy chcą odświeżyć hiszpański sprzed lat. 70 wykreślanek, 1120 słów z polskim tłumaczeniem pod planszą, rzeczowniki z rodzajnikiem, hiszpański z Hiszpanii. Poręczny format na wakacje.',
           'Hiszpański w wykreślankach. Tom 2: dla średnio zaawansowanych (A2–B1). 88 wykreślanek i 1408 nowych słów, ani jednego z tomu 1: praca, mieszkanie, zdrowie, media, podróże, sztuka i przyroda.',
           'Angielski – czasowniki nieregularne: dla młodzieży i dorosłych. 184 czasowniki (120 podstawowych i 64 zaawansowane) w 40 wykreślankach, 5 poziomów od wyszukiwania form do zdań z lukami w Past Simple i Present Perfect.',
@@ -465,7 +467,7 @@ export const landings: Landing[] = [
       },
       {
         q: 'Jak sprawdzić, czy umiem już materiał?',
-        a: 'W książkach z angielskim i niemieckim są dwa testy „Sprawdź się!”. W książce z angielskim jest też tabela wszystkich form czasowników, a w książce z niemieckim słowniczek Funktionsverbgefüge.',
+        a: 'W książkach z angielskim i niemieckim są dwa testy „Sprawdź się!”, a w zeszycie do japońskiego sześć powtórek i test końcowy z obu alfabetów. W książce z angielskim jest też tabela wszystkich form czasowników, a w książce z niemieckim słowniczek Funktionsverbgefüge.',
       },
       {
         q: 'Ile czasowników jest w książce z angielskim?',

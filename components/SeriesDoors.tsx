@@ -47,7 +47,7 @@ const DOORS: Record<SiteLang, Door[]> = {
     {
       series: ['wykreslanki-jezykowe'],
       label: 'Nauka języków obcych',
-      description: 'Hiszpański, angielski i niemiecki — słówka i zwroty w wykreślankach',
+      description: 'Hiszpański, angielski i niemiecki w wykreślankach, a do tego japońskie pismo w 24 dni',
       href: '/pl/wykreslanki-jezykowe',
       photo: '/mockups/pl-wykreslanki-jezykowe.webp',
     },

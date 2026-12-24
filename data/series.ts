@@ -87,9 +87,9 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
   {
     id: 'wykreslanki-jezykowe',
     text: {
-      pl: { name: 'Nauka języków obcych', description: 'Wykreślanki językowe: słówka i zwroty z hiszpańskiego, angielskiego i niemieckiego, utrwalane przez zabawę.' },
-      de: { name: 'Znajdź, zakreśl, zapamiętaj', description: 'Sprach-Suchrätsel für Polnischsprachige: englische und deutsche Vokabeln spielerisch lernen.' },
-      en: { name: 'Znajdź, zakreśl, zapamiętaj', description: 'Language word searches for Polish speakers: English and German vocabulary through play.' },
+      pl: { name: 'Nauka języków obcych', description: 'Wykreślanki ze słówkami i zwrotami z hiszpańskiego, angielskiego i niemieckiego oraz zeszyt do nauki japońskiego pisma.' },
+      de: { name: 'Znajdź, zakreśl, zapamiętaj', description: 'Sprachen lernen für Polnischsprachige: Suchrätsel mit spanischen, englischen und deutschen Vokabeln und ein Übungsheft für die japanische Schrift.' },
+      en: { name: 'Znajdź, zakreśl, zapamiętaj', description: 'Language books for Polish speakers: word searches with Spanish, English and German vocabulary, and a workbook for Japanese writing.' },
     },
   },
   {
