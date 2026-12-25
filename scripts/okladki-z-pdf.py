@@ -67,12 +67,12 @@ COVERS = {
 # Twarde okładki: skrypty okładek środkują przód nie na tekturze bez zawiasu,
 # tylko bliżej grzbietu - wycięcie przesuwa się o tyle w lewo (cale), żeby
 # napisy stały na środku (Kate 2026-12-09: „krzywo wycięte”).
-# 103 (okladka_prezent.py): karta od zawiasu + 0,06" do krawędzi − 0,6" → 0,27".
+# 103 (okladka_prezent_neun_kdp.py): blok 3×3 prawie na środku tektury bez zawiasu → 0,06".
 # Planery (okladka_100_marzen.py, okladka_kluska_5lat.py): prawy margines o 0,2"
 # większy → 0,1".
 SHIFT = {
-    'sudoku-grossdruck-103': 0.27,
-    'large-print-sudoku-103': 0.27,
+    'sudoku-grossdruck-103': 0.06,
+    'large-print-sudoku-103': 0.06,
     'nasze-100-marzen': 0.1,
     'dziennik-na-5-lat': 0.1,
     'planer-budzetu-domowego': 0.12,
