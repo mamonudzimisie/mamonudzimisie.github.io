@@ -103,9 +103,9 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
   {
     id: 'planery',
     text: {
-      pl: { name: 'Planery i dzienniki', description: 'Do wypełniania własną ręką: na pięć lat wspomnień, na sto wspólnych marzeń, na przeczytane książki, na domowy budżet, a także zeszyt do ładnego pisma.' },
-      de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher: fünf Jahre Erinnerungen, hundert gemeinsame Träume, ein Lesetagebuch, ein Haushaltsplaner und ein Kalligrafie-Übungsheft.' },
-      en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals: five years of memories, a hundred shared dreams, a reading journal, a household budget planner and a calligraphy workbook.' },
+      pl: { name: 'Planery i dzienniki', description: 'Do wypełniania własną ręką: na pięć lat wspomnień, na sto wspólnych marzeń, na przeczytane książki, na domowy budżet, na głowę pełną myśli, a także zeszyt do ładnego pisma.' },
+      de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher: fünf Jahre Erinnerungen, hundert gemeinsame Träume, ein Lesetagebuch, ein Haushaltsplaner, ein ADHS-Planer und ein Kalligrafie-Übungsheft.' },
+      en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals: five years of memories, a hundred shared dreams, a reading journal, a household budget planner, an ADHD planner and a calligraphy workbook.' },
     },
   },
 ];

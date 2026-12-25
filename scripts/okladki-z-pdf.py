@@ -59,6 +59,7 @@ COVERS = {
     'na-marginesie': ('Planery/Na_Marginesie', ('twarda', 6.197, 9.236, 8 / 25.4)),
     # 7 × 10", grzbiet 0,5"
     'planer-budzetu-domowego': ('Planery/Kluska_Budzet_Domowy', ('twarda', 7.197, 10.236)),
+    'planer-adhd': ('Planery/Kluska_Planer_ADHD', ('twarda', 7.197, 10.236)),
     'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
     'meine-ersten-wortsuchratsel-stufe-1': ('Meine_Ersten_Wortsuchraetsel/Stufe1', LETTER),
     'meine-ersten-wortsuchratsel-stufe-2': ('Meine_Ersten_Wortsuchraetsel/Stufe2', LETTER),
@@ -76,6 +77,7 @@ SHIFT = {
     'nasze-100-marzen': 0.1,
     'dziennik-na-5-lat': 0.1,
     'planer-budzetu-domowego': 0.12,
+    'planer-adhd': 0.12,
 }
 
 

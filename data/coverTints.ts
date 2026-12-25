@@ -21,6 +21,7 @@ export const COVER_TINTS: Record<string, string> = {
   '/covers/nasze-100-marzen.webp': '#F4ECE3',
   '/covers/nonogramy-zakodowane-obrazki-1.webp': '#ECF3E5',
   '/covers/piec-liter.webp': '#F3EDE5',
+  '/covers/planer-adhd.webp': '#F2EEE6',
   '/covers/planer-budzetu-domowego.webp': '#EBF0E8',
   '/covers/spanish-word-search-beginner.webp': '#ECE6F2',
   '/covers/spanish-word-search-intermediate.webp': '#E2EEF5',
