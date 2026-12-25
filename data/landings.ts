@@ -217,7 +217,7 @@ export const landings: Landing[] = [
       },
       {
         q: 'Eignen sich die Sudoku-Bücher für Einsteiger?',
-        a: 'Ja. Band 100 beginnt mit leichten Rätseln und einer kurzen Anleitung, die Geschenkausgabe erklärt die Lösungsmethoden Schritt für Schritt mit Abbildungen.',
+        a: 'Ja. Band 100 beginnt mit leichten Rätseln und einer kurzen Anleitung. Die Geschenkausgabe hat keine Anleitung, beginnt aber ebenfalls mit 50 leichten Rätseln.',
       },
       {
         q: 'Sind Lösungen enthalten?',

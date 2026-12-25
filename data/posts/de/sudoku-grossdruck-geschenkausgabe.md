@@ -39,19 +39,19 @@ Eine 3 sieht dann nicht mehr aus wie eine 8, und die Augen machen auch abends l�
 
 Die Rätsel werden von vorne nach hinten schwerer:
 
-- **Leicht (1–50):** Dafür reichen die zwei Grundmethoden. Gut für den Einstieg, auch wenn man lange nicht mehr gerätselt hat.
-- **Mittel (51–100):** Hier lohnt es sich, Ziffern auszuschließen und auf Paare zu achten.
-- **Schwer (101–150):** Für Geübte, mit Dreiergruppen, versteckten Paaren und X-Wing.
+- **Leicht (1–50):** Hier genügt genaues Hinsehen. Gut für den Einstieg, auch wenn man lange nicht mehr gerätselt hat.
+- **Mittel (51–100):** Weniger Ziffern sind vorgegeben, und ab und zu muss man eine Möglichkeit ausschließen.
+- **Schwer (101–150):** Für Geübte. Hier helfen Ausschließen, Paare und kleine Bleistiftnotizen.
 
 Wer bei den leichten anfängt, kommt ganz von selbst bei den schweren an, und es wird unterwegs nie langweilig.
 
-## Mit Anleitung und allen Lösungen
+## Klassiker zum Einstieg, Lösungen am Ende
 
-Vorne im Buch erklärt eine bebilderte Anleitung die Regeln und die Lösungsmethoden Schritt für Schritt, von den Grundlagen bis zu X-Wing. Jedes Rätsel hat genau eine Lösung und lässt sich allein mit Logik lösen. Raten muss man nie.
+Jede Stufe beginnt mit einem Zitat: Lichtenberg bei „Leicht“, Goethe bei „Mittel“ und „Schwer“. Und wer alle 150 Rätsel geschafft hat, wird von Schiller belohnt. Jedes Rätsel hat genau eine Lösung und lässt sich allein mit Logik lösen. Raten muss man nie.
 
 Hinten im Buch stehen die Lösungen aller 150 Rätsel, vier pro Seite. Zum Nachprüfen, oder wenn man doch mal einen kleinen Schubs braucht.
 
-![Die Anleitung im Buch: Regeln und Lösungsmethoden Schritt für Schritt, mit Abbildungen](/blog/sudoku-geschenkausgabe-anleitung.webp)
+![Zwei Seiten aus dem Buch, „Leicht“ und „Schwer“, mit Zitaten von Lichtenberg und Goethe](/blog/sudoku-geschenkausgabe-zitate.webp)
 
 ## Für wen passt das Buch?
 
@@ -59,7 +59,7 @@ Hinten im Buch stehen die Lösungen aller 150 Rätsel, vier pro Seite. Zum Nachp
 - Für alle, die sich eine **Pause ohne Bildschirm** gönnen wollen, nur mit Bleistift und vielleicht einem Kaffee.
 - Für alle, die ihren Kopf gern **regelmäßig ein bisschen fordern**.
 
-Lieber etwas Günstigeres? Unser **Band 100** hat 120 Rätsel (leicht und mittel) im gleichen großen Druck, nur als Taschenbuch und ohne Widmungsseite.
+Lieber etwas Günstigeres? Unser **Band 100** hat 120 Rätsel (leicht und mittel) im gleichen großen Druck, dazu eine kurze Anleitung für den Anfang, nur als Taschenbuch und ohne Widmungsseite.
 
 {{ksiazki sudoku-grossdruck-103 sudoku-grossdruck-100}}
 

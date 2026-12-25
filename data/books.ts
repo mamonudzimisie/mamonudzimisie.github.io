@@ -914,12 +914,12 @@ export const books: Book[] = [
     lang: 'de',
     edition: 'sudoku-103',
     description:
-      'Ein Geschenk für alle, die gern knobeln: 150 Sudoku-Rätsel in großer, gut lesbarer Schrift, in einem festen Hardcover. Nur zwei Rätsel pro Seite – jedes Gitter ist 11 cm breit, die Kästchen messen 1,2 cm, so bleibt viel Platz für Notizen mit dem Bleistift. Gleich auf der ersten Seite ist Platz für eine persönliche Widmung mit den Zeilen „Für“ und „Von“. Drei Stufen mit je 50 Rätseln, von leicht bis schwer, und eine bebilderte Anleitung, die die Lösungsmethoden Schritt für Schritt erklärt – bis hin zu Paaren, Dreiergruppen und X-Wing.',
+      'Ein Geschenk für alle, die gern knobeln: 150 Sudoku-Rätsel in großer, gut lesbarer Schrift, in einem festen Hardcover. Nur zwei Rätsel pro Seite – jedes Gitter ist 11 cm breit, die Kästchen messen 1,2 cm, so bleibt viel Platz für Notizen mit dem Bleistift. Gleich auf der ersten Seite ist Platz für eine persönliche Widmung mit den Zeilen „Für“ und „Von“. Drei Stufen mit je 50 Rätseln, von leicht bis schwer. Jede Stufe beginnt mit einem Zitat, von Lichtenberg oder Goethe, und alle Lösungen stehen hinten im Buch.',
     features: [
       '150 Sudoku-Rätsel in drei Stufen: je 50 leichte, mittlere und schwere',
       'Großdruck: Gitter 11 cm breit, zwei Rätsel pro Seite',
       'Festes Hardcover mit Widmungsseite',
-      'Bebilderte Anleitung und alle Lösungen am Ende des Buches',
+      'Alle Lösungen am Ende des Buches, vier pro Seite',
     ],
     coverImage: '/covers/sudoku-grossdruck-103.webp',
     amazonUrl: 'https://www.amazon.de/dp/839839014X',
@@ -933,7 +933,7 @@ export const books: Book[] = [
     seo: {
       title: 'Sudoku Großdruck Geschenkausgabe – 150 Rätsel im Hardcover',
       description:
-        '150 Sudoku-Rätsel in großer Schrift, leicht bis schwer, im festen Hardcover mit Widmungsseite. Bebilderte Anleitung und alle Lösungen. Ein Geschenk für Oma und Opa.',
+        '150 Sudoku-Rätsel in großer Schrift, leicht bis schwer, im festen Hardcover mit Widmungsseite. Alle Lösungen hinten im Buch. Ein Geschenk für Oma und Opa.',
     },
   },
   {
@@ -1056,12 +1056,12 @@ export const books: Book[] = [
     lang: 'en',
     edition: 'sudoku-103',
     description:
-      'A gift for anyone who loves a good puzzle: 150 Sudoku puzzles printed in large, easy-to-read digits, in a sturdy hardcover. The cells are a fifth larger than in a typical Sudoku, so writing in them is comfortable — no magnifying glass, no squinting. The first page is left for your dedication: fill in “For” and “From”, and the book becomes a personal gift. Three levels of 50 puzzles each, from easy to hard, and an illustrated introduction that explains the methods step by step.',
+      'A gift for anyone who loves a good puzzle: 150 Sudoku puzzles printed in large, easy-to-read digits, in a sturdy hardcover. The cells are a fifth larger than in a typical Sudoku, so writing in them is comfortable — no magnifying glass, no squinting. The first page is left for your dedication: fill in “For” and “From”, and the book becomes a personal gift. There are three levels of 50 puzzles each, from easy to hard. Each level opens with a short quote, from Lewis Carroll or Arthur Conan Doyle, and all the solutions are at the back.',
     features: [
       '150 unique Sudoku puzzles in three levels: 50 easy, 50 medium, 50 hard',
       'Large print: 11 cm (4.3 in) grids, two per page',
       'Sturdy hardcover with a dedication page at the front',
-      'Illustrated introduction to the methods; complete solutions at the back',
+      'Complete solutions at the back of the book, four per page',
     ],
     coverImage: '/covers/large-print-sudoku-103.webp',
     amazonUrl: 'https://www.amazon.com/dp/8398390158',
@@ -1075,7 +1075,7 @@ export const books: Book[] = [
     seo: {
       title: 'Large Print Sudoku Gift Edition – 150 Puzzles in Hardcover',
       description:
-        '150 large print Sudoku puzzles, easy, medium and hard, in a sturdy hardcover with a dedication page. Illustrated introduction and full solutions. A gift for Grandma or Grandpa.',
+        '150 large print Sudoku puzzles, easy, medium and hard, in a sturdy hardcover with a dedication page. Full solutions at the back. A gift for Grandma or Grandpa.',
     },
   },
   {
