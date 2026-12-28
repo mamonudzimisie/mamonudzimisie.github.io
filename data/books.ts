@@ -939,8 +939,6 @@ export const books: Book[] = [
     },
   },
   {
-    // Czeka na publikację w KDP. Gdy będzie ASIN: wpisać amazonUrl
-    // (https://www.amazon.de/dp/…), poprawić publishedAt, usunąć comingSoon.
     slug: 'suetterlin-lesen-und-schreiben-lernen',
     publishedAt: '2026-12-28',
     author: 'Magdalena Fuhrmann',
@@ -961,8 +959,7 @@ export const books: Book[] = [
       'Alle Lösungen und das Alphabet auf einer Seite zum Heraustrennen',
     ],
     coverImage: '/covers/suetterlin-lesen-und-schreiben-lernen.webp',
-    amazonUrl: '',
-    comingSoon: true,
+    amazonUrl: 'https://www.amazon.de/dp/B0HY34FQQ3',
     featured: true,
     formatInches: '8,5 × 11 Zoll',
     pageCount: 136,

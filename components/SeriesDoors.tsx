@@ -89,6 +89,14 @@ const DOORS: Record<SiteLang, Door[]> = {
       href: '/de/raetsel-grossdruck',
       photo: '/mockups/de-raetsel-grossdruck.webp',
     },
+    {
+      // Na razie jedna książka w serii — drzwi prowadzą prosto do niej.
+      series: ['handschrift'],
+      label: 'Schreiben & Handschrift',
+      description: 'Sütterlin lesen und schreiben lernen — die alte Schulschrift aus Omas Briefen',
+      href: '/de/books/suetterlin-lesen-und-schreiben-lernen',
+      photo: '/mockups/de-handschrift.webp',
+    },
   ],
   en: [
     {

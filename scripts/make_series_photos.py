@@ -31,6 +31,7 @@ DOORS = {
     'pl-planery': ('pl', ['planery'], '#EEE7DD'),
     'de-suchraetsel-fuer-kinder': ('de', ['meine-ersten-wortsuchratsel'], '#EFE6D6'),
     'de-raetsel-grossdruck': ('de', ['sudoku-duzy-druk', 'wykreslanki-tematyczne'], '#E9E4DA'),
+    'de-handschrift': ('de', ['handschrift'], '#E9E4DA'),
     'en-large-print-sudoku': ('en', ['sudoku-duzy-druk'], '#E9E4DA'),
     'en-sudoku-variants': ('en', ['lamiglowki-logiczne'], '#E8E6DF'),
     'en-spanish-word-search': ('en', ['spanish-word-search'], '#EFE6D6'),
