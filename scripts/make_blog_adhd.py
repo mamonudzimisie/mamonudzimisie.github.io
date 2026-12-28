@@ -34,7 +34,7 @@ def tick(img, x, y):
                              fill=PEN, width=round(1.7 * S), joint='curve')
 
 
-def day(top3=('wysłać fakturę', 'zadzwonić do dentysty', 'kupić karmę dla kota')):
+def day(top3=('skończyć raport', 'ugotować obiad na dwa dni', 'zrobić zakupy na cały tydzień')):
     img = render(18)
     ring(img, 111, 78, 21)
     put(img, [(515, 88, '12.01'), (92, 191, top3[0]), (92, 235, top3[1]), (92, 280, top3[2])], 13)

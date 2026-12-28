@@ -24,7 +24,7 @@ To nie jest lista zadań. Większości z tych rzeczy nie zrobisz dzisiaj i nie m
 
 Długa lista przytłacza, zanim zrobisz cokolwiek. Wybierz z niej najwyżej trzy rzeczy na dziś. Jeśli zostanie ci czas, dopiszesz czwartą.
 
-![Początek strony dnia: trzy najważniejsze rzeczy, faktura i telefon do dentysty odhaczone, karma dla kota jeszcze nie](/blog/planer-adhd-trzy-rzeczy.webp)
+![Początek strony dnia: trzy najważniejsze rzeczy, raport i obiad na dwa dni odhaczone, zakupy na cały tydzień jeszcze nie](/blog/planer-adhd-trzy-rzeczy.webp)
 
 A w trudny dzień? Wtedy wystarczy **jedna mała rzecz**. Taki plan też się liczy.
 
