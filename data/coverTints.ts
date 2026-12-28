@@ -34,6 +34,7 @@ export const COVER_TINTS: Record<string, string> = {
   '/covers/sudoku-grossdruck-100.webp': '#F1EEE7',
   '/covers/sudoku-grossdruck-103.webp': '#E3E7F5',
   '/covers/sudoku-mini-600.webp': '#E5F3EB',
+  '/covers/suetterlin-lesen-und-schreiben-lernen.webp': '#F0EDE8',
   '/covers/tak-bylo-w-prl-u.webp': '#F5EEE2',
   '/covers/tory-kolejowe.webp': '#F4EFE3',
   '/covers/weihnachts-wortsuchratsel.webp': '#E6F1EC',

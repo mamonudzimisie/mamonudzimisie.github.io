@@ -143,6 +143,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       'nauka-jezykow': 'Sprachen lernen',
       'obrazki-logiczne': 'Nonogramme',
       planery: 'Planer & Tagebücher',
+      pismo: 'Schreiben & Handschrift',
       inne: 'Rätsel',
     },
     langNames: {
@@ -213,6 +214,7 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       'nauka-jezykow': 'Language learning',
       'obrazki-logiczne': 'Nonograms',
       planery: 'Planners & journals',
+      pismo: 'Handwriting',
       inne: 'Puzzles',
     },
     langNames: {

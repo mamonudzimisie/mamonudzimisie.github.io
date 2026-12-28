@@ -9,6 +9,7 @@ export type BookCategory =
   | 'nauka-jezykow'
   | 'obrazki-logiczne'
   | 'planery'
+  | 'pismo'
   | 'inne';
 
 export type BookAudience = 'dzieci' | 'dorosli' | 'duzy-druk';
@@ -99,6 +100,7 @@ export const CATEGORY_LABELS: Record<BookCategory, string> = {
   'nauka-jezykow': 'Nauka języków',
   'obrazki-logiczne': 'Obrazki logiczne',
   planery: 'Planery i dzienniki',
+  pismo: 'Nauka pisma',
   inne: 'Łamigłówki',
 };
 
@@ -934,6 +936,42 @@ export const books: Book[] = [
       title: 'Sudoku Großdruck Geschenkausgabe – 150 Rätsel im Hardcover',
       description:
         '150 Sudoku-Rätsel in großer Schrift, leicht bis schwer, im festen Hardcover mit Widmungsseite. Alle Lösungen hinten im Buch. Ein Geschenk für Oma und Opa.',
+    },
+  },
+  {
+    // Czeka na publikację w KDP. Gdy będzie ASIN: wpisać amazonUrl
+    // (https://www.amazon.de/dp/…), poprawić publishedAt, usunąć comingSoon.
+    slug: 'suetterlin-lesen-und-schreiben-lernen',
+    publishedAt: '2026-12-28',
+    author: 'Magdalena Fuhrmann',
+    title: 'Sütterlin lesen und schreiben lernen',
+    subtitle: 'Übungsheft für die alte deutsche Schrift',
+    ageRange: 'Dorośli',
+    category: 'pismo',
+    series: 'handschrift',
+    audience: 'dorosli',
+    lang: 'de',
+    description:
+      'Was steht in Omas Briefen? Vielleicht liegen auch bei Ihnen noch Briefe der Großeltern in einer Schublade, ein Poesiealbum oder ein Kochbuch mit handgeschriebenen Rezepten. Vieles davon ist in Sütterlin geschrieben, der Schrift, die in Deutschland vielerorts von 1915 bis 1941 in der Schule gelernt wurde. Dieses Übungsheft führt Sie Schritt für Schritt durch das ganze Alphabet: Sie fahren die Buchstaben nach, schreiben sie selbst und lesen nach jeder Gruppe gleich die ersten Wörter. Später lesen Sie Postkarten, Rezepte, Briefe und Einträge aus dem Kirchenbuch. Vorkenntnisse brauchen Sie nicht.',
+    features: [
+      'Alle Klein- und Großbuchstaben mit Schreibweg: Anfangspunkt, Pfeile und Reihenfolge',
+      'Über 30 Lesestücke: Postkarten, Briefe, Rezepte, ein Schulzeugnis, ein Haushaltsbuch, Einträge aus dem Kirchenbuch',
+      'Langes s, rundes s und ß verständlich erklärt',
+      'Sprichwörter, Dichterworte, Rätsel und Wortsuche in Sütterlin',
+      'Alle Lösungen und das Alphabet auf einer Seite zum Heraustrennen',
+    ],
+    coverImage: '/covers/suetterlin-lesen-und-schreiben-lernen.webp',
+    amazonUrl: '',
+    comingSoon: true,
+    featured: true,
+    formatInches: '8,5 × 11 Zoll',
+    pageCount: 136,
+    samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/suetterlin-lesen-und-schreiben-lernen/${n}.webp`),
+    seo: {
+      title: 'Sütterlin lesen und schreiben lernen – Übungsheft',
+      description:
+        'Sütterlin lernen mit Übungsheft: alle Buchstaben mit Schreibweg, über 30 Lesestücke von der Postkarte bis zum Kirchenbuch, Rätsel und alle Lösungen. Für Erwachsene, ohne Vorkenntnisse.',
+      keywords: ['Sütterlin lernen', 'Sütterlin Übungsheft', 'alte deutsche Schrift lesen', 'altdeutsche Schrift', 'Omas Briefe lesen', 'Ahnenforschung'],
     },
   },
   {

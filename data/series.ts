@@ -15,7 +15,8 @@ export type BookSeries =
   | 'nonogramy'
   | 'lamiglowki-slowne'
   | 'spanish-word-search'
-  | 'planery';
+  | 'planery'
+  | 'handschrift';
 
 type SeriesText = { name: string; description: string };
 
@@ -106,6 +107,14 @@ export const SERIES: { id: BookSeries; text: Record<SiteLang, SeriesText> }[] = 
       pl: { name: 'Planery i dzienniki', description: 'Do wypełniania własną ręką: na pięć lat wspomnień, na sto wspólnych marzeń, na przeczytane książki, na domowy budżet, na głowę pełną myśli, a także zeszyt do ładnego pisma.' },
       de: { name: 'Planery i dzienniki', description: 'Polnische Ausfüll-Tagebücher: fünf Jahre Erinnerungen, hundert gemeinsame Träume, ein Lesetagebuch, ein Haushaltsplaner, ein ADHS-Planer und ein Kalligrafie-Übungsheft.' },
       en: { name: 'Planery i dzienniki', description: 'Polish fill-in journals: five years of memories, a hundred shared dreams, a reading journal, a household budget planner, an ADHD planner and a calligraphy workbook.' },
+    },
+  },
+  {
+    id: 'handschrift',
+    text: {
+      pl: { name: 'Schreiben & Handschrift', description: 'Niemieckie zeszyty do nauki pisma dla dorosłych — na początek Sütterlin, dawne pismo szkolne z listów dziadków.' },
+      de: { name: 'Schreiben & Handschrift', description: 'Übungshefte für Erwachsene — zum Start Sütterlin, die alte Schulschrift aus den Briefen der Großeltern.' },
+      en: { name: 'Schreiben & Handschrift', description: 'German handwriting workbooks for adults — starting with Sütterlin, the old school script found in grandparents’ letters.' },
     },
   },
 ];
