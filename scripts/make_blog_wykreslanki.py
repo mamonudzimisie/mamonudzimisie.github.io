@@ -17,7 +17,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from make_og import NAVY, body, display
+from make_og import NAVY, body
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public/blog'
@@ -27,6 +27,11 @@ INK = '#2E2A26'
 # Zakreślacze: stonowane, z jednej rodziny ciepłych pasteli.
 MARKERS = ['#F7D774', '#A9D8B8', '#F4B6A6', '#AFCFEA', '#F3C58F', '#CDBFE6']
 LEVEL_COLORS = {'5_6': '#3FA66B', '7_9': '#E8793C', '13_PLUS': '#2D3A8C'}
+
+
+def display(size):
+    """Nagłówki Nunito Black (Baloo 2 zakazany)."""
+    return body(size, 'Black')
 
 
 # ---------- drobne elementy ----------

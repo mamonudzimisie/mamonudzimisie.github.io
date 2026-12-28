@@ -9,7 +9,7 @@ image: /blog/wykreslanki-dla-dzieci-miniatura.webp
 Wykreślanki to jedna z najprostszych łamigłówek: w siatce liter poukrywane są słowa, które trzeba znaleźć i zakreślić.
 Kiedy dziecko szuka wyrazów, dzieje się znacznie więcej, niż mogłoby się wydawać!
 
-![Wykreślanka „W zoo” w trakcie rozwiązywania – zakreślone słowa TYGRYS, PANDA, ZEBRA i LEW, obok kredki i książki z serii „Znajdź słówko!”](/blog/wykreslanki-dla-dzieci.webp)
+![Wykreślanka „W zoo” w trakcie rozwiązywania – zakreślone słowa TYGRYS, PANDA, ZEBRA i LEW, obok ołówek i tytuł „Wykreślanki dla dzieci”](/blog/wykreslanki-dla-dzieci.webp)
 
 Chwila spokoju dla rodzica to tylko jedna z korzyści. Nie bez powodu wykreślanki tak często goszczą w gabinetach logopedów i nauczycieli wczesnoszkolnych. Co takiego dają wykreślanki **dziecku**?
 
@@ -53,6 +53,8 @@ Zwróć uwagę na kilka rzeczy:
 - **Rozwiązania na końcu** – przydają się, gdy jakieś słówko ukryło się zbyt dobrze.
 
 ![Rozwiązane plansze z serii „Znajdź słówko!”: siatka 8×8 dla dzieci 5–6 lat (słowa poziomo i pionowo), 13×13 dla 7–9 lat (także po skosie) i 17×17 dla nastolatków (we wszystkich kierunkach)](/blog/wykreslanki-poziomy-trudnosci.webp)
+
+Nie wiesz, od czego zacząć? Zobacz, [jak dobrać poziom wykreślanek dla 5-, 7- i 10-latka](/pl/blog/wykreslanki-jaki-poziom-dla-dziecka). Jest tam też krótki test do rozwiązania z dzieckiem.
 
 ## Seria „Znajdź słówko!” – wykreślanki po polsku dla dzieci
 

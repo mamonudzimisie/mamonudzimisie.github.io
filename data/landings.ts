@@ -98,6 +98,7 @@ export const landings: Landing[] = [
     linksHeading: 'Przeczytaj też',
     links: [
       { href: '/pl/materialy', label: 'Darmowe wykreślanki do druku dla dzieci 5–7 lat' },
+      { href: '/pl/blog/wykreslanki-jaki-poziom-dla-dziecka', label: 'Jakie wykreślanki dla 5-, 7- i 10-latka? Jak dobrać poziom' },
       { href: '/pl/blog/wykreslanki-dla-dzieci', label: 'Wykreślanki dla dzieci – 6 powodów, dla których warto po nie sięgnąć' },
       { href: '/pl/blog/dziecko-nie-lubi-czytac', label: 'Jak pomóc dziecku, które nie lubi czytać – 5 zabaw z literami' },
       { href: '/pl/blog/lamiglowki-na-prezent-mikolajki-swieta', label: 'Łamigłówki na prezent na Mikołajki i pod choinkę' },
