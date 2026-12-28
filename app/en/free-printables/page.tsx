@@ -4,9 +4,9 @@ import { SITE_URL } from '@/lib/site';
 import DownloadsGrid from '@/components/DownloadsGrid';
 import { pageTitle } from '@/lib/seo';
 
-const TITLE = 'Free Printable Killer Sudoku and Large Print Sudoku';
+const TITLE = 'Free Printable Spanish Word Search and Sudoku';
 const DESCRIPTION =
-  'Free printable puzzles: easy Killer Sudoku with a starter guide, and large print sudoku with big grids and big digits. PDFs with full solutions for home, senior centres and clubs.';
+  'Free printable puzzles: a Spanish word search for beginners with English translations, easy Killer Sudoku and large print sudoku. PDFs with full solutions for home, classrooms and clubs.';
 
 export const metadata: Metadata = {
   title: pageTitle(TITLE),
@@ -27,7 +27,7 @@ export default function FreePrintablesPage() {
         <h1 className="font-display text-3xl font-800 text-navy sm:text-4xl">Free printables</h1>
         <p className="mt-3 max-w-2xl leading-relaxed text-ink/70">
           Want to see whether our puzzles are for you? Download a free set, print it at home and
-          grab a pencil. Feel free to copy it for family, friends, a senior centre or a club.
+          grab a pencil. Feel free to copy it for family, friends, a classroom, a senior centre or a club.
         </p>
 
         <DownloadsGrid sets={downloadSetsEn} lang="en" />

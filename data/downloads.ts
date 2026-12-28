@@ -18,7 +18,7 @@ export type DownloadVariant = {
   bookLabel?: string; // tekst linku do książki (domyślnie „książka dla dzieci N lat” / „the full book for beginners”)
 };
 
-export type DownloadGroup = 'nonograms' | 'sudoku' | 'kids';
+export type DownloadGroup = 'nonograms' | 'sudoku' | 'kids' | 'spanish';
 
 export type DownloadSet = {
   slug: string;
@@ -162,14 +162,33 @@ export const downloadSets: DownloadSet[] = [
 // Free printables for the English section (/en/free-printables). The sudoku
 // pack is assembled by ~/AmazonKDP/word-search/books/Sudoku/_www/assemble_free_sudoku.py
 // (new puzzles - none of them is in any of the books).
+// The Spanish pack: ~/AmazonKDP/word-search/books/Nauka_Jezykow/Hiszpanski/Spanish_Word_Search/_www/assemble_free_spanish.py.
 export const downloadSetsEn: DownloadSet[] = [
+  {
+    slug: 'free-printable-spanish-word-search',
+    title: 'Spanish Word Search',
+    description:
+      '6 easy puzzles with 60 everyday words and their English meanings, a pronunciation guide, a vocabulary test and solutions.',
+    group: 'spanish',
+    isNew: true,
+    post: { href: '/en/blog/spanish-word-search-learn-spanish-the-fun-way', label: 'How to learn with a word search' },
+    variants: [
+      {
+        level: 'Beginner',
+        note: 'Family, colors, animals, food, the house and the beach',
+        pdf: '/free-printables/free-printable-spanish-word-search.pdf',
+        pages: 11,
+        bookSlug: 'spanish-word-search-beginner',
+        bookLabel: 'the book',
+      },
+    ],
+  },
   {
     slug: 'free-printable-killer-sudoku',
     title: 'Killer Sudoku',
     description:
       'Sudoku with sums in cages. The rules with a picture, three techniques to start, 6 easy puzzles and solutions.',
     group: 'sudoku',
-    isNew: true,
     post: { href: '/en/blog/what-is-killer-sudoku', label: 'Rules and the rule of 45' },
     variants: [
       {
