@@ -463,7 +463,7 @@ export const landings: Landing[] = [
           'Hiragana i katakana w 24 dni: dla młodzieży i dorosłych, którzy zaczynają japoński od zera. Oba alfabety kreska po kresce, 42 wykreślanki, ponad 900 słówek z polskim znaczeniem, powtórki i test końcowy.',
           'Hiszpański w wykreślankach: dla początkujących (A1–A2) i dla tych, którzy chcą odświeżyć hiszpański sprzed lat. 70 wykreślanek, 1120 słów z polskim tłumaczeniem pod planszą, rzeczowniki z rodzajnikiem, hiszpański z Hiszpanii. Poręczny format na wakacje.',
           'Hiszpański w wykreślankach. Tom 2: dla średnio zaawansowanych (A2–B1). 88 wykreślanek i 1408 nowych słów, ani jednego z tomu 1: praca, mieszkanie, zdrowie, media, podróże, sztuka i przyroda.',
-          'Angielski – czasowniki nieregularne: dla młodzieży i dorosłych. 184 czasowniki (120 podstawowych i 64 zaawansowane) w 40 wykreślankach, 5 poziomów od wyszukiwania form do zdań z lukami w Past Simple i Present Perfect.',
+          'Angielski – czasowniki nieregularne: dla młodzieży i dorosłych. 184 czasowniki (120 podstawowych i 64 zaawansowane) w 40 wykreślankach, 2 poziomy po 5 części, od wyszukiwania form do zdań z lukami w Past Simple i Present Perfect.',
           'Niemiecki – słownictwo biznesowe: dla osób na poziomie C1–C2. 32 wykreślanki i 576 zdań z lukami w pięciu częściach: słownictwo specjalistyczne, Funktionsverbgefüge, korespondencja, umowy i negocjacje, idiomy i fałszywi przyjaciele.',
         ],
       },

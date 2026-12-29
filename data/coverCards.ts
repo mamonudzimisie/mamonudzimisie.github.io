@@ -46,7 +46,7 @@ export const COVER_SIZES: Record<string, { w: number; h: number }> = {
   '/covers/znajdz-slowko-poziom-sredni-7-9.webp': { w: 850, h: 1101 },
   '/covers/znajdz-slowko-poziom-trudny-10.webp': { w: 850, h: 1101 },
   '/covers/znajdz-slowko-swieta.webp': { w: 850, h: 1100 },
-  '/covers/znajdz-zakresl-zapamietaj-angielski-czasowniki.webp': { w: 850, h: 1100 },
+  '/covers/znajdz-zakresl-zapamietaj-angielski-czasowniki.webp': { w: 850, h: 1101 },
   '/covers/znajdz-zakresl-zapamietaj-niemiecki-biznesowy.webp': { w: 850, h: 1100 },
 };
 

@@ -20,6 +20,8 @@ export type Puzzle = {
 
 // Bez Q, V, X — w polskich słowach ich nie ma, a w siatce rzucałyby się w oczy.
 const FILL = 'AĄBCĆDEĘFGHIJKLŁMNŃOÓPRSŚTUWYZŹŻ';
+// Plansza ze słowami angielskimi ({{wykreslanka-en …}}): bez polskich liter.
+const FILL_EN = 'ABCDEFGHIKLMNOPRSTUWY';
 
 function hashString(text: string): number {
   let h = 2166136261;
@@ -57,7 +59,7 @@ function countOccurrences(grid: string[][], word: string[]): number {
   return count;
 }
 
-export function buildPuzzle(title: string, rawWords: string[]): Puzzle {
+export function buildPuzzle(title: string, rawWords: string[], english = false): Puzzle {
   const words = rawWords.map((w) => Array.from(w.normalize('NFC').toLocaleUpperCase('pl')));
   const longest = Math.max(...words.map((w) => w.length));
   const totalLetters = words.reduce((sum, w) => sum + w.length, 0);
@@ -101,7 +103,7 @@ export function buildPuzzle(title: string, rawWords: string[]): Puzzle {
       }
       if (!ok) continue;
 
-      const fill = Array.from(FILL);
+      const fill = Array.from(english ? FILL_EN : FILL);
       for (const line of grid) {
         for (let c = 0; c < size; c++) {
           if (line[c] === '') line[c] = fill[Math.floor(random() * fill.length)];

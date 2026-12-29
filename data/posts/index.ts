@@ -79,12 +79,13 @@ function renderMarkdown(content: string, lang: PostLang): { html: string; puzzle
   const withBooks = content.replace(/^\{\{ksiazki[ \t]+([^}\n]+)\}\}[ \t]*$/gm, (_, slugs: string) =>
     `\n${renderBookCards(slugs.trim().split(/\s+/), lang)}\n`,
   );
-  // {{wykreslanka Temat: SŁOWO SŁOWO …}} → interaktywna plansza.
+  // {{wykreslanka Temat: SŁOWO SŁOWO …}} → interaktywna plansza;
+  // {{wykreslanka-en …}} to samo dla słów angielskich.
   const puzzles: Puzzle[] = [];
   const withPuzzles = withBooks.replace(
-    /^\{\{wykreslanka[ \t]+([^:}\n]+):([^}\n]+)\}\}[ \t]*$/gm,
-    (_, title: string, words: string) => {
-      puzzles.push(buildPuzzle(title.trim(), words.trim().split(/\s+/)));
+    /^\{\{wykreslanka(-en)?[ \t]+([^:}\n]+):([^}\n]+)\}\}[ \t]*$/gm,
+    (_, english: string | undefined, title: string, words: string) => {
+      puzzles.push(buildPuzzle(title.trim(), words.trim().split(/\s+/), Boolean(english)));
       return `\n<div data-puzzle="${puzzles.length - 1}"></div>\n`;
     },
   );

@@ -1272,7 +1272,8 @@ export const books: Book[] = [
     features: [
       '184 czasowniki: 120 podstawowych i 64 zaawansowane',
       '40 wykreślanek na rozkładówkach – plansza po lewej, zadania po prawej',
-      '5 poziomów – od wyszukiwania form do zdań z lukami',
+      '2 poziomy po 5 części – od wyszukiwania form do zdań z lukami',
+      'Czasowniki ułożone rodzinami i 40 angielskich powiedzeń',
       '2 testy „Sprawdź się!”, tabela wszystkich form i rozwiązania',
     ],
     coverImage: '/covers/znajdz-zakresl-zapamietaj-angielski-czasowniki.webp',

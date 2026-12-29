@@ -39,6 +39,7 @@ COVERS = {
     'sudoku-mini-600': ('Sudoku/600-Mini-Latwy/pl', MINI),
     'sudoku-300-zagadek-200': ('Sudoku/200-Klasyczny-LatwyTrudny/pl', LETTER),
     'sudoku-300-puzzles-200': ('Sudoku/200-Klasyczny-LatwyTrudny/en', LETTER),
+    'znajdz-zakresl-zapamietaj-angielski-czasowniki': ('Nauka_Jezykow/Angielski/Angielski_Czasowniki', LETTER),
     'hiszpanski-w-wykreslankach-a1-a2': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki', MINI),
     'hiszpanski-w-wykreslankach-tom-2-a2-b1': ('Nauka_Jezykow/Hiszpanski/Hiszpanski_Wykreslanki_A2_B1', MINI),
     'hiragana-i-katakana-w-24-dni': ('Nauka_Jezykow/Japonski/Kana_24_Dni', LETTER),
