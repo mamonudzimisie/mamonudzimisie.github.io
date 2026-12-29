@@ -12,7 +12,7 @@ Zbliżenia zamiast całych stron, żeby tekst był czytelny na blogu.
 Strony renderowane z PDF-ów książek (wymaga pdftoppm).
 
 Uruchomienie: python3 scripts/make_blog_spanish_word_search.py [1 2 3]
-(numery tomów, których grafiki odświeżyć; bez argumentów wszystkie. Tomy 2 i 3:
+(numery tomów, których grafiki odświeżyć; bez argumentów wszystkie. Tom 3:
 strony i wycinki sprzed przebudowy 29.12.2026 - sprawdzić przed użyciem.)
 """
 
@@ -145,7 +145,7 @@ def main():
              'spanish-word-search-solutions.webp', max_w=1200)
     if 2 in vols:
         # Falsos amigos (#71)
-        save(framed([region(render(2, 74, 220), 0.672, 0.92, margin=0, threshold=250)],
+        save(framed([region(render(2, 75, 220), 0.622, 0.842, margin=0, threshold=250)],
                     'Volume 2: false friends – embarazada is not “embarrassed”'),
              'spanish-word-search-false-friends.webp')
     if 3 in vols:

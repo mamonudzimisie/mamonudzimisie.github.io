@@ -619,7 +619,7 @@ export const landings: Landing[] = [
         heading: 'How do the volumes differ?',
         bullets: [
           'Volume 1, Beginner (A1–A2): 1,431 everyday words in 87 puzzles — people, daily life, nature, food, home and city, free time. Words run forwards, down and diagonally, never backwards. Under every puzzle there is a phrase to say out loud.',
-          'Volume 2, Intermediate (A2–B1): 1,461 new words in 84 puzzles — work and study, health, travel, the news, technology — plus false friends and look-alikes. Words also run diagonally upward.',
+          'Volume 2, Intermediate (A2–B1): 1,461 new words in 84 puzzles — work and study, health, travel, the news, technology — plus false friends and look-alikes. Words also run diagonally upward, and under every puzzle there is a phrase to say out loud.',
           'Volume 3, Verbs (A2–B1): 1,256 verb forms in 78 puzzles, tense by tense. The clue gives the meaning and the verb, and you work out the form you are looking for. Words run in all 8 directions.',
         ],
       },

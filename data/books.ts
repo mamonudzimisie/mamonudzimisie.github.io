@@ -1475,12 +1475,15 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'en',
     description:
-      'The next step after the basics: 1,461 new Spanish words. The list under each grid gives the Spanish word with its English meaning, nouns with their article – el éxito · success. Find the word in the grid, circle it and say it out loud. When the page is done, cover the Spanish and test yourself. That small effort is what moves a word from "I\'ve seen it" to "I know it". Spanish of Spain with American English translations.',
+      'The next step after the basics: 1,461 new Spanish words. The list under each grid gives the Spanish word with its English meaning, nouns with their article – el éxito · success. Find the word in the grid, circle it and say it out loud. Then say the sentence in the box: ¿Me haces un favor? · Can you do me a favor? When the page is done, cover the Spanish and test yourself. That small effort is what moves a word from "I\'ve seen it" to "I know it". Spanish of Spain with American English translations; where Latin America uses another word, a note under the list often tells you.',
     features: [
       '84 themed word searches, one per page',
       '1,461 new words for work and study, health, travel, the news, technology and society',
       'Tricky words: false friends (embarazada, éxito, constipado), look-alikes and opposites',
+      '84 “Say it!” phrases, one under every puzzle, for the pharmacy, the office, the road',
+      'Latin American words where they differ: el neumático → la llanta',
       'Articles on every noun (el / la)',
+      'A page of word endings and pronunciation at the front and a short test at the end',
       'Words also run diagonally upward; complete solutions at the back',
     ],
     coverImage: '/covers/spanish-word-search-intermediate.webp',
@@ -1488,7 +1491,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8.5 × 11 in',
     pageCount: 104,
-    sampleStart: 3,
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-intermediate/${n}.webp`),
     seo: {
       title: 'Spanish Word Search – Intermediate (A2–B1), 84 Puzzles',

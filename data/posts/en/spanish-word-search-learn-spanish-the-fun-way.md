@@ -44,7 +44,7 @@ The books form a ladder. Start with the one that fits you and move up when it ge
 
 **Volume 1 – Beginner (A1–A2).** 87 puzzles and 1,431 everyday words in six parts: people, everyday life, nature, food, home and city, and free time. Words run forwards, down and diagonally, never backwards, so you can focus on the Spanish rather than on hunting. Under every puzzle there is one “Say it!” phrase you can really use, like *¿Tienes hermanos?* (Do you have any brothers or sisters?), and a short note when Latin America uses another word. The book opens with a page on pronunciation and ends with a quick test.
 
-**Volume 2 – Intermediate (A2–B1).** 84 puzzles and 1,461 *new* words, with no repeats from Volume 1: society, work and study, health, travel, media and technology. One part is all about **false friends**, the words that look English but aren't. *Embarazada* means pregnant, not embarrassed, and *constipado* is just a cold.
+**Volume 2 – Intermediate (A2–B1).** 84 puzzles and 1,461 *new* words, with no repeats from Volume 1: society, work and study, health, travel, media and technology. One part is all about **false friends**, the words that look English but aren't. *Embarazada* means pregnant, not embarrassed, and *constipado* is just a cold. Here too every puzzle has its “Say it!” phrase, and a page at the front shows the word endings you can almost guess: *-ción* is *-tion*, *-dad* is *-ty*.
 
 ![The word list from the puzzle "False Friends 1" in Volume 2: actual · current, constipado · having a cold, embarazada · pregnant, molestar · to bother and more](/blog/spanish-word-search-false-friends.webp)
 
