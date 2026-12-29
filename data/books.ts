@@ -1436,12 +1436,15 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'en',
     description:
-      'Learn Spanish the fun way. Every page of this book is one everyday topic: the family, the kitchen, the weather, the airport, the market. Under each grid you get the list of words with their English meanings, nouns with their articles – la madre · mother. Find the Spanish word in the grid, circle it, say it out loud. By the end of the page you have read, found and said every word on it. The vocabulary is the Spanish of Spain (el coche, el ordenador, el móvil), with American English translations.',
+      'Learn Spanish the fun way. Every page of this book is one everyday topic: the family, the kitchen, the weather, the airport, the market. Under each grid you get the list of words with their English meanings, nouns with their articles – la madre · mother. Find the Spanish word in the grid, circle it, say it out loud. By the end of the page you have read, found and said every word on it – and you have a whole sentence to use: ¿Tienes hermanos? · Do you have any brothers or sisters? The vocabulary is the Spanish of Spain (el coche, el ordenador, el móvil), with American English translations; where Latin America uses another word, a note under the list tells you.',
     features: [
       '87 themed word searches, one per page, with big, clear 15 × 15 grids',
       '1,431 Spanish words for daily life, each with its English translation',
+      '87 “Say it!” phrases, one under every puzzle, for the hotel, the café, the doctor, the station',
+      'Latin American words where they differ: el coche → el carro',
       'Articles on every noun (el / la), so you learn the gender with the word',
       'Real Spanish spelling: accents and ñ stay in the grid',
+      'A pronunciation page at the front and a short test at the end',
       'Words run forwards, down and diagonally – never backwards; complete solutions at the back',
     ],
     coverImage: '/covers/spanish-word-search-beginner.webp',
@@ -1449,7 +1452,7 @@ export const books: Book[] = [
     featured: false,
     formatInches: '8.5 × 11 in',
     pageCount: 108,
-    sampleStart: 3,
+    sampleStart: 2,
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/spanish-word-search-beginner/${n}.webp`),
     seo: {
       title: 'Spanish Word Search for Beginners (A1–A2) – 87 Puzzles',

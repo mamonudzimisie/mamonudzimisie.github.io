@@ -11,10 +11,13 @@
 Zbliżenia zamiast całych stron, żeby tekst był czytelny na blogu.
 Strony renderowane z PDF-ów książek (wymaga pdftoppm).
 
-Uruchomienie: python3 scripts/make_blog_spanish_word_search.py
+Uruchomienie: python3 scripts/make_blog_spanish_word_search.py [1 2 3]
+(numery tomów, których grafiki odświeżyć; bez argumentów wszystkie. Tomy 2 i 3:
+strony i wycinki sprzed przebudowy 29.12.2026 - sprawdzić przed użyciem.)
 """
 
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -125,28 +128,32 @@ def save(img, name, max_w=1600):
 
 
 def main():
+    vols = {int(a) for a in sys.argv[1:]} or {1, 2, 3}
     save(series_image(), 'spanish-word-search-series.webp')
-    # cała zagadka tomu 1 (#50 At the Café): nagłówek, siatka, lista — bez numeru strony
-    save(framed([region(render(1, 53, 150), 0.03, 0.92)],
-                'One topic per page · 15 × 15 grid · words with English meanings'),
-         'spanish-word-search-page.webp', max_w=1200)
-    # zbliżenie listy (tom 1, #1 Family)
-    save(framed([region(render(1, 4, 220), 0.672, 0.92, margin=0, threshold=250)],
-                'Every noun comes with its article: la madre · mother'),
-         'spanish-word-search-word-list.webp')
-    # Falsos amigos (tom 2, #71)
-    save(framed([region(render(2, 74, 220), 0.672, 0.92, margin=0, threshold=250)],
-                'Volume 2: false friends – embarazada is not “embarrassed”'),
-         'spanish-word-search-false-friends.webp')
-    # tom 3: strona gramatyki (góra) + lista form pod zagadką
-    grammar = region(render(3, 5, 200), 0.03, 0.50, margin=30)
-    forms = region(render(3, 6, 200), 0.672, 0.92, margin=0, threshold=250)
-    save(framed([grammar, forms], 'Volume 3: a short grammar page, then the forms to find'),
-         'spanish-word-search-verbs.webp')
-    # rozwiązania tomu 1: tytuł i pierwszy rząd miniatur
-    save(framed([region(render(1, 91, 170), 0.03, 0.382, margin=20)],
-                'Complete solutions at the back of every book'),
-         'spanish-word-search-solutions.webp', max_w=1200)
+    if 1 in vols:
+        # cała zagadka (#50 At the Café): nagłówek, siatka, lista, „Say it!” — bez numeru strony
+        save(framed([region(render(1, 54, 150), 0.03, 0.94)],
+                    'One topic per page · words with English meanings · a phrase to say'),
+             'spanish-word-search-page.webp', max_w=1200)
+        # zbliżenie listy (#1 Family)
+        save(framed([region(render(1, 5, 220), 0.622, 0.805, margin=0, threshold=250)],
+                    'Every noun comes with its article: la madre · mother'),
+             'spanish-word-search-word-list.webp')
+        # rozwiązania: tytuł i pierwszy rząd miniatur
+        save(framed([region(render(1, 92, 170), 0.03, 0.382, margin=20)],
+                    'Complete solutions at the back of every book'),
+             'spanish-word-search-solutions.webp', max_w=1200)
+    if 2 in vols:
+        # Falsos amigos (#71)
+        save(framed([region(render(2, 74, 220), 0.672, 0.92, margin=0, threshold=250)],
+                    'Volume 2: false friends – embarazada is not “embarrassed”'),
+             'spanish-word-search-false-friends.webp')
+    if 3 in vols:
+        # strona gramatyki (góra) + lista form pod zagadką
+        grammar = region(render(3, 5, 200), 0.03, 0.50, margin=30)
+        forms = region(render(3, 6, 200), 0.672, 0.92, margin=0, threshold=250)
+        save(framed([grammar, forms], 'Volume 3: a short grammar page, then the forms to find'),
+             'spanish-word-search-verbs.webp')
 
 
 if __name__ == '__main__':

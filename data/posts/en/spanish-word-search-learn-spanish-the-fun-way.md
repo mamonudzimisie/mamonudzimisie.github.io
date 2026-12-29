@@ -18,7 +18,7 @@ That's the idea behind our new series, **Spanish Word Search**, also known as *L
 
 Every puzzle is one everyday topic: the family, the kitchen, the weather, the airport, the café. At the top there's a 15 × 15 grid, and underneath a list of the words to find, **each one with its English meaning**.
 
-![A full puzzle page from Volume 1: "#50 At the Café · En la cafetería", with the letter grid and the list of words with English translations](/blog/spanish-word-search-page.webp)
+![A full puzzle page from Volume 1: "#50 At the Café · En la cafetería", with the letter grid, the list of words with English translations and the “Say it!” phrase ¿Nos sentamos en la terraza?](/blog/spanish-word-search-page.webp)
 
 1. **Read** the word and its meaning: *el cortado · espresso with milk*.
 2. **Find** it in the grid and circle it.
@@ -42,7 +42,7 @@ We wrote the word lists from scratch, with learners in mind, not just puzzle fan
 
 The books form a ladder. Start with the one that fits you and move up when it gets easy.
 
-**Volume 1 – Beginner (A1–A2).** 87 puzzles and 1,431 everyday words in six parts: people, everyday life, nature, food, home and city, and free time. Words run forwards, down and diagonally, never backwards, so you can focus on the Spanish rather than on hunting.
+**Volume 1 – Beginner (A1–A2).** 87 puzzles and 1,431 everyday words in six parts: people, everyday life, nature, food, home and city, and free time. Words run forwards, down and diagonally, never backwards, so you can focus on the Spanish rather than on hunting. Under every puzzle there is one “Say it!” phrase you can really use, like *¿Tienes hermanos?* (Do you have any brothers or sisters?), and a short note when Latin America uses another word. The book opens with a page on pronunciation and ends with a quick test.
 
 **Volume 2 – Intermediate (A2–B1).** 84 puzzles and 1,461 *new* words, with no repeats from Volume 1: society, work and study, health, travel, media and technology. One part is all about **false friends**, the words that look English but aren't. *Embarazada* means pregnant, not embarrassed, and *constipado* is just a cold.
 
