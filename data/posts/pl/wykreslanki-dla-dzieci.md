@@ -67,7 +67,7 @@ Właśnie z myślą o tym przygotowaliśmy serię **Znajdź słówko!**. To wykr
 ### Od jakiego wieku dziecko może rozwiązywać wykreślanki?
 
 Proste wykreślanki z krótkimi słowami sprawdzają się zwykle u dzieci, które znają już litery i zaczynają samodzielnie czytać. Starsze dzieci mogą sięgać po większe siatki i trudniejsze kierunki.
-W serii „Znajdź słówko!” znajdziesz propozycję dla dzieci od lat pięciu.
+W serii [„Znajdź słówko!”](/pl/wykreslanki-dla-dzieci) znajdziesz propozycję dla dzieci od lat pięciu.
 
 ### Czy wykreślanki są dobre dla dzieci uczących się polskiego za granicą?
 

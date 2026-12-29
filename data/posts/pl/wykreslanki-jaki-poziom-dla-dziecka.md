@@ -64,6 +64,6 @@ Krowa, lew, dinozaur, astronauta i faraon z obrazka na górze pochodzą z nowych
 
 {{ksiazki znajdz-slowko-poziom-latwy znajdz-slowko-poziom-latwy-6-7 znajdz-slowko-poziom-sredni-7-9 znajdz-slowko-poziom-trudny-10 znajdz-slowko-poziom-ekspert-13}}
 
-Okładki zmieniły się niedawno, więc w sklepie możesz jeszcze trafić na starą. Poziom i liczba wykreślanek są takie same.
+Okładki zmieniły się niedawno, więc w sklepie możesz jeszcze trafić na starą. Poziom i liczba wykreślanek są takie same. Wszystkie poziomy i tom świąteczny są też na stronie [Wykreślanki dla dzieci](/pl/wykreslanki-dla-dzieci).
 
 A jeśli zastanawiasz się, co właściwie dziecko ma z takiego szukania słów, zajrzyj do wpisu o [6 powodach, dla których warto dać mu wykreślankę](/pl/blog/wykreslanki-dla-dzieci).

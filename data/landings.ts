@@ -15,6 +15,7 @@ export type LandingSection = {
 export type Landing = {
   lang: SiteLang;
   slug: string; // adres: /<lang>/<slug>
+  navLabel: string; // krótka nazwa do stopki i linku na stronie książki
   seoTitle: string; // bez „| ZALKA BOOKS” — dokleja go layout
   seoDescription: string;
   eyebrow: string;
@@ -38,6 +39,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'wykreslanki-dla-dzieci',
+    navLabel: 'Wykreślanki dla dzieci',
     seoTitle: 'Wykreślanki dla dzieci 5, 6, 7 lat i starszych',
     seoDescription:
       'Wykreślanki dla dzieci od 5 do 13 lat: pięć poziomów serii Znajdź słówko!, tom świąteczny i darmowe plansze do druku. Jak dobrać poziom do wieku i umiejętności czytania.',
@@ -107,6 +109,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'sudoku-dla-seniorow',
+    navLabel: 'Sudoku dla seniorów',
     seoTitle: 'Sudoku dla seniorów – duży druk, trzy poziomy',
     seoDescription:
       'Sudoku dużym drukiem dla seniorów i osób ze słabszym wzrokiem: dwie zagadki na stronę, plansza 11 cm, trzy poziomy od rozgrzewki po bardzo trudne. Jak wybrać tom.',
@@ -173,6 +176,7 @@ export const landings: Landing[] = [
   {
     lang: 'de',
     slug: 'raetsel-grossdruck',
+    navLabel: 'Rätsel im Großdruck',
     seoTitle: 'Rätselbücher im Großdruck – Sudoku und Wortsuche',
     seoDescription:
       'Rätselbücher in großer, gut lesbarer Schrift: Sudoku Großdruck in zwei Stufen, als Geschenkausgabe im Hardcover, und Weihnachts-Wortsuchrätsel. Ein Geschenk für Oma und Opa.',
@@ -238,6 +242,7 @@ export const landings: Landing[] = [
   {
     lang: 'en',
     slug: 'large-print-sudoku',
+    navLabel: 'Large print sudoku',
     seoTitle: 'Large Print Sudoku for Seniors – four books, every level',
     seoDescription:
       'Large print sudoku books for seniors and anyone with tired eyes: two puzzles per page, 11 cm (4.3 in) grids, levels from warm-up to very hard, plus a hardcover gift edition.',
@@ -304,6 +309,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'wykreslanki-tematyczne',
+    navLabel: 'Wykreślanki tematyczne',
     seoTitle: 'Wykreślanki tematyczne dla dorosłych – prezent dla pasjonata',
     seoDescription:
       'Wykreślanki dla dorosłych wokół jednej pasji: Tak było w PRL-u! i Cała babcia dużym drukiem, Wielki połów dla wędkarza, Zdobywca Szczytów dla miłośnika gór. Pomysł na prezent.',
@@ -348,6 +354,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'sudoku',
+    navLabel: 'Książki z sudoku',
     seoTitle: 'Książki z sudoku – duży druk, mini, Killer i warianty',
     seoDescription:
       'Wszystkie nasze książki z sudoku w jednym miejscu: Sudoku dużym drukiem dla seniorów, klasyczne sudoku w czterech poziomach, Sudoku mini do kieszeni i Killer Sudoku.',
@@ -436,6 +443,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'wykreslanki-jezykowe',
+    navLabel: 'Nauka języków',
     seoTitle: 'Nauka języków: wykreślanki i zeszyt do japońskiego',
     seoDescription:
       'Wykreślanki do nauki języków: hiszpańskie słówka A1–B1 z tłumaczeniem, 184 angielskie czasowniki nieregularne i niemiecki biznesowy. Do tego hiragana i katakana w 24 dni.',
@@ -484,6 +492,7 @@ export const landings: Landing[] = [
   {
     lang: 'de',
     slug: 'suchraetsel-fuer-kinder',
+    navLabel: 'Suchrätsel für Kinder',
     seoTitle: 'Suchrätsel für Kinder ab 5 – Meine ersten Wortsuchrätsel',
     seoDescription:
       'Wortsuchrätsel für Kinder von 5 bis 7 Jahren: zwei Stufen mit je 60 Rätseln und 12 Bildern zum Ausmalen. Große Buchstaben, vertraute Wörter – Lesenlernen mit Spaß.',
@@ -534,6 +543,7 @@ export const landings: Landing[] = [
   {
     lang: 'en',
     slug: 'sudoku-variants',
+    navLabel: 'Sudoku & variants',
     seoTitle: 'Sudoku Variants – Classic Sudoku, Killer Sudoku and Kakuro',
     seoDescription:
       'Classic sudoku in four levels, Killer Sudoku for beginners and Kakuro cross-sum puzzles. How the variants differ, where to start and which book to choose.',
@@ -592,6 +602,7 @@ export const landings: Landing[] = [
   {
     lang: 'en',
     slug: 'spanish-word-search',
+    navLabel: 'Spanish word search',
     seoTitle: 'Spanish Word Search Books – Vocabulary and Verbs',
     seoDescription:
       'Three Spanish word search books for English speakers: beginner vocabulary (A1–A2), intermediate vocabulary (A2–B1) and verb conjugation. How they work and where to start.',
@@ -649,6 +660,7 @@ export const landings: Landing[] = [
   {
     lang: 'pl',
     slug: 'planery',
+    navLabel: 'Planery i dzienniki',
     seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat',
     seoDescription:
       'Dzienniki do wypełniania: Dziennik na 5 lat z pytaniem na każdy dzień, Nasze 100 marzeń dla dwojga, dziennik czytelniczy Na marginesie, Planer budżetu domowego, Planer ADHD i zeszyt Kaligrafia.',
@@ -692,6 +704,15 @@ export const landings: Landing[] = [
     ],
   },
 ];
+
+// Strony docelowe, na których jest dana książka (także w grupach).
+export function landingsWithBook(lang: SiteLang, bookSlug: string): Landing[] {
+  return landings.filter(
+    (landing) =>
+      landing.lang === lang &&
+      [landing.bookSlugs, ...(landing.bookGroups ?? []).map((group) => group.bookSlugs)].some((slugs) => slugs.includes(bookSlug)),
+  );
+}
 
 export function getLanding(lang: SiteLang, slug: string): Landing {
   const landing = landings.find((l) => l.lang === lang && l.slug === slug);

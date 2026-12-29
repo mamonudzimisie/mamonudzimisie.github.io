@@ -58,7 +58,7 @@ Jeśli ktoś woli pisać niż rozwiązywać, mamy dwa dzienniki w twardej oprawi
 - **Dziecko 6–7 lat** → Znajdź słówko! 6–7 lat albo Moje pierwsze sudoku
 - **Dziecko 7–9 lat** → Znajdź słówko! 7–9 lat albo Znajdź słówko! Święta
 - **Dziecko 10+ i nastolatek** → Znajdź słówko! 10+ albo 13+
-- **Babcia i dziadek** → Sudoku dużym drukiem, na początek nr 100
+- **Babcia i dziadek** → [Sudoku dużym drukiem](/pl/sudoku-dla-seniorow), na początek nr 100
 - **Fan sudoku** → Killer Sudoku albo Nonogramy
 - **Do paczki** → Sudoku mini
 - **Wędkarz** → Wielki połów
@@ -66,4 +66,4 @@ Jeśli ktoś woli pisać niż rozwiązywać, mamy dwa dzienniki w twardej oprawi
 - **Mama, przyjaciółka, ktoś, kto lubi pisać** → Dziennik na 5 lat
 - **Para** → Nasze 100 marzeń
 
-Każdą książkę możesz obejrzeć od środka na jej stronie, żeby łatwiej trafić z poziomem.
+Każdą książkę możesz obejrzeć od środka na jej stronie, żeby łatwiej trafić z poziomem. Jeśli wybierasz dla dziecka, pomoże też strona [Wykreślanki dla dzieci](/pl/wykreslanki-dla-dzieci).

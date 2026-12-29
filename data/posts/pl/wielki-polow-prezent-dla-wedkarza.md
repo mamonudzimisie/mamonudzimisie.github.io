@@ -59,4 +59,6 @@ Format 145 × 205 mm, poręczny jak pudełko z przynętami, więc książka zmie
 
 Najlepszy prezent dla wędkarza to oczywiście dobre branie. Tego niestety nie da się zapakować. „Wielki połów” da się, i to tak, że zmieści się w mikołajkowym bucie.
 
+A jeśli szukasz prezentu także dla kogoś, kto nie łowi, zajrzyj do serii [Wykreślanki tematyczne](/pl/wykreslanki-tematyczne).
+
 Połamania kija!

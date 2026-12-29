@@ -36,7 +36,7 @@ Między planszami czekają **32 ciekawostki** z rysunkami. Kilka na zachętę:
 
 ## Dla kogo?
 
-Dla każdego, kto pamięta tamte czasy, i dla każdego, kto słyszał o nich od rodziców i dziadków. To dobry prezent na urodziny, imieniny, Dzień Babci i Dziadka albo pod choinkę. Najlepiej działa w duecie: jedna osoba szuka słów, druga opowiada, jak to było z tą kolejką po pomarańcze.
+Dla każdego, kto pamięta tamte czasy, i dla każdego, kto słyszał o nich od rodziców i dziadków. To dobry prezent na urodziny, imieniny, Dzień Babci i Dziadka albo pod choinkę. Najlepiej działa w duecie: jedna osoba szuka słów, druga opowiada, jak to było z tą kolejką po pomarańcze. Inne książki dla dorosłych wokół jednego tematu znajdziesz w serii [Wykreślanki tematyczne](/pl/wykreslanki-tematyczne).
 
 ## Gdzie kupić?
 

@@ -53,4 +53,6 @@ Góry nie uciekną. Ale zanim znów założysz buty trekkingowe, możesz rozgrza
 
 Do zobaczenia na szlaku – tym prawdziwym i tym z liter!
 
+Książki na inne tematy, od wędkarstwa po PRL, znajdziesz w serii [Wykreślanki tematyczne](/pl/wykreslanki-tematyczne).
+
 Zajrzyj też na nasz [Instagram](https://www.instagram.com/zalkabooks_com/) – pokazujemy tam nowe książki, zanim trafią na półki.

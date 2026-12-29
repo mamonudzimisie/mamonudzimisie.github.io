@@ -79,6 +79,6 @@ Jeśli darmowe plansze Ci się spodobały, w książce jest ich **150**, ułożo
 - **Duży druk**: format prawie A4, dwie plansze na stronę, pola 14 mm, sumy w klatkach 14 pt, cyfry startowe 21 pt. Jest miejsce na ołówkowe notatki.
 - **Pełne rozwiązania** na końcu książki.
 
-To dobry prezent dla kogoś, kto zna sudoku na pamięć i szuka czegoś nowego – albo dla siebie, na długie jesienne wieczory.
+To dobry prezent dla kogoś, kto zna sudoku na pamięć i szuka czegoś nowego – albo dla siebie, na długie jesienne wieczory. Klasyczne sudoku, także dużym drukiem, znajdziesz na stronie [Książki z sudoku](/pl/sudoku).
 
 {{ksiazki killer-sudoku-400}}

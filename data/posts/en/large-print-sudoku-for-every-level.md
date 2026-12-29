@@ -63,7 +63,7 @@ There are no beginner puzzles here. Numbers 1–60 are hard and 61–120 are ver
 - If you can finish a newspaper puzzle marked "easy", try Set 100.
 - If "medium" puzzles don't give you much trouble, go for Set 101.
 
-In Sets 101 and 102 the level is printed above each grid.
+In Sets 101 and 102 the level is printed above each grid. All our large print books, including the hardcover gift edition, are on the [Large Print Sudoku for Seniors](/en/large-print-sudoku) page.
 
 {{ksiazki large-print-sudoku-102 large-print-sudoku-100 large-print-sudoku-101}}
 

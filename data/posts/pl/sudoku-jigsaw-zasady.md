@@ -61,6 +61,6 @@ Możesz je drukować i kopiować do domu, klubu, świetlicy czy szkoły.
 
 ## Co dalej?
 
-Jeśli lubisz sudoku z dodatkową regułą, spróbuj też Killer Sudoku – [zasady i darmowe plansze są w osobnym wpisie](/pl/blog/czym-jest-killer-sudoku).
+Jeśli lubisz sudoku z dodatkową regułą, spróbuj też Killer Sudoku – [zasady i darmowe plansze są w osobnym wpisie](/pl/blog/czym-jest-killer-sudoku). Wszystkie nasze tomy zebraliśmy na stronie [Książki z sudoku](/pl/sudoku).
 
 {{ksiazki killer-sudoku-400}}

@@ -65,4 +65,4 @@ Na początek wystarczy 5–10 minut. Ważniejsza od długości jest regularnoś�
 
 ### Od jakiego poziomu wykreślanek zacząć?
 
-Jeśli dziecko dopiero poznaje litery, wybierz poziom najłatwiejszy (5–6 lat). Jeśli zna już alfabet i zaczyna składać słowa, sprawdzi się poziom łatwy (6–7 lat). Na stronie każdej książki możesz zajrzeć do środka i porównać plansze.
+Jeśli dziecko dopiero poznaje litery, wybierz poziom najłatwiejszy (5–6 lat). Jeśli zna już alfabet i zaczyna składać słowa, sprawdzi się poziom łatwy (6–7 lat). Na stronie każdej książki możesz zajrzeć do środka i porównać plansze. Wszystkie poziomy opisujemy na stronie [Wykreślanki dla dzieci](/pl/wykreslanki-dla-dzieci).

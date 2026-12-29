@@ -9,6 +9,7 @@ import BookCard from '@/components/BookCard';
 import { COVER_TINTS } from '@/data/coverTints';
 import { thumbCover } from '@/data/coverCards';
 import { seriesText } from '@/data/series';
+import { landingsWithBook } from '@/data/landings';
 import JsonLd from '@/components/JsonLd';
 import { breadcrumbJsonLd, organizationRef } from '@/lib/jsonld';
 
@@ -18,6 +19,8 @@ const TRUST: Record<SiteLang, string> = {
   de: 'Sicher bei Amazon kaufen · Versand und Rückgabe über Amazon',
   en: 'Secure checkout on Amazon · shipping and returns by Amazon',
 };
+
+const SEE_ALSO: Record<SiteLang, string> = { pl: 'Zobacz też', de: 'Siehe auch', en: 'See also' };
 
 const RELATED_TITLE: Record<SiteLang, string> = {
   pl: 'Może Ci się też spodobać',
@@ -67,6 +70,8 @@ function isSmallFormat(formatInches: string) {
 
 export default function BookDetail({ book, siteLang }: { book: Book; siteLang: SiteLang }) {
   const t = CATALOG_STRINGS[siteLang];
+  // Strony docelowe z tą książką; bez tej, do której już prowadzi link serii.
+  const landingLinks = landingsWithBook(siteLang, book.slug).filter((landing) => landing.slug !== book.series);
   const levelLinks = book.forWhom
     ? (
         [
@@ -118,6 +123,8 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
               alt={t.card.coverAlt(book.title)}
               fill
               unoptimized
+              // Największy obraz pierwszego ekranu — bez lazy, z preloadem.
+              priority
               className="object-cover"
             />
             <span
@@ -291,6 +298,23 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
               </p>
             )}
           </div>
+
+          {landingLinks.length > 0 && (
+            <p className="mt-8 text-sm text-ink/70">
+              {SEE_ALSO[siteLang]}:{' '}
+              {landingLinks.map((landing, i) => (
+                <span key={landing.slug}>
+                  {i > 0 && ' · '}
+                  <Link
+                    href={`/${landing.lang}/${landing.slug}`}
+                    className="font-semibold text-navy underline underline-offset-4 hover:text-orange-ink"
+                  >
+                    {landing.navLabel}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
 
           <Link
             href={`/${siteLang}/books`}

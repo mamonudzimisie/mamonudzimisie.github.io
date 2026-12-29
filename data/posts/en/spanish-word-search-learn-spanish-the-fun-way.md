@@ -63,7 +63,7 @@ Stuck on a word? The answers are at the back, six grids to a page, with every wo
 - **Teachers and homeschoolers** looking for a calm, screen-free activity for vocabulary review.
 - **Word search fans** who'd like their favourite pastime to teach them something.
 
-The books are 8.5 × 11 in (about A4), with large, clear grids and plenty of room to circle. They also make a nice small gift for anyone who has just signed up for a Spanish class.
+The books are 8.5 × 11 in (about A4), with large, clear grids and plenty of room to circle. They also make a nice small gift for anyone who has just signed up for a Spanish class. You can compare the three volumes on our [Spanish Word Search books](/en/spanish-word-search) page.
 
 {{ksiazki spanish-word-search-beginner spanish-word-search-intermediate spanish-word-search-verbs}}
 

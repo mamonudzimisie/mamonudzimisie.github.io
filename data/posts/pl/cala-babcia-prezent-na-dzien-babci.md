@@ -69,4 +69,4 @@ Format 145 × 205 mm, 106 stron, miękka oprawa. Książka jest poręczna i lekk
 
 ## Na koniec
 
-Babcia i tak wie najlepiej, czego potrzebuje. My stawiamy na herbatę, wygodny fotel i 600 słów do znalezienia. A jeśli w tym roku prezent ma być także dla dziadka, zajrzyj do wykreślanek dla wędkarza [„Wielki połów”](/pl/blog/wielki-polow-prezent-dla-wedkarza).
+Babcia i tak wie najlepiej, czego potrzebuje. My stawiamy na herbatę, wygodny fotel i 600 słów do znalezienia. A jeśli w tym roku prezent ma być także dla dziadka, zajrzyj do wykreślanek dla wędkarza [„Wielki połów”](/pl/blog/wielki-polow-prezent-dla-wedkarza). Obie książki należą do serii [Wykreślanki tematyczne](/pl/wykreslanki-tematyczne).

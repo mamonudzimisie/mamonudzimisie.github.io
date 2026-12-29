@@ -57,6 +57,6 @@ That's how we built **Kakuro Puzzle Book for Beginners**:
 
 ![A full 8.5 × 11 in page from Kakuro for Beginners with four Super Easy grids](/blog/kakuro-page.webp)
 
-If you've enjoyed Sudoku for years and fancy something new, or you're looking for a gift for a puzzle lover, this is a gentle way to try Kakuro. Grab a pencil (and an eraser) and start with puzzle 1.
+If you've enjoyed Sudoku for years and fancy something new, or you're looking for a gift for a puzzle lover, this is a gentle way to try Kakuro. Grab a pencil (and an eraser) and start with puzzle 1. Our other number puzzle books are on the [Sudoku and variants](/en/sudoku-variants) page.
 
 {{ksiazki kakuro-puzzle-book-for-beginners}}

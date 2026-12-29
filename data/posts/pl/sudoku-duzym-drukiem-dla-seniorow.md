@@ -73,4 +73,4 @@ W tomach 101 i 102 poziom zagadki jest wydrukowany nad planszą.
 
 Jeśli mama, tata, babcia albo dziadek lubią łamigłówki, każda z tych książek sprawdzi się jako prezent na urodziny, imieniny czy święta. Kiedy nie wiesz, jaki poziom wybrać, bezpieczny jest nr 100: jest wystarczająco łatwy na start, a pod koniec daje już trochę do myślenia. Na zachętę dla kogoś, kto sudoku dopiero chce spróbować, lepszy będzie nr 102.
 
-Wszystkie trzy książki są dostępne na Amazon.pl. Kliknij „Zobacz książkę” przy wybranym tomie, żeby zajrzeć do środka i obejrzeć przykładowe strony.
+Wszystkie trzy książki są dostępne na Amazon.pl. Kliknij „Zobacz książkę” przy wybranym tomie, żeby zajrzeć do środka i obejrzeć przykładowe strony. Porównanie tomów jest też na stronie [Sudoku dla seniorów](/pl/sudoku-dla-seniorow).

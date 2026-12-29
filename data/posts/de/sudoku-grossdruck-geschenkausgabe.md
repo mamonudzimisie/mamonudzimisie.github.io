@@ -63,4 +63,4 @@ Lieber etwas Günstigeres? Unser **Band 100** hat 120 Rätsel (leicht und mittel
 
 {{ksiazki sudoku-grossdruck-103 sudoku-grossdruck-100}}
 
-Beide Bücher gibt es bei Amazon.de. Einfach nach **„Zalka Books“** suchen oder die Links oben nutzen.
+Beide Bücher gibt es bei Amazon.de. Einfach nach **„Zalka Books“** suchen oder die Links oben nutzen. Alle unsere Bücher mit großer Schrift finden Sie auf der Seite [Rätselbücher im Großdruck](/de/raetsel-grossdruck).

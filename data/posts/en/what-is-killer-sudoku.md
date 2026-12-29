@@ -80,6 +80,6 @@ If you liked the free puzzles, the book has **150** of them, arranged so that ge
 - **Large print**: 8.5 × 11 in pages, two grids per page, 14 mm cells, 14 pt cage sums and 21 pt starting digits. There's room for pencil notes.
 - **Complete solutions** at the back of the book.
 
-It makes a good gift for someone who knows Sudoku inside out and wants something new – or a treat for yourself on long winter evenings.
+It makes a good gift for someone who knows Sudoku inside out and wants something new – or a treat for yourself on long winter evenings. You'll find it next to our classic Sudoku and Kakuro books on the [Sudoku and variants](/en/sudoku-variants) page.
 
 {{ksiazki killer-sudoku-400-en}}

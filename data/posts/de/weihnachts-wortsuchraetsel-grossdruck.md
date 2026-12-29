@@ -58,6 +58,6 @@ Am Ende des Buches stehen die Lösungen aller 80 Rätsel, vier pro Seite. Die ge
 
 ## Lieber Zahlen als Buchstaben?
 
-Wer im Advent lieber knobelt, findet bei uns auch **Sudoku im Großdruck**: Band 100 mit 120 leichten und mittleren Rätseln als Taschenbuch und die Geschenkausgabe mit 150 Rätseln im festen Hardcover, mit Widmungsseite.
+Wer im Advent lieber knobelt, findet bei uns auch **Sudoku im Großdruck**: Band 100 mit 120 leichten und mittleren Rätseln als Taschenbuch und die Geschenkausgabe mit 150 Rätseln im festen Hardcover, mit Widmungsseite. Alle unsere Bücher mit großer Schrift finden Sie auf der Seite [Rätselbücher im Großdruck](/de/raetsel-grossdruck).
 
 {{ksiazki sudoku-grossdruck-100 sudoku-grossdruck-103}}
