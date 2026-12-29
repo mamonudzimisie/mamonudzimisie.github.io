@@ -1,24 +1,15 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Inter, Newsreader } from 'next/font/google';
 import './globals.css';
 import { SITE_URL } from '@/lib/site';
 
 // Nagłówki: szeryfowy Newsreader (zmienna grubość, prawdziwa kursywa),
-// tekst: Inter. Oba mają latin-ext, więc polskie i niemieckie znaki są
-// w komplecie. Fraunces odpadł: jego „j” prawie nie schodzi pod linię
+// tekst: Inter. Fraunces odpadł: jego „j” prawie nie schodzi pod linię
 // pisma i w polskich słowach wyglądało jak błąd.
-const newsreader = Newsreader({
-  subsets: ['latin-ext'],
-  style: ['normal', 'italic'],
-  variable: '--font-display',
-  axes: ['opsz'],
-});
-
-const inter = Inter({
-  subsets: ['latin-ext'],
-  variable: '--font-body',
-});
+// Pliki są odchudzone (scripts/make_web_fonts.py) i zadeklarowane w globals.css;
+// od razu ładujemy tylko te, od których zależy pierwszy ekran. Kursywa i polskie
+// znaki doczytują się same, gdy strona ich użyje.
+const PRELOAD_FONTS = ['/fonts/Newsreader-latin.v1.woff2', '/fonts/Inter-latin.v1.woff2'];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -63,7 +54,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pl" className={`${newsreader.variable} ${inter.variable}`}>
+    <html lang="pl">
+      <head>
+        {PRELOAD_FONTS.map((href) => (
+          <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="anonymous" />
+        ))}
+      </head>
       <body className="font-body flex min-h-screen flex-col bg-paper text-ink">
         {children}
         {/* Cloudflare Web Analytics — bez ciasteczek, więc bez zgody na cookies. */}

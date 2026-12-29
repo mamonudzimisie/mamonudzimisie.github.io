@@ -192,6 +192,9 @@ export default function SeriesDoors({ lang }: { lang: SiteLang }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={door.photo}
+          // Mniejsze wersje robi scripts/make_series_photos.py.
+          srcSet={[480, 800].map((w) => `${door.photo!.replace('/mockups/', `/mockups/${w}/`)} ${w}w`).join(', ') + `, ${door.photo} 1200w`}
+          sizes={small ? '(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw' : '(min-width: 1024px) 520px, (min-width: 640px) 45vw, 90vw'}
           alt=""
           loading="lazy"
           className={`-mx-1 aspect-[5/3] w-[calc(100%+0.5rem)] rounded-md object-cover transition duration-500 group-hover:scale-[1.015] ${small ? '-mt-2' : '-mt-3'}`}

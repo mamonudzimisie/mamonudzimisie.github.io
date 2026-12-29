@@ -18,6 +18,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public' / 'mockups'
+SMALL_WIDTHS = (480, 800)
 
 # id pliku: (język strony, serie z data/series.ts, kolor blatu)
 DOORS = {
@@ -134,6 +135,15 @@ def photo(covers, tint):
     return canvas.resize((W // S, H // S), Image.LANCZOS)
 
 
+def small_versions(path):
+    """Wersje na telefon i małe karty: public/mockups/480 i /800 (srcSet w SeriesDoors.tsx)."""
+    im = Image.open(path).convert('RGB')
+    for width in SMALL_WIDTHS:
+        dst = OUT / str(width) / path.name
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        im.resize((width, round(im.height * width / im.width)), Image.LANCZOS).save(dst, quality=84, method=6)
+
+
 def main():
     books = load_books()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -144,6 +154,7 @@ def main():
             continue
         covers = [ROOT / 'public' / b['coverImage'].lstrip('/') for b in chosen]
         photo(covers, tint).save(OUT / f'{door_id}.webp', quality=86)
+        small_versions(OUT / f'{door_id}.webp')
         print(f'{door_id}: {", ".join(b["slug"] for b in chosen)}')
 
 

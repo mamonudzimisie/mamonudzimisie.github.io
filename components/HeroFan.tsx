@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { cardCover } from '@/data/coverCards';
@@ -137,19 +136,19 @@ export default function HeroFan({
         const isFront = d === 0;
         const label = `${book.title} — ${book.subtitle}`;
         const cover = (
-          <Image
-            // Przednia okładka w pełnej rozdzielczości, tylne (częściowo zakryte) w wersji na kartę.
-            src={isFront ? book.coverImage : cardCover(book.coverImage).src}
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            // Przeglądarka sama wybiera wersję 480 lub 850 px (telefonowi zwykle starcza mniejsza).
+            {...cardCover(book.coverImage)}
+            sizes="(min-width: 1024px) 270px, (min-width: 640px) 210px, 200px"
             // Opis także dla okładek z tyłu — czytniki ekranu i tak je pomijają
             // (aria-hidden na kontenerze), a puste alt zgłaszają audyty SEO.
             alt={t.cover(label)}
-            width={600}
-            height={800}
             // Trzy widoczne okładki ładujemy od razu — leniwe ładowanie zostawiało
             // na moment puste miejsca po bokach. Reszta czeka na swoją kolej.
-            {...(isFront
-              ? { priority: true }
-              : { loading: Math.abs(d) <= 1 ? ('eager' as const) : ('lazy' as const) })}
+            loading={Math.abs(d) <= 1 ? 'eager' : 'lazy'}
+            fetchPriority={isFront ? 'high' : 'auto'}
+            decoding="async"
             className="w-full rounded-[7px]"
           />
         );
