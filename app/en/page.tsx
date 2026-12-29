@@ -10,6 +10,7 @@ export const metadata: Metadata = {
       pl: `${SITE_URL}/pl`,
       de: `${SITE_URL}/de`,
       en: `${SITE_URL}/en`,
+      'x-default': `${SITE_URL}/en`,
     },
   },
 };

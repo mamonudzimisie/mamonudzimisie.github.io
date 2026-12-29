@@ -34,8 +34,10 @@ export function websiteJsonLd(lang: Lang) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE_URL}/${lang}#website`,
-    name: SITE_NAMES[lang],
-    url: `${SITE_URL}/${lang}`,
+    // Google bierze nazwę witryny z adresu głównego, a ten pokazuje wersję polską.
+    name: 'ZALKA BOOKS',
+    alternateName: SITE_NAMES[lang],
+    url: lang === 'pl' ? `${SITE_URL}/` : `${SITE_URL}/${lang}`,
     inLanguage: lang,
     publisher: organizationRef,
   };
