@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LangLink from './LangLink';
 import SocialLinks from './SocialLinks';
 import type { SiteLang } from '@/lib/catalog-i18n';
 import { privacyHref, privacyPolicies } from '@/data/privacy';
@@ -116,9 +117,8 @@ export default function SiteFooter({ lang }: { lang: SiteLang }) {
             <ul className="mt-4 space-y-2.5 text-sm">
               {LANGS.map((item) => (
                 <li key={item.lang}>
-                  <Link
-                    href={`/${item.lang}`}
-                    hrefLang={item.lang}
+                  <LangLink
+                    lang={item.lang}
                     aria-current={item.lang === lang ? 'true' : undefined}
                     className={
                       item.lang === lang
@@ -127,7 +127,7 @@ export default function SiteFooter({ lang }: { lang: SiteLang }) {
                     }
                   >
                     {item.label}
-                  </Link>
+                  </LangLink>
                 </li>
               ))}
             </ul>

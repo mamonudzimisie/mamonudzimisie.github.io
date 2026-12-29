@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { rememberLang } from './LangLink';
 import { useEffect, useRef, useState } from 'react';
 
 const LOCALES = [
@@ -69,11 +70,7 @@ export default function LanguageSwitcher({ current }: { current: string }) {
                 onClick={() => {
                   // Zapamiętany wybór ma pierwszeństwo przed językiem przeglądarki
                   // przy następnym wejściu na adres główny (patrz app/page.tsx).
-                  try {
-                    localStorage.setItem('lang', l.code);
-                  } catch {
-                    // tryb prywatny / zablokowane dane strony — trudno
-                  }
+                  rememberLang(l.code);
                   setOpen(false);
                 }}
                 className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-ink/80 hover:bg-ink/5"

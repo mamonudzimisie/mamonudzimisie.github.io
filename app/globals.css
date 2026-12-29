@@ -278,3 +278,14 @@ html[data-nf='en'] .nf-en {
     margin-top: 0.1rem !important;
   }
 }
+
+/* Pasek językowy na adresie głównym — patrz components/LangHint.tsx. */
+.lang-hint-de,
+.lang-hint-en {
+  display: none;
+}
+
+html[data-lang-hint='de'] .lang-hint-de,
+html[data-lang-hint='en'] .lang-hint-en {
+  display: block;
+}
