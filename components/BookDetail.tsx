@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { smallImage } from '@/lib/smallImages';
 import Link from 'next/link';
 import { LANG_LABELS, books, getBookBySlug, isLargePrint, type Book } from '@/data/books';
 import { CATALOG_STRINGS, canonicalBookHref, seriesHref, type SiteLang } from '@/lib/catalog-i18n';
@@ -7,7 +8,7 @@ import { SITE_URL } from '@/lib/site';
 import SamplePreview, { IconEye } from '@/components/SamplePreview';
 import BookCard from '@/components/BookCard';
 import { COVER_TINTS } from '@/data/coverTints';
-import { thumbCover } from '@/data/coverCards';
+import { cardCover, thumbCover } from '@/data/coverCards';
 import { seriesText } from '@/data/series';
 import { landingsWithBook } from '@/data/landings';
 import JsonLd from '@/components/JsonLd';
@@ -118,14 +119,14 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
           style={book.coverAspect ? { aspectRatio: book.coverAspect } : undefined}
         >
           <div className="book-cover-frame absolute inset-0 overflow-hidden rounded-[1px_6px_6px_1px]">
-            <Image
-              src={book.coverImage}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              {...cardCover(book.coverImage)}
+              sizes="(min-width: 1200px) 372px, (min-width: 640px) 36vw, 70vw"
               alt={t.card.coverAlt(book.title)}
-              fill
-              unoptimized
-              // Największy obraz pierwszego ekranu — bez lazy, z preloadem.
-              priority
-              className="object-cover"
+              // Największy obraz pierwszego ekranu — bez lazy, z pierwszeństwem.
+              fetchPriority="high"
+              className="absolute inset-0 h-full w-full object-cover"
             />
             <span
               aria-hidden="true"
@@ -329,6 +330,7 @@ export default function BookDetail({ book, siteLang }: { book: Book; siteLang: S
         <div className="mx-auto mt-14 max-w-6xl border-t border-navy/[0.08] pt-10">
           <SamplePreview
             pages={book.samplePages}
+            smallPages={book.samplePages.map(smallImage)}
             cover={book.coverImage}
             bookTitle={book.title}
             amazonUrl={book.comingSoon ? '' : book.amazonUrl}

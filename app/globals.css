@@ -62,8 +62,20 @@
   size-adjust: 107.06%;
 }
 
+/* To samo dla nagłówków: Times dopasowany do Newsreadera. */
+@font-face {
+  font-family: 'Newsreader Fallback';
+  src: local('Times New Roman'), local('Tinos'), local('Liberation Serif');
+  ascent-override: 71.5%;
+  descent-override: 25.78%;
+  line-gap-override: 0%;
+  size-adjust: 102.79%;
+  /* tylko litery: strzałki zostają z kroju systemowego */
+  unicode-range: U+0020-024F, U+2010-2026;
+}
+
 :root {
-  --font-display: 'Newsreader', 'Times New Roman', serif;
+  --font-display: 'Newsreader', 'Newsreader Fallback', 'Times New Roman', serif;
   --font-body: 'Inter', 'Inter Fallback', sans-serif;
 }
 

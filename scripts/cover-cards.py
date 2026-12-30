@@ -43,14 +43,14 @@ def main() -> None:
         'export const COVER_SIZES: Record<string, { w: number; h: number }> = {\n'
         + '\n'.join(rows) + '\n};\n\n'
         'export const CARD_WIDTH = 480;\n\n'
-        '// Okładka na kartę: mała wersja jako src, pełna w srcSet dla większych ekranów.\n'
+        '// Okładka na kartę: mała wersja jako src, w srcSet także 320 px (cover-thumbs.py) i pełna.\n'
         'export function cardCover(src: string) {\n'
         '  const size = COVER_SIZES[src];\n'
         '  if (!size) return { src };\n'
         "  const card = src.replace('/covers/', '/covers/card/');\n"
         '  return {\n'
         '    src: card,\n'
-        '    srcSet: `${card} ${CARD_WIDTH}w, ${src} ${size.w}w`,\n'
+        "    srcSet: `${src.replace('/covers/', '/covers/thumbs/')} 320w, ${card} ${CARD_WIDTH}w, ${src} ${size.w}w`,\n"
         '    width: CARD_WIDTH,\n'
         '    height: Math.round((size.h * CARD_WIDTH) / size.w),\n'
         '  };\n'

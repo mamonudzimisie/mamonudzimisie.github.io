@@ -1,3 +1,4 @@
+import { responsiveHtml, responsiveImage } from '@/lib/smallImages';
 import Link from 'next/link';
 import { getPosts, type Post } from '@/data/posts';
 import { formatPostDate } from './BlogList';
@@ -84,7 +85,7 @@ export default function BlogPost({ post }: { post: Post }) {
         <div className="px-4 sm:px-6">
           <div
             className="mx-auto -mt-20 max-w-3xl sm:-mt-32 [&_img]:w-full [&_img]:rounded-xl [&_img]:shadow-cover-lg"
-            dangerouslySetInnerHTML={{ __html: lead.image }}
+            dangerouslySetInnerHTML={{ __html: responsiveHtml(lead.image, '(min-width: 800px) 768px, calc(100vw - 2rem)', true) }}
           />
         </div>
       )}
@@ -94,7 +95,7 @@ export default function BlogPost({ post }: { post: Post }) {
           i % 2 === 1 ? (
             <MiniWordSearch key={i} puzzle={post.puzzles[Number(part)]} lang={post.lang} />
           ) : (
-            <div key={i} className={PROSE} dangerouslySetInnerHTML={{ __html: numberedCards(part) }} />
+            <div key={i} className={PROSE} dangerouslySetInnerHTML={{ __html: responsiveHtml(numberedCards(part), '(min-width: 700px) 672px, calc(100vw - 2rem)') }} />
           ),
         )}
       </div>
@@ -108,7 +109,7 @@ export default function BlogPost({ post }: { post: Post }) {
                   {(other.thumb ?? other.image) && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
-                      src={other.thumb ?? other.image}
+                      {...responsiveImage((other.thumb ?? other.image)!, '(min-width: 1024px) 320px, (min-width: 640px) 31vw, calc(100vw - 2rem)')}
                       alt=""
                       loading="lazy"
                       className={`h-full w-full ${other.thumb ? 'object-cover' : 'object-contain'}`}

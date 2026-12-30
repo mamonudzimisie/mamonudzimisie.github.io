@@ -16,6 +16,7 @@ export function IconEye({ className }: { className?: string }) {
 // Przycisk „Zajrzyj do środka” z podglądem kilku stron książki na stronie.
 export default function SamplePreview({
   pages,
+  smallPages,
   bookTitle,
   amazonUrl,
   siteLang,
@@ -25,6 +26,8 @@ export default function SamplePreview({
   start = 1,
 }: {
   pages: string[];
+  // 'strip': te same strony w wersji 500 px na miniatury
+  smallPages?: string[];
   // okładka — podgląd zaczyna się od zamkniętej książki, która się otwiera
   cover?: string;
   // duży druk: przycisk od razu pokazuje pojedyncze duże strony (liczy się wielkość cyfr)
@@ -167,7 +170,7 @@ export default function SamplePreview({
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={src}
+                      src={smallPages?.[i] ?? src}
                       alt={`${bookTitle} — ${t.detail.samplePage(i + 1, pages.length)}`}
                       loading="lazy"
                       className="aspect-[17/22] h-[15rem] w-auto rounded-sm object-cover sm:h-[20rem]"

@@ -52,14 +52,14 @@ export const COVER_SIZES: Record<string, { w: number; h: number }> = {
 
 export const CARD_WIDTH = 480;
 
-// Okładka na kartę: mała wersja jako src, pełna w srcSet dla większych ekranów.
+// Okładka na kartę: mała wersja jako src, w srcSet także 320 px (cover-thumbs.py) i pełna.
 export function cardCover(src: string) {
   const size = COVER_SIZES[src];
   if (!size) return { src };
   const card = src.replace('/covers/', '/covers/card/');
   return {
     src: card,
-    srcSet: `${card} ${CARD_WIDTH}w, ${src} ${size.w}w`,
+    srcSet: `${src.replace('/covers/', '/covers/thumbs/')} 320w, ${card} ${CARD_WIDTH}w, ${src} ${size.w}w`,
     width: CARD_WIDTH,
     height: Math.round((size.h * CARD_WIDTH) / size.w),
   };

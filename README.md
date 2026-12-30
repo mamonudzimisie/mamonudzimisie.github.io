@@ -74,6 +74,9 @@ Wszystkie okładki trzymane są w folderze **`public/covers/`**.
    okładki miniaturę 320 px, zamiast pełnej):
    `python3 scripts/cover-cards.py && python3 scripts/cover-thumbs.py && python3 scripts/cover-tints.py`
 
+Po dodaniu stron książki (`public/samples/`), grafiki wpisu albo miniatury bloga:
+`python3 scripts/small-images.py` (mniejsze wersje na telefon).
+
 Obecnie w projekcie są dwa pliki tymczasowe (placeholdery):
 `public/covers/znajdz-slowko-poziom-latwy.jpg` oraz
 `public/covers/placeholder-coming-soon.jpg` — podmień je na docelowe okładki,

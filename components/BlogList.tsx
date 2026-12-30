@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getPosts, type PostLang } from '@/data/posts';
+import { responsiveImage } from '@/lib/smallImages';
 
 const TEXT = {
   pl: { heading: 'Blog', empty: 'Wkrótce pojawią się tu pierwsze wpisy.', more: 'Czytaj', locale: 'pl-PL' },
@@ -29,16 +30,18 @@ export default function BlogList({ lang }: { lang: PostLang }) {
           // Równa siatka, po trzy w rzędzie (Kate, 2026-12-06: czytelniej niż
           // wyróżniony szeroki pierwszy wpis).
           <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {posts.map((post) => (
+            {posts.map((post, index) => (
               <li key={post.slug}>
                 <article className="group relative flex h-full flex-col">
                   <div className="relative aspect-[3/2] overflow-hidden rounded-md bg-paper-soft">
                     {post.thumb ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img
-                        src={post.thumb}
+                        {...responsiveImage(post.thumb, '(min-width: 1200px) 363px, (min-width: 1024px) 30vw, (min-width: 640px) 46vw, calc(100vw - 2rem)')}
                         alt=""
-                        loading="lazy"
+                        // Pierwszy rząd widać od razu, reszta czeka na przewinięcie.
+                        loading={index < 3 ? 'eager' : 'lazy'}
+                        fetchPriority={index === 0 ? 'high' : 'auto'}
                         className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                       />
                     ) : post.image ? (

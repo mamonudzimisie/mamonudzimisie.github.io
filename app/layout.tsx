@@ -6,10 +6,10 @@ import { SITE_URL } from '@/lib/site';
 // Nagłówki: szeryfowy Newsreader (zmienna grubość, prawdziwa kursywa),
 // tekst: Inter. Fraunces odpadł: jego „j” prawie nie schodzi pod linię
 // pisma i w polskich słowach wyglądało jak błąd.
-// Pliki są odchudzone (scripts/make_web_fonts.py) i zadeklarowane w globals.css;
-// od razu ładujemy tylko te, od których zależy pierwszy ekran. Kursywa i polskie
-// znaki doczytują się same, gdy strona ich użyje.
-const PRELOAD_FONTS = ['/fonts/Newsreader-latin.v1.woff2', '/fonts/Inter-latin.v1.woff2'];
+// Pliki są odchudzone (scripts/make_web_fonts.py) i zadeklarowane w globals.css.
+// Bez <link rel="preload">: na telefonie fonty zabierały łącze okładce (pomiar
+// 30.12.2026: okładka na stronie książki o ok. 0,4 s wcześniej). Do ich wczytania tekst stoi
+// w krojach zastępczych dopasowanych metryką (globals.css), więc nie skacze.
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -55,11 +55,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pl">
-      <head>
-        {PRELOAD_FONTS.map((href) => (
-          <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="anonymous" />
-        ))}
-      </head>
       <body className="font-body flex min-h-screen flex-col bg-paper text-ink">
         {children}
         {/* Cloudflare Web Analytics — bez ciasteczek, więc bez zgody na cookies. */}
