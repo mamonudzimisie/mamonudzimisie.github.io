@@ -49,10 +49,10 @@ A full-size Kakuro can look scary to a beginner, with long runs and big sums eve
 
 That's how we built **Kakuro Puzzle Book for Beginners**:
 
-- **A step-by-step tutorial first.** Before puzzle 1, the book solves a complete example puzzle with you, one move at a time, and explains why each digit goes where it goes.
+- **A step-by-step tutorial first.** Before puzzle 1, the book solves two complete puzzles with you, one without notes and one with pencil notes, and explains why each digit goes where it goes.
 - **A reference table** of the sums that can only be made one way, so you don't have to work them out yourself.
-- **192 puzzles in three levels**, with the grids growing as you get better: 32 Super Easy (4×4), 64 Easy (5×5) and 96 Normal (6×6).
-- **Big pages and plenty of room.** Four puzzles on each 8.5 × 11 in page, every grid 3 in wide, so there's space for your pencil.
+- **192 puzzles in three levels**, with the grids growing as you get better: 32 Super Easy (6×6), 64 Easy (8×8) and 96 Normal (10×10).
+- **Big pages and plenty of room.** Super Easy and Easy puzzles come four to an 8.5 × 11 in page. The 10×10 grids are larger and come two to a page, so there's space for your pencil.
 - **A full answer key** at the back of the book.
 
 ![A full 8.5 × 11 in page from Kakuro for Beginners with four Super Easy grids](/blog/kakuro-page.webp)

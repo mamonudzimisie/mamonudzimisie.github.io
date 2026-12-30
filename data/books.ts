@@ -1198,18 +1198,18 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'en',
     description:
-      'Never solved a Kakuro? Start here. Kakuro is a number-logic puzzle, a little like a crossword made of sums: every white cell holds a digit from 1 to 9, the clues tell you what each run adds up to, and no digit may repeat within a run. A step-by-step tutorial solves a complete example puzzle with you before puzzle 1, and a reference table lists the sums that have only one possible set of digits. Then 192 puzzles take you gently from Super Easy to Normal, with the grids growing as you go: 4×4, then 5×5, then 6×6.',
+      'Never solved a Kakuro? Start here. Kakuro is a number-logic puzzle, a little like a crossword made of sums: every white cell holds a digit from 1 to 9, the clues tell you what each run adds up to, and no digit may repeat within a run. Before puzzle 1, a step-by-step tutorial solves two complete puzzles with you, one without notes and one with pencil notes, and a reference table lists the sums that have only one possible set of digits. Then 192 puzzles take you from Super Easy to Normal, with the grids growing as you go: 6×6, then 8×8, then 10×10.',
     features: [
       '192 puzzles: 32 Super Easy, 64 Easy and 96 Normal',
-      'Step-by-step tutorial with a fully solved example puzzle',
-      'Four puzzles per page, each grid 2.6 in wide, with room to write',
+      'Step-by-step tutorial with two fully solved example puzzles',
+      'Super Easy and Easy: four puzzles per page; Normal: two per page on larger grids, with room to write',
       'One solution per puzzle, solvable by logic alone; full answer key at the back',
     ],
     coverImage: '/covers/kakuro-puzzle-book-for-beginners.webp',
     amazonUrl: 'https://www.amazon.com/dp/8398144181',
     featured: false,
     formatInches: '8.5 × 11 in',
-    pageCount: 90,
+    pageCount: 120,
     isbn: '978-83-981441-8-6',
     samplePages: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/samples/kakuro-puzzle-book-for-beginners/${n}.webp`),
     seo: {

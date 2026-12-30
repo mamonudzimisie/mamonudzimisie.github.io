@@ -569,7 +569,7 @@ export const landings: Landing[] = [
         bullets: [
           'Sudoku – 300 Puzzles: if you want classic sudoku for a long time. Four levels from easy to very hard and an introduction from the basics to pairs, triples and the X-Wing.',
           'Killer Sudoku – 150 Easy Puzzles: if you know sudoku and want something new. Starting digits to get you going and a starter guide with three basic techniques and the rule of 45.',
-          'Kakuro for Beginners: if you have never solved one. A step-by-step tutorial solves a full example with you, then 192 puzzles grow from 4×4 to 6×6.',
+          'Kakuro for Beginners: if you have never solved one. A step-by-step tutorial solves two full puzzles with you, then 192 puzzles grow from 6×6 to 10×10.',
         ],
       },
     ],
