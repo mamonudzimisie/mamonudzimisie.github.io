@@ -48,9 +48,9 @@ The books form a ladder. Start with the one that fits you and move up when it ge
 
 ![The word list from the puzzle "False Friends 1" in Volume 2: actual · current, constipado · having a cold, embarazada · pregnant, molestar · to bother and more](/blog/spanish-word-search-false-friends.webp)
 
-**Volume 3 – Verbs (A2–B1).** This one is different: the grid holds verb forms, and the list gives you the English and the infinitive, like *we speak (hablar)*. You find *HABLAMOS*. 78 puzzles cover 1,256 forms in seven parts: regular and irregular present, gerunds and participles, preterite, imperfect, future and conditional, and commands. Each part opens with a short grammar page and a conjugation table, so you know what you're looking for.
+**Volume 3 – Verbs (A2–B1).** This one is different: the grid holds verb forms, and the list gives you the English and the infinitive, like *we speak (hablar)*. You find *HABLAMOS*. 78 puzzles cover 1,256 forms in seven parts: regular and irregular present, gerunds and participles, preterite, imperfect, future and conditional, and commands. Each part opens with a short grammar page and a conjugation table, so you know what you're looking for. Under every puzzle there is a “Use it!” sentence with a gap, such as *¿A qué hora ______?* (What time did you arrive?): the missing form is in the grid. A short test at the end shows how much has stuck.
 
-![Volume 3: the grammar page "Part 1 — Present: Regular Verbs" with a conjugation table for hablar, comer and vivir, and the word list of a puzzle: I observe (observar), she listens (escuchar)…](/blog/spanish-word-search-verbs.webp)
+![Volume 3: the grammar page "Part 1 — Present: Regular Verbs" with a conjugation table for hablar, comer and vivir, the word list of a puzzle, I observe (observar), she listens (escuchar)…, and the “Use it!” sentence to complete](/blog/spanish-word-search-verbs.webp)
 
 Stuck on a word? The answers are at the back, six grids to a page, with every word marked.
 

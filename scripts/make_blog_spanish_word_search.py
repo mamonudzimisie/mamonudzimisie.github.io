@@ -12,8 +12,7 @@ Zbliżenia zamiast całych stron, żeby tekst był czytelny na blogu.
 Strony renderowane z PDF-ów książek (wymaga pdftoppm).
 
 Uruchomienie: python3 scripts/make_blog_spanish_word_search.py [1 2 3]
-(numery tomów, których grafiki odświeżyć; bez argumentów wszystkie. Tom 3:
-strony i wycinki sprzed przebudowy 29.12.2026 - sprawdzić przed użyciem.)
+(numery tomów, których grafiki odświeżyć; bez argumentów wszystkie.)
 """
 
 import subprocess
@@ -151,8 +150,8 @@ def main():
     if 3 in vols:
         # strona gramatyki (góra) + lista form pod zagadką
         grammar = region(render(3, 5, 200), 0.03, 0.50, margin=30)
-        forms = region(render(3, 6, 200), 0.672, 0.92, margin=0, threshold=250)
-        save(framed([grammar, forms], 'Volume 3: a short grammar page, then the forms to find'),
+        forms = region(render(3, 6, 200), 0.645, 0.92, margin=0, threshold=250)
+        save(framed([grammar, forms], 'Volume 3: a short grammar page, the forms to find and a sentence to complete'),
              'spanish-word-search-verbs.webp')
 
 

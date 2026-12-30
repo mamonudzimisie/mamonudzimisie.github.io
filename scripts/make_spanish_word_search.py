@@ -5,12 +5,10 @@ Z word-search/books/Nauka_Jezykow/Hiszpanski/Spanish_Word_Search/<tom>/:
 - okladka.pdf → public/covers/<slug>.webp (sam przód, 850 × 1100, bez spadu),
 - wnętrze → public/samples/<slug>/1..8.webp (1275 × 1650): cztery prawdziwe
   rozkładówki (strona parzysta i następna nieparzysta) - początek, pierwsze
-  zagadki, środek książki, rozwiązania (tomy 1 i 2: także strona wymowy i test).
+  zagadki, środek książki, rozwiązania (także strona wymowy albo gramatyki i test).
 
 Wymaga pdftoppm. Po uruchomieniu: scripts/cover-thumbs.py i scripts/cover-tints.py.
     python3 scripts/make_spanish_word_search.py [slug ...]   # bez argumentów: wszystkie
-
-Tom 3: numery stron sprzed przebudowy 29.12.2026 - sprawdzić przed użyciem.
 """
 import subprocess
 import sys
@@ -26,7 +24,7 @@ BLEED_IN, W_IN, H_IN = 0.125, 8.5, 11.0
 VOLUMES = {
     'spanish-word-search-beginner': ('Vol1_Beginner', (4, 5, 6, 7, 54, 55, 106, 107)),
     'spanish-word-search-intermediate': ('Vol2_Intermediate', (4, 5, 6, 7, 74, 75, 102, 103)),
-    'spanish-word-search-verbs': ('Vol3_Verbs', (4, 5, 6, 7, 40, 41, 90, 91)),
+    'spanish-word-search-verbs': ('Vol3_Verbs', (4, 5, 6, 7, 42, 43, 102, 103)),
 }
 
 

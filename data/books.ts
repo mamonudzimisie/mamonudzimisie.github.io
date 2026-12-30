@@ -1514,13 +1514,15 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'en',
     description:
-      'Spanish verbs stick when you have to find them. The Spanish forms are not printed in the list: the clue gives you the meaning and the verb – we live (vivir) – and the grid hides the form, VIVIMOS. The puzzles go tense by tense, and most work with one group of verbs, so you work the form out from the rule instead of memorizing lists. Spanish of Spain, including vosotros, with American English clues.',
+      'Spanish verbs stick when you have to find them. The Spanish forms are not printed in the list: the clue gives you the meaning and the verb – we live (vivir) – and the grid hides the form, VIVIMOS. The puzzles go tense by tense, and most work with one group of verbs, so you work the form out from the rule instead of memorizing lists. Then one form from the grid completes the sentence in the box: ¿A qué hora ______? · What time did you arrive? Spanish of Spain, including vosotros, with American English clues.',
     features: [
       '78 word searches with 1,256 verb forms, one puzzle per page',
       '7 parts: present (regular and irregular), gerunds and participles, preterite, imperfect, future and conditional, commands',
       'A one-page grammar table at the start of every part',
+      '78 “Use it!” sentences: one form from every grid goes into a real sentence',
       'Stem changers (pienso, duermo, pido), irregular yo forms (tengo, hago) and reflexive commands',
-      'Words run in all 8 directions, backwards too; complete solutions at the back',
+      'Words run in all 8 directions, backwards too',
+      'A short test at the end and complete solutions at the back',
     ],
     coverImage: '/covers/spanish-word-search-verbs.webp',
     amazonUrl: 'https://www.amazon.com/dp/B0HPZVMWZ6',
