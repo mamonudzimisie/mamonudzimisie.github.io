@@ -61,6 +61,7 @@ COVERS = {
     # 7 × 10", grzbiet 0,5"
     'planer-budzetu-domowego': ('Planery/Kluska_Budzet_Domowy', ('twarda', 7.197, 10.236)),
     'planer-adhd': ('Planery/Kluska_Planer_ADHD', ('twarda', 7.197, 10.236)),
+    'planer-nauki': ('Planery/Kluska_Planer_Nauki', ('twarda', 7.197, 10.236)),
     'suetterlin-lesen-und-schreiben-lernen': ('Kaligrafia/Suetterlin', LETTER),
     'kaligrafia': ('Pojedyncze/Kaligrafia', LETTER),
     'meine-ersten-wortsuchratsel-stufe-1': ('Meine_Ersten_Wortsuchraetsel/Stufe1', LETTER),
@@ -80,6 +81,7 @@ SHIFT = {
     'dziennik-na-5-lat': 0.1,
     'planer-budzetu-domowego': 0.12,
     'planer-adhd': 0.12,
+    'planer-nauki': 0.12,
 }
 
 

@@ -663,7 +663,7 @@ export const landings: Landing[] = [
     navLabel: 'Planery i dzienniki',
     seoTitle: 'Planery i dzienniki do wypełniania – dziennik na 5 lat',
     seoDescription:
-      'Dzienniki do wypełniania: Dziennik na 5 lat z pytaniem na każdy dzień, Nasze 100 marzeń dla dwojga, dziennik czytelniczy Na marginesie, Planer budżetu domowego, Planer ADHD i zeszyt Kaligrafia.',
+      'Dzienniki do wypełniania: Dziennik na 5 lat z pytaniem na każdy dzień, Nasze 100 marzeń dla dwojga, dziennik czytelniczy Na marginesie, Planer budżetu domowego, Planer ADHD, Planer nauki i zeszyt Kaligrafia.',
     eyebrow: 'Planery i dzienniki',
     h1: 'Planery i dzienniki do wypełniania',
     intro: [
@@ -671,7 +671,7 @@ export const landings: Landing[] = [
       'Dzienniki i planery są bez dat, więc zaczyna się je w dowolnym dniu, i mają twardą oprawę, która wytrzyma lata noszenia i zapisywania. Obok nich zeszyt Kaligrafia, w miękkiej oprawie, do ćwiczenia ładnego pisma. Wszystkie dobrze sprawdzają się jako prezent.',
     ],
     booksHeading: 'Nasze planery i dzienniki',
-    bookSlugs: ['dziennik-na-5-lat', 'nasze-100-marzen', 'na-marginesie', 'planer-budzetu-domowego', 'planer-adhd', 'kaligrafia'],
+    bookSlugs: ['dziennik-na-5-lat', 'nasze-100-marzen', 'na-marginesie', 'planer-budzetu-domowego', 'planer-adhd', 'planer-nauki', 'kaligrafia'],
     sections: [
       {
         heading: 'Który wybrać?',
@@ -681,6 +681,7 @@ export const landings: Landing[] = [
           'Na marginesie: dziennik czytelniczy na 52 książki. Recenzja na rozkładówce, półka, paszport czytelnika, bingo i Książkowe Oscary. Prezent dla mola książkowego.',
           'Planer budżetu domowego: 12 miesięcy po osiem stron, z planem, dziennikiem wydatków na każdy tydzień i podsumowaniem. Do tego poduszka finansowa, skarbonki na większe cele i spłata długów. Dla tych, którzy chcą wiedzieć, dokąd idą pieniądze.',
           'Planer ADHD: dwanaście tygodni dla głowy pełnej myśli. Cała strona na każdy dzień, trzy najważniejsze rzeczy, zrzut myśli i mapa tygodnia, a do tego rozbijanie zadań na małe kroki i menu dopaminowe. Dla tych, którym zwykły kalendarz nie wystarcza.',
+          'Planer nauki: pół roku szkoły w jednym miejscu, od 4. klasy do matury. Zadania na każdy dzień, sprawdziany, oceny i powtórki, a co tydzień jedno krótkie wyzwanie. Prezent dla ucznia, także w środku roku szkolnego.',
           'Kaligrafia: zeszyt ćwiczeń ładnego pisma dla dorosłych, od szlaczków przez litery i połączenia do przysłów i cytatów z polskiej poezji. Najpierw po śladzie, potem samodzielnie.',
         ],
       },
@@ -689,7 +690,7 @@ export const landings: Landing[] = [
     faq: [
       {
         q: 'Czy dzienniki mają daty?',
-        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz samodzielnie, więc zaczynasz kiedy chcesz. Nasze 100 marzeń i Na marginesie nie mają żadnych dat: dziennik czytelniczy wypełnisz w pół roku albo w trzy lata. Planer budżetu domowego starcza na 12 miesięcy a Planer ADHD na 12 tygodni; oba też zaczniesz, kiedy chcesz.',
+        a: 'Nie. Dziennik na 5 lat ma na każdej stronie dzień i miesiąc, ale rok wpisujesz samodzielnie, więc zaczynasz kiedy chcesz. Nasze 100 marzeń i Na marginesie nie mają żadnych dat: dziennik czytelniczy wypełnisz w pół roku albo w trzy lata. Planer budżetu domowego starcza na 12 miesięcy, Planer ADHD na 12 tygodni, a Planer nauki na pół roku; wszystkie trzy też zaczniesz, kiedy chcesz.',
       },
       {
         q: 'Gdzie kupić te książki?',

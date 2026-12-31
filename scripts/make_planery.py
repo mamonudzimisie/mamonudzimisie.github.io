@@ -24,6 +24,8 @@ SAMPLES = {
     'planer-budzetu-domowego': (BOOKS / 'Kluska_Budzet_Domowy/Kluska_Budzet_Domowy.pdf', (1, 5, 6, 7, 12, 13, 32, 33)),
     # tytuł, jak wygląda dzień, menu dopaminowe i „kiedy nic nie idzie”, plan i mapa tygodnia, dzień i przegląd
     'planer-adhd': (BOOKS / 'Kluska_Planer_ADHD/Kluska_Planer_ADHD.pdf', (1, 5, 10, 11, 16, 17, 24, 25)),
+    # tytuł, spis treści, przykładowy tydzień, miesiąc i cele, dwie karty „przed sprawdzianem”
+    'planer-nauki': (BOOKS / 'Kluska_Planer_Nauki/Kluska_Planer_Nauki.pdf', (1, 5, 6, 7, 16, 17, 108, 109)),
     'kaligrafia': (BOOKS.parent / 'Pojedyncze/Kaligrafia/Kaligrafia.pdf', (1, 3, 6, 9, 25, 40, 58, 78)),
 }
 
