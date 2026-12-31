@@ -162,15 +162,34 @@ export const downloadSets: DownloadSet[] = [
 // Free printables for the English section (/en/free-printables). The sudoku
 // pack is assembled by ~/AmazonKDP/word-search/books/Sudoku/_www/assemble_free_sudoku.py
 // (new puzzles - none of them is in any of the books).
+// Kakuro: ~/AmazonKDP/word-search/books/Pojedyncze/Kakuro_For-Beginners/_www/assemble_free_kakuro.py.
 // The Spanish pack: ~/AmazonKDP/word-search/books/Nauka_Jezykow/Hiszpanski/Spanish_Word_Search/_www/assemble_free_spanish.py.
 export const downloadSetsEn: DownloadSet[] = [
+  {
+    slug: 'free-printable-kakuro',
+    title: 'Kakuro',
+    description:
+      'A crossword made of numbers. The rules with a picture, a cheat sheet of sums, 8 puzzles from 6×6 to 10×10 and solutions.',
+    group: 'sudoku',
+    isNew: true,
+    post: { href: '/en/blog/what-is-kakuro', label: 'What is Kakuro?' },
+    variants: [
+      {
+        level: 'Beginner',
+        note: 'Four super easy, two easy and two normal puzzles',
+        pdf: '/free-printables/free-printable-kakuro.pdf',
+        pages: 8,
+        bookSlug: 'kakuro-puzzle-book-for-beginners',
+        bookLabel: 'the book',
+      },
+    ],
+  },
   {
     slug: 'free-printable-spanish-word-search',
     title: 'Spanish Word Search',
     description:
       '6 easy puzzles with 60 everyday words and their English meanings, a pronunciation guide, a vocabulary test and solutions.',
     group: 'spanish',
-    isNew: true,
     post: { href: '/en/blog/spanish-word-search-learn-spanish-the-fun-way', label: 'How to learn with a word search' },
     variants: [
       {

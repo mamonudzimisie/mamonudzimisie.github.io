@@ -35,6 +35,14 @@ Once you know a handful of these, you start every puzzle with a few safe moves, 
 
 ![A tutorial page from Kakuro for Beginners: an example puzzle solved step by step, with the first step explained](/blog/kakuro-how-it-works.webp)
 
+## Free Kakuro puzzles to print
+
+The best way to find out if you like Kakuro is on paper. We've made a **free printable pack**: the rules with a picture, a cheat sheet of sums, 8 puzzles from 6×6 to 10×10 and full solutions. None of these puzzles is in the book.
+
+**[Download Free Printable Kakuro (PDF, 8 pages)](/free-printables/free-printable-kakuro.pdf)** – or see [all our free printables](/en/free-printables).
+
+You're welcome to print and copy them for home, a club, a senior centre or a classroom.
+
 ## Where Kakuro comes from
 
 Despite the Japanese name, Kakuro started out in North America. Puzzles of this kind were printed in Dell puzzle magazines in the US from around 1950, under the name **Cross Sums**. The idea is usually credited to Jacob E. Funk, a Canadian who wrote puzzles for Dell.

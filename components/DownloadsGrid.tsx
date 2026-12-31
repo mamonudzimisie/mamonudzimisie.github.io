@@ -31,7 +31,7 @@ const TEXT = {
   en: {
     groups: {
       nonograms: { title: 'Nonograms', note: '' },
-      sudoku: { title: 'Sudoku and variants', note: 'for adults' },
+      sudoku: { title: 'Sudoku and Kakuro', note: 'for adults' },
       spanish: { title: 'Learn Spanish', note: 'for beginners · teens and adults' },
       kids: { title: 'Word searches for kids', note: '' },
     },

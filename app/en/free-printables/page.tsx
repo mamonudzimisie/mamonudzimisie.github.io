@@ -4,9 +4,9 @@ import { SITE_URL } from '@/lib/site';
 import DownloadsGrid from '@/components/DownloadsGrid';
 import { pageTitle } from '@/lib/seo';
 
-const TITLE = 'Free Printable Spanish Word Search and Sudoku';
+const TITLE = 'Free Printable Kakuro, Sudoku and Spanish Word Search';
 const DESCRIPTION =
-  'Free printable puzzles: a Spanish word search for beginners with English translations, easy Killer Sudoku and large print sudoku. PDFs with full solutions for home, classrooms and clubs.';
+  'Free printable puzzles: Kakuro for beginners, easy Killer Sudoku, large print sudoku and a Spanish word search. PDFs with full solutions for home, classrooms and clubs.';
 
 export const metadata: Metadata = {
   title: pageTitle(TITLE),
