@@ -12,7 +12,7 @@ Większość dzienników kończy się w okolicach 20 stycznia. Pusta strona onie
 
 **Dziennik na 5 lat** działa inaczej. Każdego dnia czeka tylko jedno pytanie, a na odpowiedź wystarczy jedno zdanie. Prawdziwa przyjemność przychodzi jednak dopiero za rok.
 
-![Strona 1 stycznia z pytaniem „Jak chciałabyś opisać nadchodzący rok?” i odręcznymi odpowiedziami z trzech kolejnych lat](/blog/dziennik-na-5-lat-1-stycznia.webp)
+![Strona 1 stycznia z pytaniem „Czego spodziewasz się po tym roku, a czego się obawiasz?” i odręcznymi odpowiedziami z trzech kolejnych lat](/blog/dziennik-na-5-lat-1-stycznia.webp)
 
 ## Jak to działa?
 
@@ -26,23 +26,23 @@ Pisanie zajmuje minutę. Najwięcej radości daje czytanie, kiedy okazuje się, 
 
 Tak może wyglądać strona po trzech latach. Pytanie jest zwyczajne, ale odpowiedzi już opowiadają historię:
 
-![Strona 9 stycznia z pytaniem „Co dziś jadłaś na śniadanie?” i odpowiedziami z trzech lat: od owsianki na nowy rok do jajecznicy](/blog/dziennik-na-5-lat-sniadanie.webp)
+![Strona 9 stycznia z pytaniem „Co dziś jadłaś, z kim i o czym rozmawialiście przy stole?” i odpowiedziami z trzech lat: od pomidorowej u mamy do rodzinnego rosołu](/blog/dziennik-na-5-lat-przy-stole.webp)
 
 ## Jakie są pytania?
 
 Jest ich 366, po jednym na każdy dzień, także na 29 lutego. Żadne się nie powtarza. Część jest lekka i codzienna, bo z takich drobiazgów po latach robią się najlepsze wspomnienia:
 
-- Co dziś jadłaś na śniadanie?
-- Co nosisz w kieszeni albo w torbie, choć tego nie potrzebujesz?
-- Jaki kolor dominuje dziś w twoim ubraniu?
-- Ile kosztują podstawowe produkty spożywcze, które regularnie kupujesz?
+- Co dziś jadłaś, z kim i o czym rozmawialiście przy stole?
+- Co jest na najnowszym zdjęciu w twoim telefonie?
+- Jakiej muzyki słuchasz teraz, gdy nikt nie słyszy?
+- Ile kosztuje dziś chleb, masło, kawa na mieście i inne rzeczy, które najczęściej kupujesz?
 
 Inne zatrzymują na chwilę dłużej:
 
-- Jaka jest twoja najlepsza decyzja ostatnich lat?
+- Jak wyobrażasz sobie siebie za dziesięć lat?
 - Co zakończyło się dobrze, choć cię martwiło?
-- Jakie zwyczaje z domu rodzinnego zachowałaś do dzisiaj?
-- Co przynosi ci dziś spokój?
+- Czego chcesz więcej w swoim życiu?
+- O co martwiłaś się w tym roku zupełnie niepotrzebnie?
 
 ![Strona 24 marca z pytaniem „Czego chcesz się nauczyć w tym roku?” i odpowiedziami z trzech lat](/blog/dziennik-na-5-lat-nauka.webp)
 
@@ -52,7 +52,7 @@ Pytania pasują do pory roku. W styczniu pojawiają się plany na nowy rok, w gr
 
 Kiedy chcesz. W dzienniku nie ma wydrukowanych lat, rok dopisujesz samodzielnie w wolnym polu. Możesz zacząć **1 stycznia**, w urodziny albo po prostu dziś. Strona żadnego dnia się nie zmarnuje, a jeśli jakiś dzień opuścisz, nic się nie stanie. Za rok ta strona też na ciebie poczeka.
 
-Jeśli dostajesz dziennik pod choinkę, 1 stycznia to naturalny start. Pierwsze pytanie brzmi: *Jak chciałabyś opisać nadchodzący rok?*
+Jeśli dostajesz dziennik pod choinkę, 1 stycznia to naturalny start. Pierwsze pytanie brzmi: *Czego spodziewasz się po tym roku, a czego się obawiasz?*
 
 ## Na początek i na koniec roku
 

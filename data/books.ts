@@ -1550,7 +1550,7 @@ export const books: Book[] = [
     audience: 'dorosli',
     lang: 'pl',
     description:
-      'Każdego dnia odpowiadasz na jedno pytanie. Za rok wracasz na tę samą stronę, odpowiadasz na to samo pytanie i czytasz, co pisałaś rok wcześniej. Po pięciu latach każda strona opowiada Twoją historię. Niektóre pytania są lekkie i codzienne: co jadłaś na śniadanie, co cię rozśmieszyło. Inne skłaniają do zatrzymania się: czego chcesz się nauczyć, czy ten rok był dla ciebie dobry. Dziennik sprawdza się jako prezent dla mamy, przyjaciółki albo siostry. Możesz go też podarować sobie.',
+      'Każdego dnia odpowiadasz na jedno pytanie. Za rok wracasz na tę samą stronę, odpowiadasz na to samo pytanie i czytasz, co pisałaś rok wcześniej. Po pięciu latach każda strona opowiada Twoją historię. Niektóre pytania są lekkie i codzienne: co dziś jadłaś i z kim, co cię rozśmieszyło. Inne skłaniają do zatrzymania się: czego chcesz się nauczyć, co jest w tym roku twoją największą dumą. Dziennik sprawdza się jako prezent dla mamy, przyjaciółki albo siostry. Możesz go też podarować sobie.',
     features: [
       '366 pytań, po jednym na każdy dzień roku (także 29 lutego)',
       'Pięć miejsc na odpowiedzi na każdej stronie, rok pod rokiem',

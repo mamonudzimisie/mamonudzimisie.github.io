@@ -6,7 +6,7 @@
   (obrazek na liście wpisów i do udostępniania),
 - zbliżenia do treści wpisu, każde z górnej części jednej wypełnionej strony
   (kolumna wpisu ma ~670 px, cała strona byłaby tam nieczytelna — Kate 29.11):
-  -1-stycznia, -sniadanie, -nauka (strony dni), -moje-piec-lat, -moj-rok.
+  -1-stycznia, -przy-stole, -nauka (strony dni), -moje-piec-lat, -moj-rok.
 
 Strony są renderowane z PDF-u książki (pdftoppm), a pismo odręczne nakłada
 się w miejscach linii odczytanych z PDF-u (współrzędne w punktach).
@@ -45,12 +45,12 @@ FIRST_LINE, LINE_STEP, BLOCK_STEP = 138.4, 15.9, 95.06
 
 PAGES = {
     # strona PDF → odpowiedzi w kolejnych blokach (rok, tekst)
-    6: [('27', 'Spokojniej. Mniej pośpiechu, więcej czasu dla siebie.'),
-        ('28', 'Rok zmian: nowa praca i przeprowadzka. Trochę się boję!'),
-        ('29', 'Jak ogródek: zasiać i cierpliwie czekać.')],
-    14: [('27', 'Owsianka. Nowy rok, nowa ja!'),
-         ('28', 'Owsianka… Postanowienie wciąż działa.'),
-         ('29', 'Jajecznica na maśle. Owsianki mam serdecznie dość.')],
+    6: [('27', 'Więcej spokoju i czasu dla siebie. Obawiam się remontu.'),
+        ('28', 'Nowej pracy i przeprowadzki. Jednego i drugiego trochę się boję!'),
+        ('29', 'Że w końcu zakwitnie mi ogródek. Obawiam się tylko ślimaków.')],
+    14: [('27', 'Pomidorową u mamy. Planowałyśmy wspólne ferie.'),
+         ('28', 'Pierogi z Olą, na szybko. Cały obiad o jej nowej pracy.'),
+         ('29', 'Rosół, cała rodzina przy stole. Głównie o tym, kto dziś zmywa.')],
     89: [('27', 'Pływać kraulem. Na razie umiem tylko żabką.'),
          ('28', 'Hiszpańskiego, bo w końcu jedziemy do Walencji!'),
          ('29', 'Odpoczywać bez wyrzutów sumienia. Najtrudniejsze ze wszystkich.')],
@@ -148,8 +148,8 @@ MOJE = [
             'cieszy': 'balkon z pomidorami', 'ucze': 'hiszpańskiego',
             'cel': 'Walencja w maju'}),
 ]
-MOJE_POLA = {'wiek': (183, 124), 'gdzie': (321, 124), 'czym': (183, 138), 'cieszy': (183, 151.5),
-             'ucze': (183, 165.5), 'cel': (183, 179.5)}
+MOJE_POLA = {'wiek': (128, 124.5), 'gdzie': (260, 124.5), 'czym': (209, 138.5), 'cieszy': (209, 152),
+             'ucze': (209, 166), 'cel': (209, 180)}
 MOJ_ROK = {
     'rok': (118, 57, '27'),
     'linie': [(105.5, 'Wakacje w Chorwacji z siostrą.'),
@@ -169,7 +169,7 @@ def moje_piec_lat():
     img = render(5)
     for i, (year, pola) in enumerate(MOJE):
         dy = i * CARD_STEP
-        write(img, 83, 112 + dy, year, 11)
+        write(img, 107, 112 + dy, year, 11)
         for key, text in pola.items():
             x, base = MOJE_POLA[key]
             write(img, x, base + dy, text, 10.5)
@@ -216,7 +216,7 @@ def save(img, name):
 if __name__ == '__main__':
     save(hero(), 'dziennik-na-5-lat-miniatura.webp')
     save(day_closeup(6), 'dziennik-na-5-lat-1-stycznia.webp')
-    save(day_closeup(14), 'dziennik-na-5-lat-sniadanie.webp')
+    save(day_closeup(14), 'dziennik-na-5-lat-przy-stole.webp')
     save(day_closeup(89), 'dziennik-na-5-lat-nauka.webp')
-    save(closeup(moje_piec_lat(), (50, 30, 404, 296)), 'dziennik-na-5-lat-moje-piec-lat.webp')
-    save(closeup(moj_rok(), (22, 30, 384, 300)), 'dziennik-na-5-lat-moj-rok.webp')
+    save(closeup(moje_piec_lat(), (72, 30, 410, 296)), 'dziennik-na-5-lat-moje-piec-lat.webp')
+    save(closeup(moj_rok(), (22, 30, 360, 300)), 'dziennik-na-5-lat-moj-rok.webp')
