@@ -412,11 +412,8 @@ html[data-lang-hint='en'] .lang-hint-en {
     transition: transform 420ms cubic-bezier(0.3, 0.1, 0.3, 1);
   }
 
-  .opening-cover:focus-visible .opening-cover-front {
-    transform: rotateY(-32deg);
-  }
-
   @media (hover: hover) and (pointer: fine) {
+    .opening-cover:focus-visible .opening-cover-front,
     .opening-cover:hover .opening-cover-front {
       transform: rotateY(-32deg);
     }

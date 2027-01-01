@@ -33,7 +33,22 @@ export default function OpeningCover({
   const [open, setOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout>>();
 
-  useEffect(() => () => clearTimeout(timer.current), []);
+  // Po „wstecz” przeglądarka (zwłaszcza w telefonie) potrafi przywrócić stronę
+  // dokładnie taką, jaką zostawiliśmy, czyli z otwartą okładką. Zamykamy ją przy
+  // wyjściu i przy powrocie.
+  useEffect(() => {
+    const close = () => {
+      clearTimeout(timer.current);
+      setOpen(false);
+    };
+    window.addEventListener('pagehide', close);
+    window.addEventListener('pageshow', close);
+    return () => {
+      clearTimeout(timer.current);
+      window.removeEventListener('pagehide', close);
+      window.removeEventListener('pageshow', close);
+    };
+  }, []);
 
   const want = () => setWanted(true);
 
@@ -45,7 +60,11 @@ export default function OpeningCover({
     if (open) return;
     setWanted(true);
     setOpen(true);
-    timer.current = setTimeout(() => router.push(href), OPEN_MS);
+    timer.current = setTimeout(() => {
+      router.push(href);
+      // Gdyby przejście się nie udało (np. brak sieci), okładka nie zostaje otwarta.
+      timer.current = setTimeout(() => setOpen(false), 3000);
+    }, OPEN_MS);
   };
 
   return (
