@@ -56,12 +56,14 @@ export default function BookRow({
   // wygaszenie krawędzi w kolorze tła strony; pod strzałką, nie przechwytuje kliknięć
   const fade = 'pointer-events-none absolute top-0 bottom-4 z-10 w-10 from-paper to-transparent transition-opacity duration-300 sm:w-16';
 
+  // flow-root + -mt-8/pt-8: zapas nad okładkami, bo otwierana okładka (OpeningCover)
+  // wychyla się w stronę widza i przewijany wiersz ucinałby jej górny róg.
   return (
-    <div className="relative">
+    <div className="relative flow-root">
       <div
         ref={track}
         onScroll={update}
-        className="-mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-4 pb-4 [scrollbar-width:none] sm:mx-0 sm:gap-8 sm:px-0 [&::-webkit-scrollbar]:hidden"
+        className="-mx-4 -mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-4 pb-4 pt-8 [scrollbar-width:none] sm:mx-0 sm:gap-8 sm:px-0 [&::-webkit-scrollbar]:hidden"
       >
         {children}
       </div>

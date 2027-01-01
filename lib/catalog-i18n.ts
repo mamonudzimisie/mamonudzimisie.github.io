@@ -32,7 +32,6 @@ export type CatalogStrings = {
     coverAlt: (title: string) => string;
     comingSoon: string;
     bestseller: string;
-    details: string;
     buy: string;
   };
   detail: {
@@ -93,7 +92,6 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       coverAlt: (title) => `Okładka książki ${title}`,
       comingSoon: 'Wkrótce',
       bestseller: 'Nasz bestseller',
-      details: 'Zobacz szczegóły',
       buy: 'Kup na Amazon',
     },
     detail: {
@@ -164,7 +162,6 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       coverAlt: (title) => `Buchcover ${title}`,
       comingSoon: 'Bald',
       bestseller: 'Unser Bestseller',
-      details: 'Details ansehen',
       buy: 'Bei Amazon kaufen',
     },
     detail: {
@@ -235,7 +232,6 @@ export const CATALOG_STRINGS: Record<SiteLang, CatalogStrings> = {
       coverAlt: (title) => `Book cover: ${title}`,
       comingSoon: 'Soon',
       bestseller: 'Our bestseller',
-      details: 'See details',
       buy: 'Buy on Amazon',
     },
     detail: {

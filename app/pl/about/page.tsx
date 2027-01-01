@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SOCIALS } from '@/components/SocialLinks';
-import { BOOK_LANGS, books, getBookBySlug } from '@/data/books';
+import { getBookBySlug } from '@/data/books';
 import { SITE_URL } from '@/lib/site';
 import { socialMetadata } from '@/lib/og';
 import { pageTitle } from '@/lib/seo';
@@ -42,8 +42,6 @@ const WALL = [
 ];
 
 export default function ONasPage() {
-  // Licznik tytułów: tylko polskie wydania (strona „O nas” jest po polsku).
-  const published = books.filter((b) => !b.comingSoon && b.lang === 'pl');
   const covers = WALL.map((slug) => {
     const book = getBookBySlug(slug);
     if (!book) throw new Error(`O nas: nie ma książki „${slug}”`);
@@ -96,17 +94,6 @@ export default function ONasPage() {
             .
           </p>
         </div>
-
-        <dl className="mt-10 grid grid-cols-2 gap-6 border-y border-ink/10 py-8">
-          <div>
-            <dt className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/70">Tytułów</dt>
-            <dd className="mt-1 font-display text-5xl font-700 text-navy">{published.length}</dd>
-          </div>
-          <div>
-            <dt className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink/70">Języki</dt>
-            <dd className="mt-1 font-display text-5xl font-700 text-navy">{BOOK_LANGS.length}</dd>
-          </div>
-        </dl>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {SOCIALS.map(({ name, namePl, href, handle, Icon, text }) => (
